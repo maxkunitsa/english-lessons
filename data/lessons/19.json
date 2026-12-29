@@ -1,0 +1,727 @@
+{
+ "n": 19,
+ "title": "Ловушки и тайники",
+ "bg": "house",
+ "adv": false,
+ "world": 4,
+ "words": [
+  "in",
+  "on",
+  "under",
+  "behind",
+  "next_to",
+  "in_front_of",
+  "box",
+  "table",
+  "bed",
+  "chair"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Shh! I hide my toys.",
+     "k": "shh-i-hide-my-toys-b49ee",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Under, behind, on, in...",
+     "k": "under-behind-on-in-6371c",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "in",
+    "on",
+    "under",
+    "behind",
+    "next_to"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "The cat is in the box.",
+     "k": "the-cat-is-in-the-box-a12fe",
+     "w": "in",
+     "t": [
+      "cat@in:box"
+     ],
+     "o": [
+      "cat@on:box",
+      "cat@under:table",
+      "cat@front:box"
+     ]
+    },
+    {
+     "s": "The cat is next to the box.",
+     "k": "the-cat-is-next-to-the-box-96baf",
+     "w": "next_to",
+     "t": [
+      "cat@next:box"
+     ],
+     "o": [
+      "cat@in:box",
+      "cat@behind:box",
+      "cat@under:table"
+     ]
+    },
+    {
+     "s": "The cat is under the table.",
+     "k": "the-cat-is-under-the-table-e227b",
+     "w": "under",
+     "t": [
+      "cat@under:table"
+     ],
+     "o": [
+      "cat@front:box",
+      "cat@next:box",
+      "cat@on:box"
+     ]
+    },
+    {
+     "s": "The cat is behind the box.",
+     "k": "the-cat-is-behind-the-box-8c760",
+     "w": "behind",
+     "t": [
+      "cat@behind:box"
+     ],
+     "o": [
+      "cat@next:box",
+      "cat@front:box",
+      "cat@on:box"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "in_front_of",
+    "box",
+    "table",
+    "bed",
+    "chair"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "The cat is in front of the box.",
+     "k": "the-cat-is-in-front-of-the-box-332a4",
+     "w": "in_front_of",
+     "t": [
+      "cat@front:box"
+     ],
+     "o": [
+      "cat@under:table",
+      "cat@in:box",
+      "cat@on:box"
+     ]
+    },
+    {
+     "s": "Open the box!",
+     "k": "open-the-box-99360",
+     "w": "box",
+     "t": [
+      "box"
+     ],
+     "o": [
+      "chair",
+      "bed",
+      "table"
+     ]
+    },
+    {
+     "s": "Sit on the chair!",
+     "k": "sit-on-the-chair-8ae1e",
+     "w": "chair",
+     "t": [
+      "chair"
+     ],
+     "o": [
+      "table",
+      "bed",
+      "box"
+     ]
+    },
+    {
+     "s": "Look at the table!",
+     "k": "look-at-the-table-f0b0d",
+     "w": "table",
+     "t": [
+      "table"
+     ],
+     "o": [
+      "box",
+      "bed",
+      "chair"
+     ]
+    },
+    {
+     "s": "Look at the bed!",
+     "k": "look-at-the-bed-d4dc8",
+     "w": "bed",
+     "t": [
+      "bed"
+     ],
+     "o": [
+      "box",
+      "chair",
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "cat",
+      "p": "cat"
+     },
+     {
+      "w": "ball",
+      "p": "ball_w"
+     },
+     {
+      "w": "mouse",
+      "p": "mouse"
+     }
+    ],
+    [
+     {
+      "w": "on",
+      "p": "cat@on:box"
+     },
+     {
+      "w": "under",
+      "p": "cat@under:table"
+     },
+     {
+      "w": "next to",
+      "p": "cat@next:box"
+     }
+    ],
+    [
+     {
+      "w": "table",
+      "p": "table"
+     },
+     {
+      "w": "chair",
+      "p": "chair"
+     },
+     {
+      "w": "bed",
+      "p": "bed"
+     }
+    ]
+   ],
+   "out": {
+    "0-0-0": {
+     "s": "Put the cat on the table.",
+     "k": "put-the-cat-on-the-table-46468",
+     "p": "cat@on:table"
+    },
+    "0-0-1": {
+     "s": "Put the cat on the chair.",
+     "k": "put-the-cat-on-the-chair-eb005",
+     "p": "cat@on:chair"
+    },
+    "0-0-2": {
+     "s": "Put the cat on the bed.",
+     "k": "put-the-cat-on-the-bed-86586",
+     "p": "cat@on:bed"
+    },
+    "0-1-0": {
+     "s": "Put the cat under the table.",
+     "k": "put-the-cat-under-the-table-4c85f",
+     "p": "cat@under:table"
+    },
+    "0-1-1": {
+     "s": "Put the cat under the chair.",
+     "k": "put-the-cat-under-the-chair-fe8d3",
+     "p": "cat@under:chair"
+    },
+    "0-1-2": {
+     "s": "Put the cat under the bed.",
+     "k": "put-the-cat-under-the-bed-1b8dd",
+     "p": "cat@under:bed"
+    },
+    "0-2-0": {
+     "s": "Put the cat next to the table.",
+     "k": "put-the-cat-next-to-the-table-d2960",
+     "p": "cat@next:table"
+    },
+    "0-2-1": {
+     "s": "Put the cat next to the chair.",
+     "k": "put-the-cat-next-to-the-chair-112c6",
+     "p": "cat@next:chair"
+    },
+    "0-2-2": {
+     "s": "Put the cat next to the bed.",
+     "k": "put-the-cat-next-to-the-bed-9546f",
+     "p": "cat@next:bed"
+    },
+    "1-0-0": {
+     "s": "Put the ball on the table.",
+     "k": "put-the-ball-on-the-table-b8e41",
+     "p": "red:ball@on:table"
+    },
+    "1-0-1": {
+     "s": "Put the ball on the chair.",
+     "k": "put-the-ball-on-the-chair-5fcda",
+     "p": "red:ball@on:chair"
+    },
+    "1-0-2": {
+     "s": "Put the ball on the bed.",
+     "k": "put-the-ball-on-the-bed-70eb1",
+     "p": "red:ball@on:bed"
+    },
+    "1-1-0": {
+     "s": "Put the ball under the table.",
+     "k": "put-the-ball-under-the-table-36a23",
+     "p": "red:ball@under:table"
+    },
+    "1-1-1": {
+     "s": "Put the ball under the chair.",
+     "k": "put-the-ball-under-the-chair-656ce",
+     "p": "red:ball@under:chair"
+    },
+    "1-1-2": {
+     "s": "Put the ball under the bed.",
+     "k": "put-the-ball-under-the-bed-0d004",
+     "p": "red:ball@under:bed"
+    },
+    "1-2-0": {
+     "s": "Put the ball next to the table.",
+     "k": "put-the-ball-next-to-the-table-c7e1d",
+     "p": "red:ball@next:table"
+    },
+    "1-2-1": {
+     "s": "Put the ball next to the chair.",
+     "k": "put-the-ball-next-to-the-chair-25a0a",
+     "p": "red:ball@next:chair"
+    },
+    "1-2-2": {
+     "s": "Put the ball next to the bed.",
+     "k": "put-the-ball-next-to-the-bed-90295",
+     "p": "red:ball@next:bed"
+    },
+    "2-0-0": {
+     "s": "Put the mouse on the table.",
+     "k": "put-the-mouse-on-the-table-b7e0d",
+     "p": "mouse@on:table"
+    },
+    "2-0-1": {
+     "s": "Put the mouse on the chair.",
+     "k": "put-the-mouse-on-the-chair-dec9a",
+     "p": "mouse@on:chair"
+    },
+    "2-0-2": {
+     "s": "Put the mouse on the bed.",
+     "k": "put-the-mouse-on-the-bed-c5164",
+     "p": "mouse@on:bed"
+    },
+    "2-1-0": {
+     "s": "Put the mouse under the table.",
+     "k": "put-the-mouse-under-the-table-6bb61",
+     "p": "mouse@under:table"
+    },
+    "2-1-1": {
+     "s": "Put the mouse under the chair.",
+     "k": "put-the-mouse-under-the-chair-9a80c",
+     "p": "mouse@under:chair"
+    },
+    "2-1-2": {
+     "s": "Put the mouse under the bed.",
+     "k": "put-the-mouse-under-the-bed-47d08",
+     "p": "mouse@under:bed"
+    },
+    "2-2-0": {
+     "s": "Put the mouse next to the table.",
+     "k": "put-the-mouse-next-to-the-table-96cda",
+     "p": "mouse@next:table"
+    },
+    "2-2-1": {
+     "s": "Put the mouse next to the chair.",
+     "k": "put-the-mouse-next-to-the-chair-66917",
+     "p": "mouse@next:chair"
+    },
+    "2-2-2": {
+     "s": "Put the mouse next to the bed.",
+     "k": "put-the-mouse-next-to-the-bed-c7879",
+     "p": "mouse@next:bed"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "The mouse is under the bed.",
+     "k": "the-mouse-is-under-the-bed-58c26",
+     "t": [
+      "mouse@under:bed"
+     ],
+     "o": [
+      "mouse@on:bed",
+      "cat@under:bed",
+      "mouse@under:table"
+     ]
+    },
+    {
+     "s": "The dog is on the chair, not under the chair.",
+     "k": "the-dog-is-on-the-chair-not-under-the-ch-63866",
+     "t": [
+      "dog@on:chair"
+     ],
+     "o": [
+      "dog@under:chair",
+      "dog@next:chair",
+      "cat@on:chair"
+     ]
+    },
+    {
+     "s": "The red ball is in the box.",
+     "k": "the-red-ball-is-in-the-box-e0b9a",
+     "t": [
+      "red:ball@in:box"
+     ],
+     "o": [
+      "red:ball@behind:box",
+      "blue:ball@in:box",
+      "red:ball@on:box"
+     ]
+    },
+    {
+     "s": "The frog is behind the box.",
+     "k": "the-frog-is-behind-the-box-34b5f",
+     "t": [
+      "frog@behind:box"
+     ],
+     "o": [
+      "frog@in:box",
+      "frog@front:box",
+      "owl@behind:box"
+     ]
+    },
+    {
+     "s": "The apple is on the table and the cat is under the table.",
+     "k": "the-apple-is-on-the-table-and-the-cat-is-abb90",
+     "t": [
+      "apple@on:table&cat@under"
+     ],
+     "o": [
+      "cat@on:table&apple@under",
+      "apple@on:table&dog@under"
+     ]
+    },
+    {
+     "s": "The lamp is next to the bed.",
+     "k": "the-lamp-is-next-to-the-bed-3789a",
+     "t": [
+      "lamp@next:bed"
+     ],
+     "o": [
+      "lamp@on:bed",
+      "lamp@next:table"
+     ]
+    },
+    {
+     "s": "The rabbit is in front of the box.",
+     "k": "the-rabbit-is-in-front-of-the-box-7819f",
+     "t": [
+      "rabbit@front:box"
+     ],
+     "o": [
+      "rabbit@behind:box",
+      "rabbit@on:box",
+      "rabbit@in:box"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "The cat is in the box.",
+     "k": "the-cat-is-in-the-box-a12fe",
+     "p": "cat@in:box",
+     "a": true
+    },
+    {
+     "s": "The dog is under the table.",
+     "k": "the-dog-is-under-the-table-aea76",
+     "p": "dog@on:table",
+     "a": false
+    },
+    {
+     "s": "The bird is on the bed.",
+     "k": "the-bird-is-on-the-bed-4a7e8",
+     "p": "bird@on:bed",
+     "a": true
+    },
+    {
+     "s": "The owl is behind the box.",
+     "k": "the-owl-is-behind-the-box-10d9c",
+     "p": "owl@front:box",
+     "a": false
+    },
+    {
+     "s": "The ball is under the chair.",
+     "k": "the-ball-is-under-the-chair-98a71",
+     "p": "red:ball@under:chair",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "next to",
+     "k": null,
+     "w": "next_to",
+     "t": [
+      "cat@next:box"
+     ],
+     "o": [
+      "cat@front:box",
+      "cat@in:box",
+      "cat@under:table"
+     ]
+    },
+    {
+     "s": "bed",
+     "k": null,
+     "w": "bed",
+     "t": [
+      "bed"
+     ],
+     "o": [
+      "chair",
+      "table",
+      "box"
+     ]
+    },
+    {
+     "s": "under",
+     "k": null,
+     "w": "under",
+     "t": [
+      "cat@under:table"
+     ],
+     "o": [
+      "cat@behind:box",
+      "cat@next:box",
+      "cat@in:box"
+     ]
+    },
+    {
+     "s": "box",
+     "k": null,
+     "w": "box",
+     "t": [
+      "box"
+     ],
+     "o": [
+      "chair",
+      "bed",
+      "table"
+     ]
+    },
+    {
+     "s": "in front of",
+     "k": null,
+     "w": "in_front_of",
+     "t": [
+      "cat@front:box"
+     ],
+     "o": [
+      "cat@under:table",
+      "cat@next:box",
+      "cat@on:box"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "under",
+    "bed"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Три смешные ловушки",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "Somebody eats my cake at night!",
+     "k": "somebody-eats-my-cake-at-night-7bd04",
+     "cast": [
+      "cake",
+      "night"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Let’s make a trap. Put a ball on the stairs.",
+     "k": "lets-make-a-trap-put-a-ball-on-the-stair-d5258",
+     "cast": [
+      "red:ball",
+      "stairs"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Put a drum under the window.",
+     "k": "put-a-drum-under-the-window-d3e64",
+     "cast": [
+      "drum",
+      "window"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "And I hide behind the box.",
+     "k": "and-i-hide-behind-the-box-2d468",
+     "cast": [
+      "lumi@behind:box"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Listen! The drum!",
+     "k": "listen-the-drum-1caeb",
+     "cast": [
+      "drum",
+      "lumi_listen"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Stop! Who is under the table?",
+     "k": "stop-who-is-under-the-table-b62c8",
+     "cast": [
+      "mouse@under:table"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "A little mouse! Would you like some cheese?",
+     "k": "a-little-mouse-would-you-like-some-chees-d9bc4",
+     "cast": [
+      "mouse",
+      "cheese"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Where is Lumi?",
+     "k": "where-is-lumi-4bc84",
+     "t": [
+      "lumi@behind:box"
+     ],
+     "o": [
+      "lumi@on:box",
+      "lumi@under:table"
+     ]
+    },
+    {
+     "s": "Who eats the cake?",
+     "k": "who-eats-the-cake-0f7b4",
+     "t": [
+      "mouse@under:table"
+     ],
+     "o": [
+      "cat@under:table",
+      "dog@under:table"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "The mouse is under the bed.",
+   "k": "the-mouse-is-under-the-bed-58c26",
+   "t": [
+    "mouse@under:bed"
+   ],
+   "o": [
+    "mouse@on:bed",
+    "cat@under:bed",
+    "mouse@under:table"
+   ]
+  },
+  {
+   "s": "The dog is on the chair, not under the chair.",
+   "k": "the-dog-is-on-the-chair-not-under-the-ch-63866",
+   "t": [
+    "dog@on:chair"
+   ],
+   "o": [
+    "dog@under:chair",
+    "dog@next:chair",
+    "cat@on:chair"
+   ]
+  },
+  {
+   "s": "The red ball is in the box.",
+   "k": "the-red-ball-is-in-the-box-e0b9a",
+   "t": [
+    "red:ball@in:box"
+   ],
+   "o": [
+    "red:ball@behind:box",
+    "blue:ball@in:box",
+    "red:ball@on:box"
+   ]
+  },
+  {
+   "s": "The frog is behind the box.",
+   "k": "the-frog-is-behind-the-box-34b5f",
+   "t": [
+    "frog@behind:box"
+   ],
+   "o": [
+    "frog@in:box",
+    "frog@front:box",
+    "owl@behind:box"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Тайники",
+  "say": [
+   "Where’s the ball?",
+   "It’s under the bed!",
+   "Your turn!"
+  ],
+  "do": "Один прячет игрушку и говорит, где она. Другой ищет."
+ }
+}
