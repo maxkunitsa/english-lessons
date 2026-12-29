@@ -1,0 +1,445 @@
+{
+ "n": 16,
+ "title": "Приключение: спасти друга",
+ "bg": "camp",
+ "adv": true,
+ "world": 3,
+ "words": [],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Help! The little rabbit is on the mountain!",
+     "k": "help-the-little-rabbit-is-on-the-mountai-3dd00",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "We are heroes. Let’s go!",
+     "k": "we-are-heroes-lets-go-ea96d",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 16
+  },
+  {
+   "type": "story",
+   "title": "Команда героев",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "The rabbit has a cold nose.",
+     "k": "the-rabbit-has-a-cold-nose-8cf96",
+     "cast": [
+      "rabbit"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I need my team!",
+     "k": "i-need-my-team-ca0a2",
+     "cast": [
+      "team"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "She can climb. She can ride.",
+     "k": "she-can-climb-she-can-ride-2c9c4",
+     "cast": [
+      "climb",
+      "ride"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I can fly. I can carry two bags.",
+     "k": "i-can-fly-i-can-carry-two-bags-38bc3",
+     "cast": [
+      "fly",
+      "2*blue:bag"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Who can climb?",
+     "k": "who-can-climb-28599",
+     "t": [
+      "climb"
+     ],
+     "o": [
+      "swim",
+      "sing"
+     ]
+    },
+    {
+     "s": "How many bags?",
+     "k": "how-many-bags-cf2dc",
+     "t": [
+      "2*blue:bag"
+     ],
+     "o": [
+      "3*blue:bag",
+      "1*blue:bag"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "Swim over the river, then climb the mountain.",
+     "k": "swim-over-the-river-then-climb-the-mount-43a57",
+     "t": [
+      "swim",
+      "climb"
+     ],
+     "o": [
+      "ride",
+      "sing"
+     ]
+    },
+    {
+     "s": "Touch the tree with your left hand.",
+     "k": "touch-the-tree-with-your-left-hand-b5098",
+     "t": [
+      "tree",
+      "hand"
+     ],
+     "o": [
+      "foot",
+      "river"
+     ]
+    },
+    {
+     "s": "My friend can throw the red ball.",
+     "k": "my-friend-can-throw-the-red-ball-58342",
+     "t": [
+      "throw",
+      "red:ball"
+     ],
+     "o": [
+      "catch",
+      "blue:ball"
+     ]
+    },
+    {
+     "s": "I play the drum. The rabbit has two big ears. He can hear me!",
+     "k": "i-play-the-drum-the-rabbit-has-two-big-e-175d1",
+     "t": [
+      "drum",
+      "rabbit"
+     ],
+     "o": [
+      "guitar",
+      "mouse"
+     ]
+    },
+    {
+     "s": "The horse has four legs. It can run fast.",
+     "k": "the-horse-has-four-legs-it-can-run-fast-5d28f",
+     "t": [
+      "horse"
+     ],
+     "o": [
+      "bird",
+      "fish",
+      "owl"
+     ]
+    },
+    {
+     "s": "She can’t fly, but she can ride a bike.",
+     "k": "she-cant-fly-but-she-can-ride-a-bike-a8880",
+     "t": [
+      "bike"
+     ],
+     "o": [
+      "fly",
+      "swim"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "swim",
+      "p": "swim"
+     },
+     {
+      "w": "climb",
+      "p": "climb"
+     },
+     {
+      "w": "fly",
+      "p": "fly"
+     },
+     {
+      "w": "ride",
+      "p": "ride"
+     }
+    ],
+    [
+     {
+      "w": "throw",
+      "p": "throw"
+     },
+     {
+      "w": "catch",
+      "p": "catch"
+     },
+     {
+      "w": "sing",
+      "p": "sing"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "I can swim and you can throw!",
+     "k": "i-can-swim-and-you-can-throw-f33a7",
+     "p": "swim+throw"
+    },
+    "0-1": {
+     "s": "I can swim and you can catch!",
+     "k": "i-can-swim-and-you-can-catch-2e8c7",
+     "p": "swim+catch"
+    },
+    "0-2": {
+     "s": "I can swim and you can sing!",
+     "k": "i-can-swim-and-you-can-sing-6829b",
+     "p": "swim+sing"
+    },
+    "1-0": {
+     "s": "I can climb and you can throw!",
+     "k": "i-can-climb-and-you-can-throw-34544",
+     "p": "climb+throw"
+    },
+    "1-1": {
+     "s": "I can climb and you can catch!",
+     "k": "i-can-climb-and-you-can-catch-74907",
+     "p": "climb+catch"
+    },
+    "1-2": {
+     "s": "I can climb and you can sing!",
+     "k": "i-can-climb-and-you-can-sing-68641",
+     "p": "climb+sing"
+    },
+    "2-0": {
+     "s": "I can fly and you can throw!",
+     "k": "i-can-fly-and-you-can-throw-19c69",
+     "p": "fly+throw"
+    },
+    "2-1": {
+     "s": "I can fly and you can catch!",
+     "k": "i-can-fly-and-you-can-catch-a5d86",
+     "p": "fly+catch"
+    },
+    "2-2": {
+     "s": "I can fly and you can sing!",
+     "k": "i-can-fly-and-you-can-sing-035aa",
+     "p": "fly+sing"
+    },
+    "3-0": {
+     "s": "I can ride and you can throw!",
+     "k": "i-can-ride-and-you-can-throw-3d7b9",
+     "p": "ride+throw"
+    },
+    "3-1": {
+     "s": "I can ride and you can catch!",
+     "k": "i-can-ride-and-you-can-catch-f1a19",
+     "p": "ride+catch"
+    },
+    "3-2": {
+     "s": "I can ride and you can sing!",
+     "k": "i-can-ride-and-you-can-sing-a40f2",
+     "p": "ride+sing"
+    }
+   }
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "Run, jump and climb!",
+     "k": "run-jump-and-climb-df4c8",
+     "t": [
+      "lumi_run",
+      "lumi_jump",
+      "climb"
+     ],
+     "o": [
+      "swim",
+      "lumi_sit"
+     ]
+    },
+    {
+     "s": "Eyes, ears, hands, go!",
+     "k": "eyes-ears-hands-go-a4074",
+     "t": [
+      "2*eye",
+      "2*ear",
+      "2*hand"
+     ],
+     "o": [
+      "2*foot",
+      "nose"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "The team is happy.",
+     "k": "the-team-is-happy-0a6c0",
+     "p": "team",
+     "a": true
+    },
+    {
+     "s": "She can swim.",
+     "k": "she-can-swim-575ad",
+     "p": "climb",
+     "a": false
+    },
+    {
+     "s": "I have two hands.",
+     "k": "i-have-two-hands-37792",
+     "p": "2*hand",
+     "a": true
+    },
+    {
+     "s": "I play the guitar.",
+     "k": "i-play-the-guitar-43115",
+     "p": "guitar",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Спасён!",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "I can see the rabbit! Two long ears!",
+     "k": "i-can-see-the-rabbit-two-long-ears-784c6",
+     "cast": [
+      "rabbit"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Catch my hand, rabbit!",
+     "k": "catch-my-hand-rabbit-bbe19",
+     "cast": [
+      "hand"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "One, two, three, fly!",
+     "k": "one-two-three-fly-ddde8",
+     "cast": [
+      "fly"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "The rabbit loves the team!",
+     "k": "the-rabbit-loves-the-team-c41fc",
+     "cast": [
+      "rabbit",
+      "love",
+      "team"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Who does the team help?",
+     "k": "who-does-the-team-help-3c7fc",
+     "t": [
+      "rabbit"
+     ],
+     "o": [
+      "cat",
+      "horse"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "Swim over the river, then climb the mountain.",
+   "k": "swim-over-the-river-then-climb-the-mount-43a57",
+   "t": [
+    "swim",
+    "climb"
+   ],
+   "o": [
+    "ride",
+    "sing"
+   ]
+  },
+  {
+   "s": "Touch the tree with your left hand.",
+   "k": "touch-the-tree-with-your-left-hand-b5098",
+   "t": [
+    "tree",
+    "hand"
+   ],
+   "o": [
+    "foot",
+    "river"
+   ]
+  },
+  {
+   "s": "My friend can throw the red ball.",
+   "k": "my-friend-can-throw-the-red-ball-58342",
+   "t": [
+    "throw",
+    "red:ball"
+   ],
+   "o": [
+    "catch",
+    "blue:ball"
+   ]
+  },
+  {
+   "s": "I play the drum. The rabbit has two big ears. He can hear me!",
+   "k": "i-play-the-drum-the-rabbit-has-two-big-e-175d1",
+   "t": [
+    "drum",
+    "rabbit"
+   ],
+   "o": [
+    "guitar",
+    "mouse"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Испытания героев",
+  "say": [
+   "Can you jump?",
+   "Swim! Climb!",
+   "You are a hero!"
+  ],
+  "do": "Разыграйте испытания на суше: плыть, лезть, ловить. Спасите игрушку."
+ }
+}
