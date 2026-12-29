@@ -1,50 +1,67 @@
-// Запуск: node tests/e2e.cjs (нужен пакет playwright). Проходит миссию, проверяет возобновление, награды, сбои и импорт.
+// Запуск: node tests/e2e.cjs [с] [по] (нужен пакет playwright). Сам проходит занятия и миссии на ускоренном времени в двух положениях планшета,
+// иногда ошибается, проверяет, что каждая кнопка видна и доступна, что звук есть, а прогресс сохраняется.
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), assert = require('assert');
-const root = path.resolve(__dirname, '..'), T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.mp3': 'audio/mpeg', '.woff2': 'font/woff2' };
+const root = path.resolve(__dirname, '..'), T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.mp3': 'audio/mpeg', '.woff2': 'font/woff2' };
 const srv = http.createServer((q, w) => { let p = path.join(root, decodeURIComponent(q.url.split('?')[0].replace(/^\/english-lessons/, ''))); if (p.endsWith('/')) p += 'index.html'; fs.readFile(p, (e, b) => { w.writeHead(e ? 404 : 200, { 'content-type': T[path.extname(p)] || 'text/plain' }); w.end(e ? '' : b); }); });
-const tap = (p, s) => p.locator(s).first().dispatchEvent('click');
+const from = +(process.argv[2] || 1), to = +(process.argv[3] || JSON.parse(fs.readFileSync(path.join(root, 'data/ready.json'))).lessons), shots = process.env.SHOTS;
 const st = (p) => p.evaluate(() => JSON.parse(JSON.stringify(window.__lumi.store.state)));
-const phase = (p, x) => p.waitForSelector(`[data-phase=${x}]`, { timeout: 20000 });
-const run = async (p) => (await st(p)).missions['01a-home'].run;
-async function turn(p, kind) {
-  await phase(p, 'idle'); await p.waitForTimeout(400); const r = await run(p), t = r.rounds[r.index].target, name = { cat: 'Кот', unicorn: 'Единорог' }, wrong = t === 'cat' ? 'unicorn' : 'cat';
-  await tap(p, `.spot[aria-label="${name[t]}"]`); assert.equal((await run(p)).turn.firstChoice, null, 'касание до звука');
-  await tap(p, '.asker .speak'); await phase(p, 'choose');
-  if (kind === 'ok') { await tap(p, `.spot[aria-label="${name[t]}"]`); await tap(p, `.spot[aria-label="${name[t]}"]`); }
-  else { await tap(p, `.spot[aria-label="${name[wrong]}"]`); await phase(p, 'playing'); await phase(p, 'choose'); if (kind === 'help') await tap(p, `.spot[aria-label="${name[wrong]}"]`); else await tap(p, `.spot[aria-label="${name[t]}"]`); }
-  await p.waitForFunction((n) => { const s = window.__lumi.store.state; return s.events.length > n; }, r.index, { timeout: 20000 });
-}
-const tests = {
-  async mission(b, url) {
-    const c = await b.newContext({ viewport: { width: 1180, height: 745 } }), p = await c.newPage(), out = []; p.on('request', (r) => { if (!r.url().startsWith(url) && !r.url().startsWith('blob:')) out.push(r.url()); });
-    await p.goto(url); await p.waitForSelector('.home'); await tap(p, '.solo'); await tap(p, '.toy'); await p.waitForTimeout(1800); await tap(p, '.round.go');
-    await p.waitForSelector('.asker'); await tap(p, '.asker .speak'); await turn(p, 'ok'); await turn(p, 'repeat');
-    await phase(p, 'idle'); const before = await run(p); assert.equal(before.index, 2); await p.waitForTimeout(300); await p.close();
-    const q = await c.newPage(); await q.goto(url); await q.waitForSelector('.home'); assert.deepEqual((await st(q)).awards, ['star-01'], 'звезда за первый выбор'); await tap(q, '.solo'); await q.waitForSelector('.asker');
-    const after = await run(q); assert.equal(after.index, 2); assert.deepEqual(after.rounds, before.rounds); await turn(q, 'help'); await turn(q, 'ok'); await q.waitForSelector('.bowing');
-    const s = await st(q); assert.deepEqual(s.events.map((e) => e.outcome), ['first', 'after_repeat', 'shown', 'first']); assert.equal(s.awards.length, 1); assert.equal(s.missions['01a-home'].finished, 1); assert.deepEqual(s.observations, []); assert.deepEqual(out, []);
-    // импорт
-    await tap(q, '.round.go'); await q.locator('.dadkey').dispatchEvent('click', { detail: 0 }); await tap(q, '[data-k=copy]');
-    await q.setInputFiles('#imp', { name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{oops') }); await q.waitForSelector('text=Файл повреждён'); await q.setInputFiles('#imp', { name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"app":"lumi-english-lessons","formatVersion":7}') }); await q.waitForSelector('text=Версия файла не поддерживается'); assert.equal((await st(q)).events.length, 4);
-    const [d] = await Promise.all([q.waitForEvent('download'), tap(q, 'text=Сохранить в файл')]); const f = await d.path(); await tap(q, 'text=Начать с чистого листа'); await tap(q, '.confirm .patch'); await q.waitForSelector('text=всё с начала'); assert.equal((await st(q)).events.length, 0);
-    await q.setInputFiles('#imp', { name: 'x.json', mimeType: 'application/json', buffer: fs.readFileSync(f) }); await tap(q, '.confirm .patch'); await q.waitForSelector('text=Прогресс восстановлен'); assert.equal((await st(q)).events.length, 4);
-  },
-  async lantern(b, url) {
-    const p = await (await b.newContext({ viewport: { width: 820, height: 1105 } })).newPage(); await p.goto(url); await p.waitForSelector('.home');
-    for (let i = 0; i < 2; i++) { await tap(p, '.together'); await tap(p, '.prep+.patch'); await tap(p, '[aria-label="Закончить сегодня"]'); assert.equal(await p.locator('.biglan').isDisabled(), true, 'без участия фонарика нет'); await tap(p, '.ends .patch'); await tap(p, '.biglan'); await p.waitForSelector('.biglan.lit'); assert.deepEqual((await st(p)).awards, ['lantern-01']); await tap(p, 'text=Домой'); await p.waitForSelector('.home'); }
-    assert.equal((await st(p)).lessons['01a'].finished, 2);
-  },
-  async missingAudio(b, url) {
-    const p = await (await b.newContext()).newPage(); await p.route('**/en-US-b/ask_cat.mp3', (r) => r.fulfill({ status: 404 })); await p.goto(url); await p.waitForSelector('.home'); await tap(p, '.solo'); await p.waitForTimeout(300);
-    assert.ok(await p.locator('.solo.off').count()); assert.ok(await p.locator('.home').count()); assert.deepEqual((await st(p)).events, []);
-  },
-  async noStorage(b, url) {
-    const p = await (await b.newContext()).newPage(); await p.addInitScript(() => { Object.defineProperty(window, 'indexedDB', { value: undefined }); }); await p.goto(url); await p.waitForSelector('.home'); await p.waitForSelector('#toast.on'); assert.equal(await p.evaluate(() => window.__lumi.store.ok), false);
-    await tap(p, '.together'); await tap(p, '.prep+.patch'); await p.waitForSelector('.welcome'); await tap(p, '[aria-label^="Домой"]'); await p.locator('.dadkey').dispatchEvent('click', { detail: 0 }); await tap(p, '[data-k=copy]'); await p.waitForSelector('text=Прогресс не записывается');
-  },
+const FAST = () => {
+  const T = window.setTimeout; window.setTimeout = (f, t, ...a) => T(f, (t || 0) / 20, ...a); window.__heard = []; let src = '';
+  HTMLMediaElement.prototype.play = function () { const e = this; window.__heard.push(e.src); T(() => e.onended && e.onended(), 12); return Promise.resolve(); };
 };
-srv.listen(0, async () => {
-  const url = `http://localhost:${srv.address().port}/english-lessons/`, b = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] }); let fail = 0; const only = process.argv[2];
-  await Promise.all(Object.entries(tests).filter(([n]) => !only || n === only).map(async ([n, f]) => { try { await f(b, url); console.log('✓', n); } catch (e) { fail++; console.log('✗', n, e.message.split('\n').slice(0, 6).join('\n')); } }));
-  await b.close(); srv.close(); process.exit(fail ? 1 : 0);
-});
+// Один шаг «ребёнка»: что нажать сейчас. Возвращает подпись или null, если надо подождать.
+const move = () => {
+  const V = document.querySelector('#view'), q = (s) => V.querySelector(s), A = window.__lumi, bad = (window.__bad ??= new Set()), vis = (e) => e && getComputedStyle(e).visibility !== 'hidden' && e.getClientRects().length;
+  let what0 = ''; const hit = (e, what) => { what = what0 + what; const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, t = document.elementFromPoint(x, y); if (!t || !(e.contains(t) || t.contains(e) && t === e)) bad.add(what + ': кнопку закрывает ' + (t ? t.className || t.tagName : 'край экрана')); if (r.left < -2 || r.top < -2 || r.right > innerWidth + 2 || r.bottom > innerHeight + 2) bad.add(what + ': кнопка за краем экрана'); if (Math.min(r.width, r.height) < 44) bad.add(what + ': кнопка мельче 44 точек, ' + Math.round(r.width) + 'x' + Math.round(r.height)); e.click(); return what.slice(what0.length); };
+  const L0 = A.lesson; what0 = L0 ? L0.n + '-' + A.store.state.lessons[L0.n]?.step + ' ' : ''; if (document.documentElement.scrollWidth > innerWidth + 1) bad.add('экран шире планшета');
+  const todo = q('.todo'); if (!todo || !todo.textContent.trim()) if (!V.classList.contains('splash') && !q('[data-go=map]')) bad.add('нет подсказки: ' + V.className);
+  if (q('[data-go=map]')) return 'END';
+  if (vis(q('.biglan.ready'))) return hit(q('.biglan'), 'фонарик');
+  if (vis(q('.detect'))) { const n = q('.detect .bigarrow'); if (vis(n)) return hit(n, 'дальше'); if (q('.lang.on')) return null; const l = q('.lang:not(.open)'); return l && hit(l, 'язык'); }
+  if (vis(q('.words'))) { const n = q('.playbar .bigarrow'); if (vis(n)) return hit(n, 'дальше'); if (q('.card.on')) return null; const c = q('.words .card:not(.open)'); return c && hit(c, 'новое слово'); }
+  if (q('.lumibtn.glowy')) return hit(q('.lumibtn'), 'Луми слушает');
+  if (q('.slotrow')) { const r = [...V.querySelectorAll('.slotrow')].find((x) => !x.querySelector('.sel')); if (!r) return null; return hit(r.children[Math.random() * r.children.length | 0], 'слово фразы'); }
+  if (q('.yesno')) { if (!q('.todo.tap')) return null; const g = q('.yn.glow'); return hit(g || q(Math.random() < .5 ? '.yn.y' : '.yn.n'), 'да или нет'); }
+  if (q('.tale')) return q('.tale .bigarrow').classList.contains('pulse') ? hit(q('.tale .bigarrow'), 'дальше') : null;
+  if (q('.grid.idle')) { const g = q('.card.glow') || (() => { const L = [...V.querySelectorAll('.grid .card:not(.hit):not(.gone):not(.no)')]; return L[Math.random() * L.length | 0]; })(); return g && hit(g, 'картинка'); }
+  return null;
+};
+async function play(p, label, dir) {
+  let idle = 0, last = '', shot = new Set(), at = Date.now();
+  for (;;) {
+    const info = await p.evaluate(() => `${window.__lumi.lesson?.n}-${window.__lumi.store.state.lessons[window.__lumi.lesson?.n]?.step}`);
+    const m = await p.evaluate(move); if (m === 'END') return;
+    if (m) { idle = 0; last = info + ' ' + m; if (shots && !shot.has(info + m)) { shot.add(info + m); await p.screenshot({ path: `${shots}/${label}_${info}_${m}_${dir}.png` }); } } else if (++idle > 400) throw new Error(`${label}: игра остановилась после «${last}» (${info})`);
+    if (Date.now() - at > 240000) throw new Error(label + ': слишком долго'); await p.waitForTimeout(12);
+  }
+}
+(async () => {
+  await new Promise((r) => srv.listen(0, r)); const url = `http://localhost:${srv.address().port}/english-lessons/`, b = await chromium.launch(); let fail = 0;
+  if (shots) fs.mkdirSync(shots, { recursive: true });
+  await Promise.all([['лежит', 1180, 745], ['стоит', 820, 1105]].map(async ([dir, width, height]) => {
+    const c = await b.newContext({ viewport: { width, height } }), p = await c.newPage(), out = new Set(), errs = new Set(), miss = new Set(); await p.addInitScript(FAST);
+    p.on('request', (r) => { if (!r.url().startsWith(url) && !/^(blob|data):/.test(r.url())) out.add(r.url()); }); p.on('pageerror', (e) => errs.add(e.message)); p.on('response', (r) => { if (r.status() === 404 && !/favicon/.test(r.url())) miss.add(r.url().replace(url, '')); });
+    await p.goto(url); await p.waitForSelector('.isle');
+    try {
+      await p.evaluate((n) => { const s = window.__lumi.store.state; for (let i = 1; i < n; i++) s.lessons[i] = { step: null, finished: 1, missions: 0 }; window.__lumi.map(); }, from);
+      for (let n = from; n <= to; n++) {
+        await p.waitForSelector(`.node.now[data-n="${n}"]`); await p.click(`.node[data-n="${n}"]`); await p.click('[data-go=lesson]'); await p.waitForSelector('.todo'); await play(p, 'занятие ' + n, dir);
+        const s = await st(p); assert.equal(s.lessons[n].finished, 1); assert.equal(s.lessons[n].step, null); assert(s.awards.includes('lantern-' + n));
+        await p.click('[data-go=map]'); await p.waitForSelector('.isle'); await p.click(`.node[data-n="${n}"]`); await p.click('[data-go=mission]'); await p.waitForSelector('.todo'); await play(p, 'миссия ' + n, dir);
+        assert((await st(p)).awards.includes('star-' + n)); await p.click('[data-go=map]'); await p.waitForSelector('.isle'); console.log(`${dir}: занятие ${n} и миссия пройдены`);
+      }
+      // Закрыли посреди занятия: после открытия продолжаем с того же места.
+      await p.evaluate((n) => window.__lumi.start(n), from); await p.waitForSelector('.todo'); await p.evaluate(() => window.__lumi.runStep(3)); await p.waitForTimeout(400); await p.reload(); await p.waitForSelector('.isle'); assert.equal((await st(p)).lessons[from].step, 3);
+      // Выключенный звук: занятие идёт до конца, реплики на экране.
+      await p.evaluate(() => { window.__lumi.store.state.settings.muted = true; }); await p.click(`.node[data-n="${from}"]`); await p.click('[data-go=lesson]'); await p.waitForSelector('.todo'); await p.evaluate(() => { window.__heard.length = 0; }); await play(p, 'без звука', dir); assert.equal((await p.evaluate(() => window.__heard.length)), 0); await p.evaluate(() => { window.__lumi.store.state.settings.muted = false; });
+      // Экран папы, копия и восстановление.
+      await p.click('[data-go=map]'); await p.waitForSelector('.isle'); await p.locator('.dadkey').dispatchEvent('click', { detail: 0 }); await p.waitForSelector('[data-k=copy]');
+      for (const k of await p.$$eval('[data-k]', (l) => l.map((x) => x.dataset.k))) { await p.click(`[data-k="${k}"]`); await p.waitForTimeout(60); if (shots) await p.screenshot({ path: `${shots}/папа_${k}_${dir}.png` }); }
+      await p.click('[data-k=copy]'); await p.setInputFiles('#imp', { name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{oops') }); await p.waitForSelector('text=Файл повреждён'); const had = await st(p);
+      const [d] = await Promise.all([p.waitForEvent('download'), p.click('text=Сохранить в файл')]), f = await d.path(); await p.click('text=Начать с чистого листа'); await p.click('.confirm .patch'); await p.waitForSelector('text=всё с начала'); assert.equal((await st(p)).events.length, 0);
+      await p.setInputFiles('#imp', { name: 'x.json', mimeType: 'application/json', buffer: fs.readFileSync(f) }); await p.click('.confirm .patch'); await p.waitForFunction((n) => window.__lumi.store.state.events.length === n, had.events.length);
+    } catch (e) { fail++; console.error(dir, 'ОШИБКА', e.message); await p.screenshot({ path: `/tmp/fail_${dir}.png` }).catch(() => {}); }
+    const bad = await p.evaluate(() => [...(window.__bad || [])]).catch(() => []); for (const [t, l] of [['чужие адреса', [...out]], ['ошибки', [...errs]], ['нет файлов', [...miss]], ['вёрстка', bad]]) if (l.length) { fail++; console.error(dir, t, l.length, '\n  ' + l.slice(0, 12).join('\n  ')); }
+  }));
+  await b.close(); srv.close(); console.log(fail ? 'Есть проблемы' : 'Всё прошло'); process.exit(fail ? 1 : 0);
+})();

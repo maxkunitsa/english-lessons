@@ -1,133 +1,102 @@
-// Чистая логика без DOM: ходы, награды, повторения, проверка резервной копии.
-export const SCHEMA = 1;
+// Чистая логика без DOM: ходы, повторения, награды, перенос старого прогресса, проверка копии.
+export const SCHEMA = 2;
 export const DB_NAME = 'lumi-english-lessons';
+export const LESSONS = 24;
+export const LANGS = ['ru', 'uk', 'de'];
 export const SCALES = {
   understanding: ['none', 'after_show', 'after_repeat', 'first_time'],
   speech: ['none', 'gesture_or_other', 'repeated', 'own_word', 'own_request'],
   desire: ['none', 'stopped', 'finished', 'asked_more'],
 };
-export const OUTCOMES = ['first', 'after_replay', 'after_repeat', 'shown', 'skipped'];
-export const MODES = ['listen', 'mission', 'adult_voice'];
+export const PLACES = ['pick', 'review', 'order', 'truth', 'read', 'story', 'mission'];
+export const OUT = ['first', 'second', 'shown'];
 export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+export const pad = (n) => String(n).padStart(2, '0');
 
-export function freshState(contentVersion = '1.0.0') {
-  return {
-    schemaVersion: SCHEMA, contentVersion, createdAt: new Date().toISOString(),
-    settings: { muted: false, lastBackup: null },
-    lessons: {}, missions: {}, awards: [], events: [], observations: [],
-  };
+export function freshState() {
+  return { schemaVersion: SCHEMA, createdAt: new Date().toISOString(), settings: { muted: false, lang: 'ru', openAll: false, lastBackup: null }, lessons: {}, words: {}, awards: [], events: [], observations: [] };
 }
-
 export function shuffle(list, rand = Math.random) {
   const a = list.slice();
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
   return a;
 }
+export const lessonState = (s, n) => (s.lessons[n] ??= { step: null, finished: 0, missions: 0 });
+export const isOpen = (s, n) => n === 1 || s.settings.openAll || !!s.lessons[n]?.finished || !!s.lessons[n - 1]?.finished;
+export const nextLesson = (s) => { for (let n = 1; n <= LESSONS; n++) if (!s.lessons[n]?.finished) return n; return LESSONS; };
+export function grant(state, id) { if (state.awards.includes(id)) return false; state.awards.push(id); return true; }
 
-// Четыре хода: каждый герой дважды цель, один раз слева и один раз справа.
-export function makeRounds(actors, rand = Math.random) {
-  const pairs = actors.flatMap((target) => ['left', 'right'].map((side) => ({ target, side })));
-  return shuffle(pairs, rand).map((p, i) => ({ ...p, id: 'r' + (i + 1) }));
+/* Ход: нужно найти все верные картинки (по порядку или нет). После двух промахов верная картинка подсвечивается. */
+export const newTurn = (targets, ordered = false) => ({ left: targets.slice(), ordered, tries: 0, hint: false, done: false });
+export function choose(t, pic) {
+  if (t.done) return { t, hit: false };
+  const ok = t.ordered ? t.left[0] === pic : t.left.includes(pic);
+  if (ok) { const left = t.left.slice(); left.splice(left.indexOf(pic), 1); return { t: { ...t, left, hint: t.hint && left.length > 0, done: left.length === 0 }, hit: true }; }
+  const tries = t.tries + 1; return { t: { ...t, tries, hint: tries >= 2 }, hit: false };
 }
+export const outcome = (t) => OUT[Math.min(t.tries, 2)];
 
-export const newTurn = () => ({ phase: 'idle', heard: false, attempt: 0, replays: 0, firstChoice: null, outcome: null });
-
-export function newRun(cfg, actors, { demo = true, variant = 0, rand } = {}) {
-  return { runId: uid(), variant, stage: demo ? 'demo' : 'rounds', demoIndex: 0, index: 0, rounds: makeRounds(actors, rand).slice(0, cfg.rounds), turn: newTurn() };
+/* Повторения: слово становится нужным через 1, 2, 4 и 7 занятий. Мест в разминке меньше, чем слов, поэтому первыми идут те,
+   что возвращались реже всего. Не узнала сразу: слово снова в очереди на следующем занятии. Ничего не отнимаем. */
+const GAP = [1, 2, 4, 7];
+export function learn(state, id, n) { const w = (state.words[id] ??= { s: 0, due: n + 1, seen: 0, right: 0 }); w.seen++; return w; }
+export function answer(state, id, n, first) {
+  const w = learn(state, id, n);
+  if (first) { w.right++; w.due = Math.max(w.due, n + GAP[Math.min(w.s, 3)]); if (w.s < 4) w.s++; } else { w.s = Math.max(0, w.s - 1); w.due = n + 1; }
+  return w;
 }
-
-// Состояния хода: idle → playing → choose → (retry | help) → done.
-export function step(turn, ev, target, maxAttempts = 2) {
-  const t = { ...turn };
-  switch (ev.type) {
-    case 'PLAY':
-      if (!['idle', 'choose', 'retry'].includes(t.phase)) return turn;
-      if (t.heard && t.phase !== 'retry') t.replays += 1;
-      t.phase = 'playing'; return t;
-    case 'PLAYED': if (t.phase !== 'playing') return turn; t.heard = true; t.phase = 'choose'; return t;
-    case 'PLAY_FAILED': if (t.phase !== 'playing') return turn; t.phase = 'idle'; return t;
-    case 'CHOOSE':
-      if (t.phase !== 'choose') return turn;            // пока просьба не прозвучала, касание не считается
-      if (t.firstChoice === null) t.firstChoice = ev.id;
-      if (ev.id === target) {
-        t.outcome = t.attempt > 0 ? 'after_repeat' : t.replays > 0 ? 'after_replay' : 'first';
-        t.phase = 'done'; return t;
-      }
-      t.attempt += 1;
-      if (t.attempt >= maxAttempts) { t.phase = 'help'; t.outcome = 'shown'; } else t.phase = 'retry';
-      return t;
-    case 'SHOWN': if (t.phase !== 'help') return turn; t.phase = 'done'; return t;
-    case 'SKIP': if (t.phase === 'done') return turn; t.outcome = t.outcome || 'skipped'; t.phase = 'done'; return t;
-    case 'PAUSE': if (t.phase === 'help' || t.phase === 'done') return turn; t.phase = 'idle'; return t;
-    default: return turn;
-  }
+export function due(state, words, n, count, rand = Math.random) {
+  const list = shuffle(words.filter((w) => w.l < n), rand).map((w) => ({ w, st: state.words[w.id] || { s: 0, due: w.l + 1, seen: 0 } }));
+  const late = (x) => (x.st.due > n ? 1 : 0), hard = list.filter((x) => x.st.s === 0 && x.st.seen > 1 && !late(x)).slice(0, 2);   // два места для того, что пока трудно
+  const rest = list.filter((x) => !hard.includes(x)).sort((a, b) => late(a) - late(b) || a.st.seen - b.st.seen || a.st.due - b.st.due);
+  return shuffle(hard.concat(rest).slice(0, count), rand).map((x) => x.w);
 }
-
-export function grant(state, id) {
-  if (state.awards.includes(id)) return false;
-  state.awards.push(id); return true;
+const AVOID = [['sister', 'girl'], ['brother', 'boy'], ['slow', 'snail']];
+const clash = (a, b) => AVOID.some((p) => p.includes(a) && p.includes(b));
+export function wordRound(w, words, rand = Math.random) {
+  const pool = shuffle(words.filter((x) => x.l === w.l && x.id !== w.id && (x.g || '') === (w.g || '') && x.pic !== w.pic && !clash(x.id, w.id)), rand), o = [];
+  for (const x of pool) if (o.length < 3 && !o.some((y) => clash(x.id, y.id))) o.push(x);
+  return { s: w.q, k: w.k, w: w.id, t: [w.pic], o: o.map((x) => x.pic) };
 }
-
-export function turnEvent(run, mode, art, voice, place) {
-  const r = run.rounds[run.index], t = run.turn;
-  return { id: run.runId + ':' + r.id, runId: run.runId, roundId: r.id, at: new Date().toISOString(), place, mode, target: r.target, side: r.side, art, voice, firstChoice: t.firstChoice, attempts: t.attempt, replays: t.replays, outcome: t.outcome };
+export function missionRounds(lesson, words, state, rand = Math.random) {
+  const own = words.filter((w) => w.l === lesson.n), R = shuffle(own, rand).slice(0, 5).concat(due(state, words, lesson.n, own.length ? 6 : 11, rand)).map((w) => wordRound(w, words, rand));
+  const hard = shuffle(lesson.mission, rand).slice(0, lesson.n === 1 ? 4 : 2); const all = shuffle(R, rand); const cut = Math.ceil(all.length / 2);
+  return [...all.slice(0, cut), hard[0], ...all.slice(cut), ...hard.slice(1)].filter(Boolean);
 }
-export function addEvent(state, ev) {
-  if (state.events.some((e) => e.id === ev.id)) return false;
-  state.events.push(ev); if (state.events.length > 600) state.events.splice(0, state.events.length - 600);
-  return true;
-}
+export function addEvent(state, e) { state.events.push({ at: new Date().toISOString(), ...e }); if (state.events.length > 1500) state.events.splice(0, state.events.length - 1500); }
 
-// Повторения, которые помещаются: цели прошлой встречи А и той, что была три встречи назад, плюс два места для трудного.
-export function reviewFor(week, weeks) {
-  const g = (n) => (weeks.find((w) => w.week === n) || { goals: [] }).goals.map((goal) => ({ goal, from: n }));
-  return { first: g(week - 1), second: g(week - 3), reserve: 2 };
-}
-
+/* ───── Старый прогресс и копии ───── */
 const isObj = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 const str = (x, max = 80) => typeof x === 'string' && x.length <= max;
 const nat = (x, max = 1e6) => Number.isInteger(x) && x >= 0 && x <= max;
 const date = (x) => str(x, 40) && !Number.isNaN(Date.parse(x));
 
-export function makeBackup(state) {
-  return { app: DB_NAME, formatVersion: SCHEMA, contentVersion: state.contentVersion, exportedAt: new Date().toISOString(), state };
+export function migrate(s) {
+  if (!isObj(s)) return null;
+  if (s.schemaVersion === SCHEMA) return s;
+  if (s.schemaVersion !== 1) return null;
+  const n = freshState(); if (date(s.createdAt)) n.createdAt = s.createdAt;
+  n.settings.muted = !!s.settings?.muted; n.settings.lastBackup = s.settings?.lastBackup || null;
+  n.observations = (s.observations || []).map((o) => ({ ...o, lessonId: '1' }));
+  n.pilot = { awards: s.awards || [], finished: s.lessons?.['01a']?.finished || 0, missions: Object.values(s.missions || {}).reduce((a, m) => a + (m.finished || 0), 0) };
+  return n;
 }
-
-function checkRun(run, known, where, bad) {
-  if (run === null || run === undefined) return;
-  if (!isObj(run) || !str(run.runId) || !nat(run.variant, 50) || !['demo', 'rounds', 'final'].includes(run.stage) || !nat(run.demoIndex, 4) || !nat(run.index, 4) || !Array.isArray(run.rounds) || run.rounds.length > 4) return bad(where + ': ход игры повреждён');
-  if (!run.rounds.every((r) => isObj(r) && str(r.id) && known.actors.includes(r.target) && ['left', 'right'].includes(r.side))) return bad(where + ': неизвестный герой');
-  if (run.stage === 'rounds' && run.index >= run.rounds.length) return bad(where + ': номер хода вне списка');
-  const t = run.turn;
-  if (!isObj(t) || !['idle', 'playing', 'choose', 'retry', 'help', 'done'].includes(t.phase) || typeof t.heard !== 'boolean' || !nat(t.attempt, 9) || !nat(t.replays) || !(t.firstChoice === null || known.actors.includes(t.firstChoice)) || !(t.outcome === null || OUTCOMES.includes(t.outcome))) bad(where + ': состояние хода повреждено');
-}
-
-// Возвращает { ok, errors, state }. Исходное состояние не меняет.
-export function validateBackup(data, known) {
-  const errors = []; const bad = (m) => { errors.push(m); };
+export const makeBackup = (state) => ({ app: DB_NAME, formatVersion: SCHEMA, exportedAt: new Date().toISOString(), state });
+export function validateBackup(data, wordIds) {
+  const errors = [], bad = (m) => { errors.push(m); };
   if (!isObj(data)) return { ok: false, errors: ['Это не файл сохранения'] };
   if (data.app !== DB_NAME) return { ok: false, errors: ['Файл от другого приложения'] };
-  if (data.formatVersion !== SCHEMA) return { ok: false, errors: ['Версия файла не поддерживается: ' + String(data.formatVersion).slice(0, 20)] };
-  if (!str(data.contentVersion, 20) || !date(data.exportedAt)) bad('Нет версии содержания или даты');
-  const s = data.state;
-  if (!isObj(s)) return { ok: false, errors: ['В файле нет прогресса'] };
-  if (s.schemaVersion !== SCHEMA) bad('Версия прогресса не поддерживается');
-  if (!str(s.contentVersion, 20) || !date(s.createdAt)) bad('Нет даты создания');
-  if (!isObj(s.settings) || typeof s.settings.muted !== 'boolean' || !(s.settings.lastBackup === null || date(s.settings.lastBackup))) bad('Настройки повреждены');
-  if (!Array.isArray(s.awards) || !s.awards.every((a) => known.awards.includes(a)) || new Set(s.awards).size !== s.awards.length) bad('Неизвестная награда');
-  if (!isObj(s.lessons)) bad('Нет раздела занятий');
-  else for (const [id, l] of Object.entries(s.lessons)) {
-    if (!known.lessons.includes(id)) { bad('Неизвестное занятие: ' + id.slice(0, 20)); continue; }
-    if (!isObj(l) || !(l.block === null || known.blocks.includes(l.block)) || !Array.isArray(l.seen) || !l.seen.every((b) => known.blocks.includes(b)) || !(l.show === null || ['dance', 'piano'].includes(l.show)) || typeof l.participated !== 'boolean' || !nat(l.finished)) { bad('Занятие повреждено'); continue; }
-    checkRun(l.run, known, 'Первый билет', bad);
-  }
-  if (!isObj(s.missions)) bad('Нет раздела миссий');
-  else for (const [id, m] of Object.entries(s.missions)) {
-    if (!known.missions.includes(id)) { bad('Неизвестная миссия: ' + id.slice(0, 20)); continue; }
-    if (!isObj(m) || !nat(m.runs) || !nat(m.finished)) { bad('Миссия повреждена'); continue; }
-    checkRun(m.run, known, 'Миссия', bad);
-  }
-  if (!Array.isArray(s.events) || s.events.length > 600 || !s.events.every((e) => isObj(e) && str(e.id) && str(e.runId) && str(e.roundId) && date(e.at) && str(e.place) && MODES.includes(e.mode) && known.actors.includes(e.target) && ['left', 'right'].includes(e.side) && ['a', 'b'].includes(e.art) && ['a', 'b'].includes(e.voice) && (e.firstChoice === null || known.actors.includes(e.firstChoice)) && nat(e.attempts, 9) && nat(e.replays) && OUTCOMES.includes(e.outcome))) bad('Журнал ответов повреждён');
-  if (!Array.isArray(s.observations) || s.observations.length > 500 || !s.observations.every((o) => isObj(o) && str(o.id) && date(o.at) && known.lessons.includes(o.lessonId) && Object.keys(SCALES).every((k) => SCALES[k].includes(o[k])) && typeof o.tired === 'boolean' && str(o.note, 2000))) bad('Отметки папы повреждены');
-  return errors.length ? { ok: false, errors } : { ok: true, errors, state: structuredClone(s) };
+  if (![1, SCHEMA].includes(data.formatVersion)) return { ok: false, errors: ['Версия файла не поддерживается: ' + String(data.formatVersion).slice(0, 20)] };
+  if (!date(data.exportedAt)) bad('Нет даты');
+  if (!isObj(data.state) || data.state.schemaVersion !== data.formatVersion) return { ok: false, errors: ['В файле нет прогресса'] };
+  let s; try { s = migrate(structuredClone(data.state)); } catch { return { ok: false, errors: ['Прогресс повреждён'] }; }
+  const award = (a) => /^(lantern|star)-([1-9]|1\d|2[0-4])$/.test(a), num = (k) => /^([1-9]|1\d|2[0-4])$/.test(k);
+  if (!date(s.createdAt)) bad('Нет даты создания');
+  const t = s.settings; if (!isObj(t) || typeof t.muted !== 'boolean' || typeof t.openAll !== 'boolean' || !LANGS.includes(t.lang) || !(t.lastBackup === null || date(t.lastBackup))) bad('Настройки повреждены');
+  if (!Array.isArray(s.awards) || !s.awards.every((a) => str(a) && award(a)) || new Set(s.awards).size !== s.awards.length) bad('Неизвестная награда');
+  if (!isObj(s.lessons) || !Object.entries(s.lessons).every(([k, l]) => num(k) && isObj(l) && (l.step === null || nat(l.step, 40)) && nat(l.finished) && nat(l.missions))) bad('Занятия повреждены');
+  if (!isObj(s.words) || !Object.entries(s.words).every(([k, w]) => wordIds.includes(k) && isObj(w) && nat(w.s, 4) && nat(w.due, 99) && nat(w.seen) && nat(w.right))) bad('Слова повреждены');
+  if (!Array.isArray(s.events) || s.events.length > 1500 || !s.events.every((e) => isObj(e) && date(e.at) && nat(e.n, LESSONS) && PLACES.includes(e.place) && str(e.s, 200) && OUT.includes(e.out) && ['a', 'b'].includes(e.voice) && typeof e.read === 'boolean')) bad('Журнал ответов повреждён');
+  if (!Array.isArray(s.observations) || s.observations.length > 500 || !s.observations.every((o) => isObj(o) && str(o.id) && date(o.at) && str(o.lessonId, 10) && Object.keys(SCALES).every((k) => SCALES[k].includes(o[k])) && typeof o.tired === 'boolean' && str(o.note, 2000))) bad('Отметки папы повреждены');
+  return errors.length ? { ok: false, errors } : { ok: true, errors, state: s };
 }

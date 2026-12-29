@@ -1,0 +1,2719 @@
+{
+"worlds": [
+{
+"a": 1,
+"z": 4,
+"title": "Луг единорогов",
+"bg": "glade"
+},
+{
+"a": 5,
+"z": 8,
+"title": "Школа заклинаний",
+"bg": "school"
+},
+{
+"a": 9,
+"z": 12,
+"title": "Долгая дорога",
+"bg": "road"
+},
+{
+"a": 13,
+"z": 16,
+"title": "Лагерь героев",
+"bg": "camp"
+},
+{
+"a": 17,
+"z": 20,
+"title": "Хитрый дом",
+"bg": "house"
+},
+{
+"a": 21,
+"z": 24,
+"title": "Большое шоу",
+"bg": "stage"
+}
+],
+"lessons": [
+{
+"n": 1,
+"title": "Два билета на шоу",
+"theme": "Артисты",
+"adv": false
+},
+{
+"n": 2,
+"title": "Радуга для единорога",
+"theme": "Цвета",
+"adv": false
+},
+{
+"n": 3,
+"title": "Большой и маленький",
+"theme": "Вежливые слова и размер",
+"adv": false
+},
+{
+"n": 4,
+"title": "Приключение: пропал единорог",
+"theme": "Повторение",
+"adv": true
+},
+{
+"n": 5,
+"title": "Волшебные команды",
+"theme": "Заклинания-команды",
+"adv": false
+},
+{
+"n": 6,
+"title": "Звёзды по счёту",
+"theme": "Числа",
+"adv": false
+},
+{
+"n": 7,
+"title": "Волшебный рюкзак",
+"theme": "Школьные вещи",
+"adv": false
+},
+{
+"n": 8,
+"title": "Приключение: экзамен волшебника",
+"theme": "Повторение",
+"adv": true
+},
+{
+"n": 9,
+"title": "Карта путешественника",
+"theme": "Природа",
+"adv": false
+},
+{
+"n": 10,
+"title": "Кафе «У дракончика»",
+"theme": "Еда",
+"adv": false
+},
+{
+"n": 11,
+"title": "Дорога через мост",
+"theme": "Куда идти",
+"adv": false
+},
+{
+"n": 12,
+"title": "Приключение: сокровище на горе",
+"theme": "Повторение",
+"adv": true
+},
+{
+"n": 13,
+"title": "Зарядка супергероя",
+"theme": "Тело",
+"adv": false
+},
+{
+"n": 14,
+"title": "Что ты умеешь?",
+"theme": "Суперспособности",
+"adv": false
+},
+{
+"n": 15,
+"title": "Мой талант",
+"theme": "Мои занятия",
+"adv": false
+},
+{
+"n": 16,
+"title": "Приключение: спасти друга",
+"theme": "Повторение",
+"adv": true
+},
+{
+"n": 17,
+"title": "Фотоальбом",
+"theme": "Семья",
+"adv": false
+},
+{
+"n": 18,
+"title": "Луми играет в прятки",
+"theme": "Дом",
+"adv": false
+},
+{
+"n": 19,
+"title": "Ловушки и тайники",
+"theme": "Где это",
+"adv": false
+},
+{
+"n": 20,
+"title": "Приключение: ночные гости",
+"theme": "Повторение",
+"adv": true
+},
+{
+"n": 21,
+"title": "Театр лиц",
+"theme": "Чувства",
+"adv": false
+},
+{
+"n": 22,
+"title": "Костюмерная",
+"theme": "Одежда",
+"adv": false
+},
+{
+"n": 23,
+"title": "День артиста",
+"theme": "Мой день",
+"adv": false
+},
+{
+"n": 24,
+"title": "Большое шоу и диплом",
+"theme": "Повторение",
+"adv": true
+}
+],
+"words": [
+{
+"id": "cat",
+"l": 1,
+"en": "cat",
+"uk": "кіт",
+"ru": "кот",
+"de": "die Katze",
+"pic": "cat",
+"q": "Find the cat.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Katze",
+"кот",
+"кіт"
+]
+},
+"k": "find-the-cat-0810d"
+},
+{
+"id": "dog",
+"l": 1,
+"en": "dog",
+"uk": "собака",
+"ru": "собака",
+"de": "der Hund",
+"pic": "dog",
+"q": "Find the dog.",
+"k": "find-the-dog-815d2"
+},
+{
+"id": "unicorn",
+"l": 1,
+"en": "unicorn",
+"uk": "єдиноріг",
+"ru": "единорог",
+"de": "das Einhorn",
+"pic": "unicorn",
+"q": "Find the unicorn.",
+"cmp": {
+"kind": "meaning",
+"w": [
+"ein Horn",
+"один рог",
+"один ріг"
+]
+},
+"k": "find-the-unicorn-4c954"
+},
+{
+"id": "horse",
+"l": 1,
+"en": "horse",
+"uk": "кінь",
+"ru": "лошадь",
+"de": "das Pferd",
+"pic": "horse",
+"q": "Find the horse.",
+"k": "find-the-horse-01450"
+},
+{
+"id": "mouse",
+"l": 1,
+"en": "mouse",
+"uk": "миша",
+"ru": "мышь",
+"de": "die Maus",
+"pic": "mouse",
+"q": "Where’s the mouse?",
+"cmp": {
+"kind": "listen",
+"w": [
+"Maus"
+]
+},
+"k": "wheres-the-mouse-7651f"
+},
+{
+"id": "fish",
+"l": 1,
+"en": "fish",
+"uk": "риба",
+"ru": "рыба",
+"de": "der Fisch",
+"pic": "fish",
+"q": "Where’s the fish?",
+"cmp": {
+"kind": "listen",
+"w": [
+"Fisch"
+]
+},
+"k": "wheres-the-fish-db168"
+},
+{
+"id": "bird",
+"l": 1,
+"en": "bird",
+"uk": "птах",
+"ru": "птица",
+"de": "der Vogel",
+"pic": "bird",
+"q": "Where’s the bird?",
+"k": "wheres-the-bird-7874c"
+},
+{
+"id": "rabbit",
+"l": 1,
+"en": "rabbit",
+"uk": "кролик",
+"ru": "кролик",
+"de": "das Kaninchen",
+"pic": "rabbit",
+"q": "Find the rabbit.",
+"k": "find-the-rabbit-b8f06"
+},
+{
+"id": "frog",
+"l": 1,
+"en": "frog",
+"uk": "жаба",
+"ru": "лягушка",
+"de": "der Frosch",
+"pic": "frog",
+"q": "Where’s the frog?",
+"cmp": {
+"kind": "listen",
+"w": [
+"Frosch"
+]
+},
+"k": "wheres-the-frog-4c6b2"
+},
+{
+"id": "owl",
+"l": 1,
+"en": "owl",
+"uk": "сова",
+"ru": "сова",
+"de": "die Eule",
+"pic": "owl",
+"q": "Where’s the owl?",
+"k": "wheres-the-owl-1add0"
+},
+{
+"id": "red",
+"l": 2,
+"en": "red",
+"uk": "червоний",
+"ru": "красный",
+"de": "rot",
+"pic": "red:yarn",
+"q": "Show me red.",
+"k": "show-me-red-6ad16"
+},
+{
+"id": "blue",
+"l": 2,
+"en": "blue",
+"uk": "синій",
+"ru": "синий",
+"de": "blau",
+"pic": "blue:yarn",
+"q": "Show me blue.",
+"cmp": {
+"kind": "listen",
+"w": [
+"blau"
+]
+},
+"k": "show-me-blue-61bea"
+},
+{
+"id": "green",
+"l": 2,
+"en": "green",
+"uk": "зелений",
+"ru": "зелёный",
+"de": "grün",
+"pic": "green:yarn",
+"q": "Show me green.",
+"cmp": {
+"kind": "listen",
+"w": [
+"grün"
+]
+},
+"k": "show-me-green-3a574"
+},
+{
+"id": "yellow",
+"l": 2,
+"en": "yellow",
+"uk": "жовтий",
+"ru": "жёлтый",
+"de": "gelb",
+"pic": "yellow:yarn",
+"q": "Show me yellow.",
+"k": "show-me-yellow-fff88"
+},
+{
+"id": "white",
+"l": 2,
+"en": "white",
+"uk": "білий",
+"ru": "белый",
+"de": "weiss",
+"pic": "white:yarn",
+"q": "Show me white.",
+"cmp": {
+"kind": "listen",
+"w": [
+"weiss"
+]
+},
+"k": "show-me-white-0f2b4"
+},
+{
+"id": "black",
+"l": 2,
+"en": "black",
+"uk": "чорний",
+"ru": "чёрный",
+"de": "schwarz",
+"pic": "black:yarn",
+"q": "Show me black.",
+"k": "show-me-black-535a0"
+},
+{
+"id": "pink",
+"l": 2,
+"en": "pink",
+"uk": "рожевий",
+"ru": "розовый",
+"de": "pink",
+"pic": "pink:yarn",
+"q": "Show me pink.",
+"cmp": {
+"kind": "listen",
+"w": [
+"pink"
+]
+},
+"k": "show-me-pink-58d05"
+},
+{
+"id": "orange",
+"l": 2,
+"en": "orange",
+"uk": "помаранчевий",
+"ru": "оранжевый",
+"de": "orange",
+"pic": "orange:yarn",
+"q": "Show me orange.",
+"cmp": {
+"kind": "listen",
+"w": [
+"orange",
+"оранжевый"
+]
+},
+"k": "show-me-orange-8250e"
+},
+{
+"id": "purple",
+"l": 2,
+"en": "purple",
+"uk": "фіолетовий",
+"ru": "фиолетовый",
+"de": "lila",
+"pic": "purple:yarn",
+"q": "Show me purple.",
+"k": "show-me-purple-d3daa"
+},
+{
+"id": "brown",
+"l": 2,
+"en": "brown",
+"uk": "коричневий",
+"ru": "коричневый",
+"de": "braun",
+"pic": "brown:yarn",
+"q": "Show me brown.",
+"cmp": {
+"kind": "listen",
+"w": [
+"braun"
+]
+},
+"k": "show-me-brown-f7fa7"
+},
+{
+"id": "hello",
+"l": 3,
+"en": "hello",
+"uk": "привіт",
+"ru": "привет",
+"de": "hallo",
+"pic": "lumi_hello",
+"q": "Lumi says hello.",
+"cmp": {
+"kind": "listen",
+"w": [
+"hallo"
+]
+},
+"g": "say",
+"k": "lumi-says-hello-091d4"
+},
+{
+"id": "goodbye",
+"l": 3,
+"en": "goodbye",
+"uk": "до побачення",
+"ru": "до свидания",
+"de": "auf Wiedersehen",
+"pic": "lumi_bye",
+"q": "Lumi says goodbye.",
+"g": "say",
+"k": "lumi-says-goodbye-c45ab"
+},
+{
+"id": "yes",
+"l": 3,
+"en": "yes",
+"uk": "так",
+"ru": "да",
+"de": "ja",
+"pic": "lumi_yes",
+"q": "Lumi says yes.",
+"g": "say",
+"k": "lumi-says-yes-51849"
+},
+{
+"id": "no",
+"l": 3,
+"en": "no",
+"uk": "ні",
+"ru": "нет",
+"de": "nein",
+"pic": "lumi_no",
+"q": "Lumi says no.",
+"g": "say",
+"k": "lumi-says-no-77960"
+},
+{
+"id": "please",
+"l": 3,
+"en": "please",
+"uk": "будь ласка",
+"ru": "пожалуйста",
+"de": "bitte",
+"pic": "lumi_please",
+"q": "Lumi says please.",
+"g": "say",
+"k": "lumi-says-please-63a3f"
+},
+{
+"id": "thank_you",
+"l": 3,
+"en": "thank you",
+"uk": "дякую",
+"ru": "спасибо",
+"de": "danke",
+"pic": "lumi_thanks",
+"q": "Lumi says thank you.",
+"cmp": {
+"kind": "listen",
+"w": [
+"danke"
+]
+},
+"g": "say",
+"k": "lumi-says-thank-you-b2697"
+},
+{
+"id": "big",
+"l": 3,
+"en": "big",
+"uk": "великий",
+"ru": "большой",
+"de": "gross",
+"pic": "big.dog",
+"q": "Find the big dog.",
+"g": "size",
+"k": "find-the-big-dog-f6ac8"
+},
+{
+"id": "little",
+"l": 3,
+"en": "little",
+"uk": "маленький",
+"ru": "маленький",
+"de": "klein",
+"pic": "small.dog",
+"q": "Find the little dog.",
+"g": "size",
+"k": "find-the-little-dog-1b778"
+},
+{
+"id": "long",
+"l": 3,
+"en": "long",
+"uk": "довгий",
+"ru": "длинный",
+"de": "lang",
+"pic": "pencil_long",
+"q": "Find the long pencil.",
+"cmp": {
+"kind": "listen",
+"w": [
+"lang"
+]
+},
+"g": "size",
+"k": "find-the-long-pencil-385d5"
+},
+{
+"id": "short",
+"l": 3,
+"en": "short",
+"uk": "короткий",
+"ru": "короткий",
+"de": "kurz",
+"pic": "pencil_short",
+"q": "Find the short pencil.",
+"g": "size",
+"k": "find-the-short-pencil-1b47c"
+},
+{
+"id": "stand_up",
+"l": 5,
+"en": "stand up",
+"uk": "встань",
+"ru": "встань",
+"de": "steh auf",
+"pic": "lumi_stand",
+"q": "Stand up, please!",
+"k": "stand-up-please-59c2a"
+},
+{
+"id": "sit_down",
+"l": 5,
+"en": "sit down",
+"uk": "сідай",
+"ru": "садись",
+"de": "setz dich",
+"pic": "lumi_sit",
+"q": "Sit down, please!",
+"k": "sit-down-please-03170"
+},
+{
+"id": "jump",
+"l": 5,
+"en": "jump",
+"uk": "стрибай",
+"ru": "прыгай",
+"de": "spring",
+"pic": "lumi_jump",
+"q": "Jump, Lumi!",
+"k": "jump-lumi-b6996"
+},
+{
+"id": "turn_around",
+"l": 5,
+"en": "turn around",
+"uk": "повернися",
+"ru": "повернись",
+"de": "dreh dich um",
+"pic": "lumi_turn",
+"q": "Turn around, Lumi!",
+"k": "turn-around-lumi-c667b"
+},
+{
+"id": "stop",
+"l": 5,
+"en": "stop",
+"uk": "стоп",
+"ru": "стоп",
+"de": "stopp",
+"pic": "lumi_stop",
+"q": "Stop, please!",
+"cmp": {
+"kind": "listen",
+"w": [
+"stopp",
+"стоп"
+]
+},
+"k": "stop-please-576c8"
+},
+{
+"id": "clap",
+"l": 5,
+"en": "clap",
+"uk": "плескай у долоні",
+"ru": "хлопай в ладоши",
+"de": "klatsch in die Hände",
+"pic": "lumi_clap",
+"q": "Clap your hands!",
+"k": "clap-your-hands-a95f7"
+},
+{
+"id": "look",
+"l": 5,
+"en": "look",
+"uk": "дивись",
+"ru": "смотри",
+"de": "schau",
+"pic": "lumi_look",
+"q": "Look at that!",
+"k": "look-at-that-4a17d"
+},
+{
+"id": "listen",
+"l": 5,
+"en": "listen",
+"uk": "слухай",
+"ru": "слушай",
+"de": "hör zu",
+"pic": "lumi_listen",
+"q": "Listen, Lumi!",
+"k": "listen-lumi-3012f"
+},
+{
+"id": "wave",
+"l": 5,
+"en": "wave",
+"uk": "помахай",
+"ru": "помаши",
+"de": "wink",
+"pic": "lumi_hello",
+"q": "Wave to your friend!",
+"k": "wave-to-your-friend-f7e3a"
+},
+{
+"id": "touch",
+"l": 5,
+"en": "touch",
+"uk": "торкнися",
+"ru": "потрогай",
+"de": "berühre",
+"pic": "lumi_touch",
+"q": "Touch the star!",
+"k": "touch-the-star-68880"
+},
+{
+"id": "one",
+"l": 6,
+"en": "one",
+"uk": "один",
+"ru": "один",
+"de": "eins",
+"pic": "#1",
+"q": "Show me one.",
+"k": "show-me-one-4bebb"
+},
+{
+"id": "two",
+"l": 6,
+"en": "two",
+"uk": "два",
+"ru": "два",
+"de": "zwei",
+"pic": "#2",
+"q": "Show me two.",
+"k": "show-me-two-c0cc5"
+},
+{
+"id": "three",
+"l": 6,
+"en": "three",
+"uk": "три",
+"ru": "три",
+"de": "drei",
+"pic": "#3",
+"q": "Show me three.",
+"cmp": {
+"kind": "listen",
+"w": [
+"три"
+]
+},
+"k": "show-me-three-db623"
+},
+{
+"id": "four",
+"l": 6,
+"en": "four",
+"uk": "чотири",
+"ru": "четыре",
+"de": "vier",
+"pic": "#4",
+"q": "Show me four.",
+"cmp": {
+"kind": "listen",
+"w": [
+"vier"
+]
+},
+"k": "show-me-four-6daf1"
+},
+{
+"id": "five",
+"l": 6,
+"en": "five",
+"uk": "п'ять",
+"ru": "пять",
+"de": "fünf",
+"pic": "#5",
+"q": "Show me five.",
+"k": "show-me-five-53f9a"
+},
+{
+"id": "six",
+"l": 6,
+"en": "six",
+"uk": "шість",
+"ru": "шесть",
+"de": "sechs",
+"pic": "#6",
+"q": "Show me six.",
+"cmp": {
+"kind": "listen",
+"w": [
+"sechs"
+]
+},
+"k": "show-me-six-c8824"
+},
+{
+"id": "seven",
+"l": 6,
+"en": "seven",
+"uk": "сім",
+"ru": "семь",
+"de": "sieben",
+"pic": "#7",
+"q": "Show me seven.",
+"cmp": {
+"kind": "listen",
+"w": [
+"sieben"
+]
+},
+"k": "show-me-seven-9bee3"
+},
+{
+"id": "eight",
+"l": 6,
+"en": "eight",
+"uk": "вісім",
+"ru": "восемь",
+"de": "acht",
+"pic": "#8",
+"q": "Show me eight.",
+"k": "show-me-eight-b3fbe"
+},
+{
+"id": "nine",
+"l": 6,
+"en": "nine",
+"uk": "дев'ять",
+"ru": "девять",
+"de": "neun",
+"pic": "#9",
+"q": "Show me nine.",
+"cmp": {
+"kind": "listen",
+"w": [
+"neun"
+]
+},
+"k": "show-me-nine-ce3de"
+},
+{
+"id": "ten",
+"l": 6,
+"en": "ten",
+"uk": "десять",
+"ru": "десять",
+"de": "zehn",
+"pic": "#10",
+"q": "Show me ten.",
+"k": "show-me-ten-ae62f"
+},
+{
+"id": "book",
+"l": 7,
+"en": "book",
+"uk": "книга",
+"ru": "книга",
+"de": "das Buch",
+"pic": "blue:book",
+"q": "Where’s my book?",
+"cmp": {
+"kind": "listen",
+"w": [
+"Buch"
+]
+},
+"k": "wheres-my-book-fba43"
+},
+{
+"id": "pen",
+"l": 7,
+"en": "pen",
+"uk": "кулькова ручка",
+"ru": "шариковая ручка",
+"de": "der Kugelschreiber",
+"pic": "purple:pen",
+"q": "Where’s my pen?",
+"k": "wheres-my-pen-eca6c"
+},
+{
+"id": "pencil",
+"l": 7,
+"en": "pencil",
+"uk": "олівець",
+"ru": "карандаш",
+"de": "der Bleistift",
+"pic": "yellow:pencil",
+"q": "Where’s my pencil?",
+"k": "wheres-my-pencil-88f6a"
+},
+{
+"id": "bag",
+"l": 7,
+"en": "bag",
+"uk": "сумка",
+"ru": "сумка",
+"de": "die Tasche",
+"pic": "red:bag",
+"q": "Where’s my bag?",
+"k": "wheres-my-bag-45351"
+},
+{
+"id": "school",
+"l": 7,
+"en": "school",
+"uk": "школа",
+"ru": "школа",
+"de": "die Schule",
+"pic": "school",
+"q": "This is my school.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Schule",
+"школа"
+]
+},
+"k": "this-is-my-school-0247f"
+},
+{
+"id": "teacher",
+"l": 7,
+"en": "teacher",
+"uk": "вчителька",
+"ru": "учительница",
+"de": "die Lehrerin",
+"pic": "teacher",
+"q": "This is my teacher.",
+"k": "this-is-my-teacher-dd219"
+},
+{
+"id": "friend",
+"l": 7,
+"en": "friend",
+"uk": "подруга",
+"ru": "подруга",
+"de": "die Freundin",
+"pic": "friend",
+"q": "This is my friend.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Freundin"
+]
+},
+"k": "this-is-my-friend-c83cc"
+},
+{
+"id": "paper",
+"l": 7,
+"en": "paper",
+"uk": "папір",
+"ru": "бумага",
+"de": "das Papier",
+"pic": "paper",
+"q": "I need some paper.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Papier",
+"папір"
+]
+},
+"k": "i-need-some-paper-dbf4a"
+},
+{
+"id": "scissors",
+"l": 7,
+"en": "scissors",
+"uk": "ножиці",
+"ru": "ножницы",
+"de": "die Schere",
+"pic": "scissors",
+"q": "I need the scissors.",
+"k": "i-need-the-scissors-04726"
+},
+{
+"id": "ruler",
+"l": 7,
+"en": "ruler",
+"uk": "лінійка",
+"ru": "линейка",
+"de": "das Lineal",
+"pic": "ruler",
+"q": "I need a ruler.",
+"k": "i-need-a-ruler-65f21"
+},
+{
+"id": "tree",
+"l": 9,
+"en": "tree",
+"uk": "дерево",
+"ru": "дерево",
+"de": "der Baum",
+"pic": "tree",
+"q": "I can see a tree.",
+"k": "i-can-see-a-tree-847a6"
+},
+{
+"id": "river",
+"l": 9,
+"en": "river",
+"uk": "річка",
+"ru": "река",
+"de": "der Fluss",
+"pic": "river",
+"q": "I can see a river.",
+"k": "i-can-see-a-river-c2b23"
+},
+{
+"id": "mountain",
+"l": 9,
+"en": "mountain",
+"uk": "гора",
+"ru": "гора",
+"de": "der Berg",
+"pic": "mountain",
+"q": "I can see a mountain.",
+"k": "i-can-see-a-mountain-733d7"
+},
+{
+"id": "forest",
+"l": 9,
+"en": "forest",
+"uk": "ліс",
+"ru": "лес",
+"de": "der Wald",
+"pic": "forest",
+"q": "I can see a forest.",
+"k": "i-can-see-a-forest-722de"
+},
+{
+"id": "sun",
+"l": 9,
+"en": "sun",
+"uk": "сонце",
+"ru": "солнце",
+"de": "die Sonne",
+"pic": "sun",
+"q": "I can see the sun.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Sonne"
+]
+},
+"k": "i-can-see-the-sun-069d9"
+},
+{
+"id": "moon",
+"l": 9,
+"en": "moon",
+"uk": "місяць",
+"ru": "луна",
+"de": "der Mond",
+"pic": "moon",
+"q": "I can see the moon.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Mond"
+]
+},
+"k": "i-can-see-the-moon-e3b95"
+},
+{
+"id": "star",
+"l": 9,
+"en": "star",
+"uk": "зірка",
+"ru": "звезда",
+"de": "der Stern",
+"pic": "star_s",
+"q": "I can see a star.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Stern"
+]
+},
+"k": "i-can-see-a-star-a810f"
+},
+{
+"id": "flower",
+"l": 9,
+"en": "flower",
+"uk": "квітка",
+"ru": "цветок",
+"de": "die Blume",
+"pic": "flower_w",
+"q": "I can see a flower.",
+"k": "i-can-see-a-flower-cf29e"
+},
+{
+"id": "cloud",
+"l": 9,
+"en": "cloud",
+"uk": "хмара",
+"ru": "облако",
+"de": "die Wolke",
+"pic": "cloud_s",
+"q": "I can see a cloud.",
+"k": "i-can-see-a-cloud-b0859"
+},
+{
+"id": "rain",
+"l": 9,
+"en": "rain",
+"uk": "дощ",
+"ru": "дождь",
+"de": "der Regen",
+"pic": "rain",
+"q": "I can see the rain.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Regen"
+]
+},
+"k": "i-can-see-the-rain-5aa97"
+},
+{
+"id": "apple",
+"l": 10,
+"en": "apple",
+"uk": "яблуко",
+"ru": "яблоко",
+"de": "der Apfel",
+"pic": "apple",
+"q": "I’d like an apple.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Apfel"
+]
+},
+"k": "id-like-an-apple-f04a9"
+},
+{
+"id": "bread",
+"l": 10,
+"en": "bread",
+"uk": "хліб",
+"ru": "хлеб",
+"de": "das Brot",
+"pic": "bread",
+"q": "I’d like some bread.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Brot"
+]
+},
+"k": "id-like-some-bread-91fb9"
+},
+{
+"id": "milk",
+"l": 10,
+"en": "milk",
+"uk": "молоко",
+"ru": "молоко",
+"de": "die Milch",
+"pic": "milk",
+"q": "I’d like some milk.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Milch",
+"молоко"
+]
+},
+"k": "id-like-some-milk-f9ff6"
+},
+{
+"id": "water",
+"l": 10,
+"en": "water",
+"uk": "вода",
+"ru": "вода",
+"de": "das Wasser",
+"pic": "water",
+"q": "I’d like some water.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Wasser",
+"вода"
+]
+},
+"k": "id-like-some-water-c6575"
+},
+{
+"id": "cheese",
+"l": 10,
+"en": "cheese",
+"uk": "сир",
+"ru": "сыр",
+"de": "der Käse",
+"pic": "cheese",
+"q": "I’d like some cheese.",
+"k": "id-like-some-cheese-e482f"
+},
+{
+"id": "banana",
+"l": 10,
+"en": "banana",
+"uk": "банан",
+"ru": "банан",
+"de": "die Banane",
+"pic": "banana",
+"q": "I’d like a banana.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Banane",
+"банан"
+]
+},
+"k": "id-like-a-banana-804d3"
+},
+{
+"id": "cake",
+"l": 10,
+"en": "cake",
+"uk": "торт",
+"ru": "торт",
+"de": "die Torte",
+"pic": "cake",
+"q": "I’d like some cake.",
+"k": "id-like-some-cake-981d0"
+},
+{
+"id": "egg",
+"l": 10,
+"en": "egg",
+"uk": "яйце",
+"ru": "яйцо",
+"de": "das Ei",
+"pic": "egg",
+"q": "I’d like an egg.",
+"k": "id-like-an-egg-97058"
+},
+{
+"id": "soup",
+"l": 10,
+"en": "soup",
+"uk": "суп",
+"ru": "суп",
+"de": "die Suppe",
+"pic": "soup",
+"q": "I’d like some soup.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Suppe",
+"суп"
+]
+},
+"k": "id-like-some-soup-610ea"
+},
+{
+"id": "ice_cream",
+"l": 10,
+"en": "ice cream",
+"uk": "морозиво",
+"ru": "мороженое",
+"de": "die Glace",
+"pic": "ice_cream",
+"q": "I’d like some ice cream.",
+"k": "id-like-some-ice-cream-a46aa"
+},
+{
+"id": "go",
+"l": 11,
+"en": "go",
+"uk": "рушай",
+"ru": "вперёд",
+"de": "los",
+"pic": "lumi_go",
+"q": "Go, Lumi, go!",
+"k": "go-lumi-go-bf087"
+},
+{
+"id": "run",
+"l": 11,
+"en": "run",
+"uk": "біжи",
+"ru": "беги",
+"de": "renn",
+"pic": "lumi_run",
+"q": "Run, Lumi, run!",
+"cmp": {
+"kind": "listen",
+"w": [
+"renn"
+]
+},
+"k": "run-lumi-run-d3847"
+},
+{
+"id": "walk",
+"l": 11,
+"en": "walk",
+"uk": "іди кроком",
+"ru": "иди шагом",
+"de": "geh im Schritttempo",
+"pic": "lumi_walk",
+"q": "Walk, please!",
+"k": "walk-please-228a7"
+},
+{
+"id": "left",
+"l": 11,
+"en": "left",
+"uk": "ліворуч",
+"ru": "налево",
+"de": "links",
+"pic": "arrow_left",
+"q": "Go left!",
+"k": "go-left-b71b2"
+},
+{
+"id": "right",
+"l": 11,
+"en": "right",
+"uk": "праворуч",
+"ru": "направо",
+"de": "rechts",
+"pic": "arrow_right",
+"q": "Go right!",
+"k": "go-right-5376b"
+},
+{
+"id": "up",
+"l": 11,
+"en": "up",
+"uk": "вгору",
+"ru": "вверх",
+"de": "nach oben",
+"pic": "arrow_up",
+"q": "Go up!",
+"k": "go-up-bd54a"
+},
+{
+"id": "down",
+"l": 11,
+"en": "down",
+"uk": "вниз",
+"ru": "вниз",
+"de": "nach unten",
+"pic": "arrow_down",
+"q": "Go down!",
+"k": "go-down-827ab"
+},
+{
+"id": "fast",
+"l": 11,
+"en": "fast",
+"uk": "швидко",
+"ru": "быстро",
+"de": "schnell",
+"pic": "fast",
+"q": "The rabbit is fast.",
+"k": "the-rabbit-is-fast-6dd5d"
+},
+{
+"id": "slow",
+"l": 11,
+"en": "slow",
+"uk": "повільно",
+"ru": "медленно",
+"de": "langsam",
+"pic": "slow",
+"q": "The snail is slow.",
+"k": "the-snail-is-slow-d78be"
+},
+{
+"id": "bridge",
+"l": 11,
+"en": "bridge",
+"uk": "міст",
+"ru": "мост",
+"de": "die Brücke",
+"pic": "bridge",
+"q": "Go over the bridge!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Brücke"
+]
+},
+"k": "go-over-the-bridge-53541"
+},
+{
+"id": "head",
+"l": 13,
+"en": "head",
+"uk": "голова",
+"ru": "голова",
+"de": "der Kopf",
+"pic": "head",
+"q": "Touch your head!",
+"k": "touch-your-head-ef00f"
+},
+{
+"id": "hand",
+"l": 13,
+"en": "hand",
+"uk": "кисть руки",
+"ru": "кисть руки",
+"de": "die Hand",
+"pic": "hand",
+"q": "Show me your hand!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Hand"
+]
+},
+"k": "show-me-your-hand-48a02"
+},
+{
+"id": "foot",
+"l": 13,
+"en": "foot",
+"uk": "стопа",
+"ru": "стопа",
+"de": "der Fuss",
+"pic": "foot",
+"q": "Touch your foot!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Fuss"
+]
+},
+"k": "touch-your-foot-94567"
+},
+{
+"id": "arm",
+"l": 13,
+"en": "arm",
+"uk": "рука",
+"ru": "рука",
+"de": "der Arm",
+"pic": "arm",
+"q": "Show me your arm!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Arm"
+]
+},
+"k": "show-me-your-arm-ad1cf"
+},
+{
+"id": "leg",
+"l": 13,
+"en": "leg",
+"uk": "нога",
+"ru": "нога",
+"de": "das Bein",
+"pic": "leg",
+"q": "Touch your leg!",
+"k": "touch-your-leg-995c5"
+},
+{
+"id": "eye",
+"l": 13,
+"en": "eye",
+"uk": "око",
+"ru": "глаз",
+"de": "das Auge",
+"pic": "eye",
+"q": "Close one eye!",
+"k": "close-one-eye-09e70"
+},
+{
+"id": "nose",
+"l": 13,
+"en": "nose",
+"uk": "ніс",
+"ru": "нос",
+"de": "die Nase",
+"pic": "nose",
+"q": "Touch your nose!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Nase",
+"нос",
+"ніс"
+]
+},
+"k": "touch-your-nose-44f7e"
+},
+{
+"id": "mouth",
+"l": 13,
+"en": "mouth",
+"uk": "рот",
+"ru": "рот",
+"de": "der Mund",
+"pic": "mouth",
+"q": "Open your mouth!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Mund"
+]
+},
+"k": "open-your-mouth-a69ec"
+},
+{
+"id": "ear",
+"l": 13,
+"en": "ear",
+"uk": "вухо",
+"ru": "ухо",
+"de": "das Ohr",
+"pic": "ear",
+"q": "Touch your ear!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Ohr"
+]
+},
+"k": "touch-your-ear-944d9"
+},
+{
+"id": "hair",
+"l": 13,
+"en": "hair",
+"uk": "волосся",
+"ru": "волосы",
+"de": "die Haare",
+"pic": "hair",
+"q": "Touch your hair!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Haare"
+]
+},
+"k": "touch-your-hair-04238"
+},
+{
+"id": "swim",
+"l": 14,
+"en": "swim",
+"uk": "плавати",
+"ru": "плавать",
+"de": "schwimmen",
+"pic": "swim",
+"q": "She can swim.",
+"cmp": {
+"kind": "listen",
+"w": [
+"schwimmen"
+]
+},
+"k": "she-can-swim-575ad"
+},
+{
+"id": "dance",
+"l": 14,
+"en": "dance",
+"uk": "танцювати",
+"ru": "танцевать",
+"de": "tanzen",
+"pic": "dance",
+"q": "She can dance.",
+"cmp": {
+"kind": "listen",
+"w": [
+"tanzen",
+"танцевать",
+"танцювати"
+]
+},
+"k": "she-can-dance-134bb"
+},
+{
+"id": "sing",
+"l": 14,
+"en": "sing",
+"uk": "співати",
+"ru": "петь",
+"de": "singen",
+"pic": "sing",
+"q": "She can sing.",
+"cmp": {
+"kind": "listen",
+"w": [
+"singen"
+]
+},
+"k": "she-can-sing-7075b"
+},
+{
+"id": "fly",
+"l": 14,
+"en": "fly",
+"uk": "літати",
+"ru": "летать",
+"de": "fliegen",
+"pic": "fly",
+"q": "She can fly.",
+"cmp": {
+"kind": "listen",
+"w": [
+"fliegen"
+]
+},
+"k": "she-can-fly-f4896"
+},
+{
+"id": "climb",
+"l": 14,
+"en": "climb",
+"uk": "лазити",
+"ru": "лазать",
+"de": "klettern",
+"pic": "climb",
+"q": "She can climb.",
+"k": "she-can-climb-bb4df"
+},
+{
+"id": "play",
+"l": 14,
+"en": "play",
+"uk": "грати",
+"ru": "играть",
+"de": "spielen",
+"pic": "play",
+"q": "She can play.",
+"k": "she-can-play-332b3"
+},
+{
+"id": "draw",
+"l": 14,
+"en": "draw",
+"uk": "малювати",
+"ru": "рисовать",
+"de": "zeichnen",
+"pic": "draw",
+"q": "She can draw.",
+"k": "she-can-draw-6d821"
+},
+{
+"id": "ride",
+"l": 14,
+"en": "ride",
+"uk": "їздити верхи",
+"ru": "ездить верхом",
+"de": "reiten",
+"pic": "ride",
+"q": "She can ride.",
+"cmp": {
+"kind": "listen",
+"w": [
+"reiten"
+]
+},
+"k": "she-can-ride-8f8f9"
+},
+{
+"id": "throw",
+"l": 14,
+"en": "throw",
+"uk": "кидати",
+"ru": "бросать",
+"de": "werfen",
+"pic": "throw",
+"q": "She can throw the ball.",
+"k": "she-can-throw-the-ball-3537f"
+},
+{
+"id": "catch",
+"l": 14,
+"en": "catch",
+"uk": "ловити",
+"ru": "ловить",
+"de": "fangen",
+"pic": "catch",
+"q": "She can catch the ball.",
+"k": "she-can-catch-the-ball-dc24c"
+},
+{
+"id": "ballet",
+"l": 15,
+"en": "ballet",
+"uk": "балет",
+"ru": "балет",
+"de": "das Ballett",
+"pic": "ballet",
+"q": "I love ballet.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Ballett",
+"балет"
+]
+},
+"k": "i-love-ballet-fa8df"
+},
+{
+"id": "piano",
+"l": 15,
+"en": "piano",
+"uk": "піаніно",
+"ru": "пианино",
+"de": "das Klavier",
+"pic": "piano_s",
+"q": "I play the piano.",
+"cmp": {
+"kind": "listen",
+"w": [
+"пианино",
+"піаніно"
+]
+},
+"k": "i-play-the-piano-b104f"
+},
+{
+"id": "pool",
+"l": 15,
+"en": "pool",
+"uk": "басейн",
+"ru": "бассейн",
+"de": "der Pool",
+"pic": "pool",
+"q": "I’m at the pool.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Pool"
+]
+},
+"k": "im-at-the-pool-31a79"
+},
+{
+"id": "music",
+"l": 15,
+"en": "music",
+"uk": "музика",
+"ru": "музыка",
+"de": "die Musik",
+"pic": "music",
+"q": "I like music.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Musik",
+"музыка",
+"музика"
+]
+},
+"k": "i-like-music-e9271"
+},
+{
+"id": "team",
+"l": 15,
+"en": "team",
+"uk": "команда",
+"ru": "команда",
+"de": "das Team",
+"pic": "team",
+"q": "This is my team.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Team"
+]
+},
+"k": "this-is-my-team-aab92"
+},
+{
+"id": "love",
+"l": 15,
+"en": "love",
+"uk": "любити",
+"ru": "любить",
+"de": "lieben",
+"pic": "love",
+"q": "I love you!",
+"cmp": {
+"kind": "listen",
+"w": [
+"lieben"
+]
+},
+"k": "i-love-you-29b38"
+},
+{
+"id": "ball",
+"l": 15,
+"en": "ball",
+"uk": "м'яч",
+"ru": "мяч",
+"de": "der Ball",
+"pic": "red:ball",
+"q": "I like my ball.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Ball"
+]
+},
+"k": "i-like-my-ball-76ccc"
+},
+{
+"id": "bike",
+"l": 15,
+"en": "bike",
+"uk": "велосипед",
+"ru": "велосипед",
+"de": "das Velo",
+"pic": "bike",
+"q": "I ride my bike.",
+"k": "i-ride-my-bike-dad30"
+},
+{
+"id": "guitar",
+"l": 15,
+"en": "guitar",
+"uk": "гітара",
+"ru": "гитара",
+"de": "die Gitarre",
+"pic": "guitar",
+"q": "I play the guitar.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Gitarre",
+"гитара",
+"гітара"
+]
+},
+"k": "i-play-the-guitar-43115"
+},
+{
+"id": "drum",
+"l": 15,
+"en": "drum",
+"uk": "барабан",
+"ru": "барабан",
+"de": "die Trommel",
+"pic": "drum",
+"q": "I play the drum.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Trommel"
+]
+},
+"k": "i-play-the-drum-27355"
+},
+{
+"id": "mom",
+"l": 17,
+"en": "mom",
+"uk": "мама",
+"ru": "мама",
+"de": "die Mama",
+"pic": "mom",
+"q": "This is my mom.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Mama",
+"мама"
+]
+},
+"k": "this-is-my-mom-fb09b"
+},
+{
+"id": "dad",
+"l": 17,
+"en": "dad",
+"uk": "тато",
+"ru": "папа",
+"de": "der Papa",
+"pic": "dad",
+"q": "This is my dad.",
+"k": "this-is-my-dad-b3982"
+},
+{
+"id": "sister",
+"l": 17,
+"en": "sister",
+"uk": "сестра",
+"ru": "сестра",
+"de": "die Schwester",
+"pic": "sister",
+"q": "This is my sister.",
+"cmp": {
+"kind": "listen",
+"w": [
+"сестра"
+]
+},
+"k": "this-is-my-sister-dfd78"
+},
+{
+"id": "brother",
+"l": 17,
+"en": "brother",
+"uk": "брат",
+"ru": "брат",
+"de": "der Bruder",
+"pic": "brother",
+"q": "This is my brother.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Bruder",
+"брат"
+]
+},
+"k": "this-is-my-brother-742fa"
+},
+{
+"id": "grandma",
+"l": 17,
+"en": "grandma",
+"uk": "бабуся",
+"ru": "бабушка",
+"de": "die Oma",
+"pic": "grandma",
+"q": "This is my grandma.",
+"k": "this-is-my-grandma-257b9"
+},
+{
+"id": "grandpa",
+"l": 17,
+"en": "grandpa",
+"uk": "дідусь",
+"ru": "дедушка",
+"de": "der Opa",
+"pic": "grandpa",
+"q": "This is my grandpa.",
+"k": "this-is-my-grandpa-a496d"
+},
+{
+"id": "baby",
+"l": 17,
+"en": "baby",
+"uk": "немовля",
+"ru": "младенец",
+"de": "das Baby",
+"pic": "baby",
+"q": "This is the baby.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Baby"
+]
+},
+"k": "this-is-the-baby-421ee"
+},
+{
+"id": "girl",
+"l": 17,
+"en": "girl",
+"uk": "дівчинка",
+"ru": "девочка",
+"de": "das Mädchen",
+"pic": "girl",
+"q": "She is a girl.",
+"k": "she-is-a-girl-410e5"
+},
+{
+"id": "boy",
+"l": 17,
+"en": "boy",
+"uk": "хлопчик",
+"ru": "мальчик",
+"de": "der Junge",
+"pic": "boy",
+"q": "He is a boy.",
+"k": "he-is-a-boy-843ea"
+},
+{
+"id": "family",
+"l": 17,
+"en": "family",
+"uk": "родина",
+"ru": "семья",
+"de": "die Familie",
+"pic": "family",
+"q": "This is my family.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Familie"
+]
+},
+"k": "this-is-my-family-75d35"
+},
+{
+"id": "house",
+"l": 18,
+"en": "house",
+"uk": "будинок",
+"ru": "дом",
+"de": "das Haus",
+"pic": "house",
+"q": "Look at the house!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Haus"
+]
+},
+"k": "look-at-the-house-b0287"
+},
+{
+"id": "door",
+"l": 18,
+"en": "door",
+"uk": "двері",
+"ru": "дверь",
+"de": "die Tür",
+"pic": "green:door",
+"q": "Open the door!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Tür"
+]
+},
+"k": "open-the-door-a0e17"
+},
+{
+"id": "window",
+"l": 18,
+"en": "window",
+"uk": "вікно",
+"ru": "окно",
+"de": "das Fenster",
+"pic": "window",
+"q": "Open the window!",
+"k": "open-the-window-9d6f4"
+},
+{
+"id": "kitchen",
+"l": 18,
+"en": "kitchen",
+"uk": "кухня",
+"ru": "кухня",
+"de": "die Küche",
+"pic": "kitchen",
+"q": "Lumi is in the kitchen.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Küche"
+]
+},
+"k": "lumi-is-in-the-kitchen-4c3ef"
+},
+{
+"id": "bedroom",
+"l": 18,
+"en": "bedroom",
+"uk": "спальня",
+"ru": "спальня",
+"de": "das Schlafzimmer",
+"pic": "bedroom",
+"q": "Lumi is in the bedroom.",
+"cmp": {
+"kind": "meaning",
+"w": [
+"schlafen + Zimmer"
+]
+},
+"k": "lumi-is-in-the-bedroom-587d8"
+},
+{
+"id": "bathroom",
+"l": 18,
+"en": "bathroom",
+"uk": "ванна кімната",
+"ru": "ванная комната",
+"de": "das Badezimmer",
+"pic": "bathroom",
+"q": "Lumi is in the bathroom.",
+"cmp": {
+"kind": "meaning",
+"w": [
+"Bad + Zimmer"
+]
+},
+"k": "lumi-is-in-the-bathroom-3636c"
+},
+{
+"id": "garden",
+"l": 18,
+"en": "garden",
+"uk": "сад",
+"ru": "сад",
+"de": "der Garten",
+"pic": "garden",
+"q": "Lumi is in the garden.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Garten"
+]
+},
+"k": "lumi-is-in-the-garden-47986"
+},
+{
+"id": "stairs",
+"l": 18,
+"en": "stairs",
+"uk": "сходи",
+"ru": "лестница",
+"de": "die Treppe",
+"pic": "stairs",
+"q": "Go up the stairs!",
+"k": "go-up-the-stairs-3ed49"
+},
+{
+"id": "lamp",
+"l": 18,
+"en": "lamp",
+"uk": "лампа",
+"ru": "лампа",
+"de": "die Lampe",
+"pic": "lamp",
+"q": "Turn on the lamp!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Lampe",
+"лампа"
+]
+},
+"k": "turn-on-the-lamp-0f9c6"
+},
+{
+"id": "key",
+"l": 18,
+"en": "key",
+"uk": "ключ",
+"ru": "ключ",
+"de": "der Schlüssel",
+"pic": "key",
+"q": "Where’s the key?",
+"k": "wheres-the-key-7d73c"
+},
+{
+"id": "in",
+"l": 19,
+"en": "in",
+"uk": "у",
+"ru": "в",
+"de": "in",
+"pic": "cat@in:box",
+"q": "The cat is in the box.",
+"cmp": {
+"kind": "listen",
+"w": [
+"in"
+]
+},
+"g": "where",
+"k": "the-cat-is-in-the-box-a12fe"
+},
+{
+"id": "on",
+"l": 19,
+"en": "on",
+"uk": "на",
+"ru": "на",
+"de": "auf",
+"pic": "cat@on:box",
+"q": "The cat is on the box.",
+"g": "where",
+"k": "the-cat-is-on-the-box-01dc8"
+},
+{
+"id": "under",
+"l": 19,
+"en": "under",
+"uk": "під",
+"ru": "под",
+"de": "unter",
+"pic": "cat@under:table",
+"q": "The cat is under the table.",
+"cmp": {
+"kind": "listen",
+"w": [
+"unter"
+]
+},
+"g": "where",
+"k": "the-cat-is-under-the-table-e227b"
+},
+{
+"id": "behind",
+"l": 19,
+"en": "behind",
+"uk": "за",
+"ru": "за",
+"de": "hinter",
+"pic": "cat@behind:box",
+"q": "The cat is behind the box.",
+"g": "where",
+"k": "the-cat-is-behind-the-box-8c760"
+},
+{
+"id": "next_to",
+"l": 19,
+"en": "next to",
+"uk": "поруч із",
+"ru": "рядом с",
+"de": "neben",
+"pic": "cat@next:box",
+"q": "The cat is next to the box.",
+"g": "where",
+"k": "the-cat-is-next-to-the-box-96baf"
+},
+{
+"id": "in_front_of",
+"l": 19,
+"en": "in front of",
+"uk": "перед",
+"ru": "перед",
+"de": "vor",
+"pic": "cat@front:box",
+"q": "The cat is in front of the box.",
+"g": "where",
+"k": "the-cat-is-in-front-of-the-box-332a4"
+},
+{
+"id": "box",
+"l": 19,
+"en": "box",
+"uk": "коробка",
+"ru": "коробка",
+"de": "die Schachtel",
+"pic": "box",
+"q": "Open the box!",
+"g": "thing",
+"k": "open-the-box-99360"
+},
+{
+"id": "table",
+"l": 19,
+"en": "table",
+"uk": "стіл",
+"ru": "стол",
+"de": "der Tisch",
+"pic": "table",
+"q": "Look at the table!",
+"g": "thing",
+"k": "look-at-the-table-f0b0d"
+},
+{
+"id": "bed",
+"l": 19,
+"en": "bed",
+"uk": "ліжко",
+"ru": "кровать",
+"de": "das Bett",
+"pic": "bed",
+"q": "Look at the bed!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Bett"
+]
+},
+"g": "thing",
+"k": "look-at-the-bed-d4dc8"
+},
+{
+"id": "chair",
+"l": 19,
+"en": "chair",
+"uk": "стілець",
+"ru": "стул",
+"de": "der Stuhl",
+"pic": "chair",
+"q": "Sit on the chair!",
+"g": "thing",
+"k": "sit-on-the-chair-8ae1e"
+},
+{
+"id": "happy",
+"l": 21,
+"en": "happy",
+"uk": "щаслива",
+"ru": "счастливая",
+"de": "glücklich",
+"pic": "happy",
+"q": "I’m happy!",
+"k": "im-happy-a57f4"
+},
+{
+"id": "sad",
+"l": 21,
+"en": "sad",
+"uk": "сумна",
+"ru": "грустная",
+"de": "traurig",
+"pic": "sad",
+"q": "I’m sad.",
+"k": "im-sad-60ee9"
+},
+{
+"id": "tired",
+"l": 21,
+"en": "tired",
+"uk": "втомлена",
+"ru": "уставшая",
+"de": "müde",
+"pic": "tired",
+"q": "I’m tired.",
+"k": "im-tired-9e6d7"
+},
+{
+"id": "hungry",
+"l": 21,
+"en": "hungry",
+"uk": "голодна",
+"ru": "голодная",
+"de": "hungrig",
+"pic": "hungry",
+"q": "I’m hungry.",
+"cmp": {
+"kind": "listen",
+"w": [
+"hungrig"
+]
+},
+"k": "im-hungry-f13c1"
+},
+{
+"id": "scared",
+"l": 21,
+"en": "scared",
+"uk": "налякана",
+"ru": "испуганная",
+"de": "verängstigt",
+"pic": "scared",
+"q": "I’m scared!",
+"k": "im-scared-15195"
+},
+{
+"id": "angry",
+"l": 21,
+"en": "angry",
+"uk": "сердита",
+"ru": "сердитая",
+"de": "wütend",
+"pic": "angry",
+"q": "I’m angry!",
+"k": "im-angry-5458f"
+},
+{
+"id": "thirsty",
+"l": 21,
+"en": "thirsty",
+"uk": "спрагла",
+"ru": "хочет пить",
+"de": "durstig",
+"pic": "thirsty",
+"q": "I’m thirsty.",
+"k": "im-thirsty-93003"
+},
+{
+"id": "cold",
+"l": 21,
+"en": "cold",
+"uk": "холодно",
+"ru": "холодно",
+"de": "kalt",
+"pic": "cold",
+"q": "I’m cold.",
+"cmp": {
+"kind": "listen",
+"w": [
+"kalt"
+]
+},
+"k": "im-cold-c1b66"
+},
+{
+"id": "hot",
+"l": 21,
+"en": "hot",
+"uk": "жарко",
+"ru": "жарко",
+"de": "heiss",
+"pic": "hot",
+"q": "I’m hot.",
+"cmp": {
+"kind": "listen",
+"w": [
+"heiss"
+]
+},
+"k": "im-hot-ed1af"
+},
+{
+"id": "surprised",
+"l": 21,
+"en": "surprised",
+"uk": "здивована",
+"ru": "удивлённая",
+"de": "überrascht",
+"pic": "surprised",
+"q": "I’m surprised!",
+"k": "im-surprised-63394"
+},
+{
+"id": "dress",
+"l": 22,
+"en": "dress",
+"uk": "сукня",
+"ru": "платье",
+"de": "das Kleid",
+"pic": "pink:dress",
+"q": "Put on your dress.",
+"k": "put-on-your-dress-7070e"
+},
+{
+"id": "shoes",
+"l": 22,
+"en": "shoes",
+"uk": "туфлі",
+"ru": "туфли",
+"de": "die Schuhe",
+"pic": "red:shoes",
+"q": "Put on your shoes.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Schuhe"
+]
+},
+"k": "put-on-your-shoes-72d2c"
+},
+{
+"id": "hat",
+"l": 22,
+"en": "hat",
+"uk": "капелюх",
+"ru": "шляпа",
+"de": "der Hut",
+"pic": "yellow:hat",
+"q": "Put on your hat.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Hut"
+]
+},
+"k": "put-on-your-hat-7caa5"
+},
+{
+"id": "t_shirt",
+"l": 22,
+"en": "T-shirt",
+"uk": "футболка",
+"ru": "футболка",
+"de": "das T-Shirt",
+"pic": "blue:tshirt",
+"q": "Put on your T-shirt.",
+"cmp": {
+"kind": "listen",
+"w": [
+"T-Shirt"
+]
+},
+"k": "put-on-your-t-shirt-75b9e"
+},
+{
+"id": "coat",
+"l": 22,
+"en": "coat",
+"uk": "пальто",
+"ru": "пальто",
+"de": "der Mantel",
+"pic": "brown:coat",
+"q": "Put on your coat.",
+"k": "put-on-your-coat-796f5"
+},
+{
+"id": "socks",
+"l": 22,
+"en": "socks",
+"uk": "шкарпетки",
+"ru": "носки",
+"de": "die Socken",
+"pic": "green:socks",
+"q": "Put on your socks.",
+"cmp": {
+"kind": "listen",
+"w": [
+"Socken"
+]
+},
+"k": "put-on-your-socks-cfffc"
+},
+{
+"id": "pants",
+"l": 22,
+"en": "pants",
+"uk": "штани",
+"ru": "штаны",
+"de": "die Hose",
+"pic": "blue:pants",
+"q": "Put on your pants.",
+"k": "put-on-your-pants-9b6d1"
+},
+{
+"id": "skirt",
+"l": 22,
+"en": "skirt",
+"uk": "спідниця",
+"ru": "юбка",
+"de": "der Rock",
+"pic": "purple:skirt",
+"q": "Put on your skirt.",
+"k": "put-on-your-skirt-922ee"
+},
+{
+"id": "scarf",
+"l": 22,
+"en": "scarf",
+"uk": "шарф",
+"ru": "шарф",
+"de": "der Schal",
+"pic": "orange:scarf",
+"q": "Put on your scarf.",
+"k": "put-on-your-scarf-f65a6"
+},
+{
+"id": "boots",
+"l": 22,
+"en": "boots",
+"uk": "чоботи",
+"ru": "сапоги",
+"de": "die Stiefel",
+"pic": "yellow:boots",
+"q": "Put on your boots.",
+"k": "put-on-your-boots-88854"
+},
+{
+"id": "get_up",
+"l": 23,
+"en": "get up",
+"uk": "вставати",
+"ru": "вставать",
+"de": "aufstehen",
+"pic": "get_up",
+"q": "I get up.",
+"k": "i-get-up-80b12"
+},
+{
+"id": "eat",
+"l": 23,
+"en": "eat",
+"uk": "їсти",
+"ru": "есть",
+"de": "essen",
+"pic": "eat",
+"q": "I eat my soup.",
+"k": "i-eat-my-soup-bfbe1"
+},
+{
+"id": "drink",
+"l": 23,
+"en": "drink",
+"uk": "пити",
+"ru": "пить",
+"de": "trinken",
+"pic": "drink",
+"q": "I drink my juice.",
+"cmp": {
+"kind": "listen",
+"w": [
+"trinken"
+]
+},
+"k": "i-drink-my-juice-2fb31"
+},
+{
+"id": "sleep",
+"l": 23,
+"en": "sleep",
+"uk": "спати",
+"ru": "спать",
+"de": "schlafen",
+"pic": "sleep",
+"q": "I sleep in my bed.",
+"k": "i-sleep-in-my-bed-ca2ce"
+},
+{
+"id": "wash",
+"l": 23,
+"en": "wash",
+"uk": "мити",
+"ru": "мыть",
+"de": "waschen",
+"pic": "wash",
+"q": "I wash my hands.",
+"cmp": {
+"kind": "listen",
+"w": [
+"waschen"
+]
+},
+"k": "i-wash-my-hands-6324c"
+},
+{
+"id": "read",
+"l": 23,
+"en": "read",
+"uk": "читати",
+"ru": "читать",
+"de": "lesen",
+"pic": "read",
+"q": "I read a book.",
+"k": "i-read-a-book-76c1c"
+},
+{
+"id": "brush",
+"l": 23,
+"en": "brush my teeth",
+"uk": "чистити зуби",
+"ru": "чистить зубы",
+"de": "Zähne putzen",
+"pic": "brush",
+"q": "I brush my teeth.",
+"k": "i-brush-my-teeth-0bc64"
+},
+{
+"id": "cook",
+"l": 23,
+"en": "cook",
+"uk": "готувати",
+"ru": "готовить",
+"de": "kochen",
+"pic": "cook",
+"q": "I can cook.",
+"cmp": {
+"kind": "listen",
+"w": [
+"kochen"
+]
+},
+"k": "i-can-cook-f014e"
+},
+{
+"id": "morning",
+"l": 23,
+"en": "morning",
+"uk": "ранок",
+"ru": "утро",
+"de": "der Morgen",
+"pic": "morning",
+"q": "Good morning!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Morgen"
+]
+},
+"k": "good-morning-4a5b0"
+},
+{
+"id": "night",
+"l": 23,
+"en": "night",
+"uk": "ніч",
+"ru": "ночь",
+"de": "die Nacht",
+"pic": "night",
+"q": "Good night!",
+"cmp": {
+"kind": "listen",
+"w": [
+"Nacht",
+"ночь",
+"ніч"
+]
+},
+"k": "good-night-c3bc7"
+}
+]
+}

@@ -1,0 +1,234 @@
+{
+"listen_tap": {
+"ru": "Послушай и нажми на картинку.",
+"uk": "Послухай і натисни на картинку.",
+"de": "Hör zu und tippe auf das Bild."
+},
+"listen_many": {
+"ru": "Послушай и нажми на все нужные картинки.",
+"uk": "Послухай і натисни на всі потрібні картинки.",
+"de": "Hör zu und tippe auf alle passenden Bilder."
+},
+"in_order": {
+"ru": "Послушай и нажимай по порядку.",
+"uk": "Послухай і натискай по черзі.",
+"de": "Hör zu und tippe der Reihe nach."
+},
+"truth": {
+"ru": "Послушай. Это правда? Нажми: да или нет.",
+"uk": "Послухай. Це правда? Натисни: так чи ні.",
+"de": "Hör zu. Stimmt das? Tippe auf Ja oder Nein."
+},
+"meet": {
+"ru": "Новые слова! Нажимай на картинки и слушай.",
+"uk": "Нові слова! Натискай на картинки і слухай.",
+"de": "Neue Wörter! Tippe auf die Bilder und hör zu."
+},
+"review": {
+"ru": "Вспоминаем! Послушай и нажми на картинку.",
+"uk": "Пригадуємо! Послухай і натисни на картинку.",
+"de": "Weisst du es noch? Hör zu und tippe auf das Bild."
+},
+"boss": {
+"ru": "Теперь командуешь ты! Выбери картинки.",
+"uk": "Тепер командуєш ти! Вибери картинки.",
+"de": "Jetzt bestimmst du! Wähle die Bilder aus."
+},
+"say": {
+"ru": "Скажи это вслух, потом нажми на Луми.",
+"uk": "Скажи це вголос, потім натисни на Лумі.",
+"de": "Sag es laut und tippe dann auf Lumi."
+},
+"read": {
+"ru": "Прочитай слово и нажми на картинку.",
+"uk": "Прочитай слово і натисни на картинку.",
+"de": "Lies das Wort und tippe auf das Bild."
+},
+"detect": {
+"ru": "Нажимай на языки по очереди и сравнивай.",
+"uk": "Натискай на мови по черзі й порівнюй.",
+"de": "Tippe auf die Sprachen und vergleiche."
+},
+"story": {
+"ru": "Слушай историю. Нажимай на стрелку.",
+"uk": "Слухай історію. Натискай на стрілку.",
+"de": "Hör dir die Geschichte an. Tippe auf den Pfeil."
+},
+"next": {
+"ru": "Готово! Нажми на стрелку.",
+"uk": "Готово! Натисни на стрілку.",
+"de": "Fertig! Tippe auf den Pfeil."
+},
+"finish": {
+"ru": "Нажми на фонарик и зажги его!",
+"uk": "Натисни на ліхтарик і запали його!",
+"de": "Tippe auf die Laterne und zünde sie an!"
+},
+"map": {
+"ru": "Нажми на фонарик, который светится.",
+"uk": "Натисни на ліхтарик, що світиться.",
+"de": "Tippe auf die leuchtende Laterne."
+},
+"look": {
+"ru": "Смотри, вот правильный ответ.",
+"uk": "Дивись, ось правильна відповідь.",
+"de": "Schau, hier ist die richtige Antwort."
+},
+"hello": {
+"ru": "Послушай Луми. Нажми на стрелку.",
+"uk": "Послухай Лумі. Натисни на стрілку.",
+"de": "Hör Lumi zu. Tippe auf den Pfeil."
+},
+"mission": {
+"ru": "Миссия! Сова просит, а ты помогаешь сама.",
+"uk": "Місія! Сова просить, а ти допомагаєш сама.",
+"de": "Mission! Die Eule bittet, und du hilfst ganz allein."
+},
+"ui": {
+"listen": {
+"ru": "Слушай",
+"uk": "Слухай",
+"de": "Hör zu"
+},
+"tap": {
+"ru": "Нажми на картинку",
+"uk": "Натисни на картинку",
+"de": "Tippe auf das Bild"
+},
+"tap_more": {
+"ru": "Нажми ещё",
+"uk": "Натисни ще",
+"de": "Noch mehr antippen"
+},
+"tap_all": {
+"ru": "Нажми на все картинки",
+"uk": "Натисни на всі картинки",
+"de": "Tippe auf alle Bilder"
+},
+"tap_order": {
+"ru": "Нажимай по порядку",
+"uk": "Натискай по черзі",
+"de": "Tippe der Reihe nach"
+},
+"yesno": {
+"ru": "Правда? Нажми: да или нет",
+"uk": "Правда? Натисни: так чи ні",
+"de": "Stimmt das? Tippe: ja oder nein"
+},
+"arrow": {
+"ru": "Нажми на стрелку",
+"uk": "Натисни на стрілку",
+"de": "Tippe auf den Pfeil"
+},
+"glow": {
+"ru": "Нажми на светящуюся картинку",
+"uk": "Натисни на картинку, що світиться",
+"de": "Tippe auf das leuchtende Bild"
+},
+"choose": {
+"ru": "Выбери картинки",
+"uk": "Вибери картинки",
+"de": "Wähle Bilder aus"
+},
+"say": {
+"ru": "Скажи вслух и нажми на Луми",
+"uk": "Скажи вголос і натисни на Лумі",
+"de": "Sag es laut und tippe auf Lumi"
+},
+"read": {
+"ru": "Прочитай и нажми на картинку",
+"uk": "Прочитай і натисни на картинку",
+"de": "Lies und tippe auf das Bild"
+},
+"lang": {
+"ru": "Нажми на язык",
+"uk": "Натисни на мову",
+"de": "Tippe auf eine Sprache"
+},
+"lantern": {
+"ru": "Нажми на фонарик",
+"uk": "Натисни на ліхтарик",
+"de": "Tippe auf die Laterne"
+},
+"map": {
+"ru": "Нажми на светящийся фонарик",
+"uk": "Натисни на ліхтарик, що світиться",
+"de": "Tippe auf die leuchtende Laterne"
+},
+"start": {
+"ru": "Выбери: занятие или миссия",
+"uk": "Вибери: заняття чи місія",
+"de": "Wähle: Lektion oder Mission"
+},
+"lesson": {
+"ru": "Занятие",
+"uk": "Заняття",
+"de": "Lektion"
+},
+"mission": {
+"ru": "Миссия",
+"uk": "Місія",
+"de": "Mission"
+},
+"go_on": {
+"ru": "Продолжить",
+"uk": "Продовжити",
+"de": "Weiter"
+},
+"again": {
+"ru": "Ещё раз",
+"uk": "Ще раз",
+"de": "Noch einmal"
+},
+"to_map": {
+"ru": "На карту",
+"uk": "На карту",
+"de": "Zur Karte"
+},
+"after_lesson": {
+"ru": "После занятия",
+"uk": "Після заняття",
+"de": "Nach der Lektion"
+},
+"offscreen": {
+"ru": "Игра без экрана",
+"uk": "Гра без екрана",
+"de": "Spiel ohne Bildschirm"
+},
+"alike": {
+"ru": "Послушай, что похоже",
+"uk": "Послухай, що схоже",
+"de": "Hör, was ähnlich klingt"
+},
+"parts": {
+"ru": "Слово сложено из частей",
+"uk": "Слово складене з частин",
+"de": "Das Wort besteht aus Teilen"
+},
+"slow": {
+"ru": "Медленно",
+"uk": "Повільно",
+"de": "Langsam"
+},
+"repeat": {
+"ru": "Ещё раз",
+"uk": "Ще раз",
+"de": "Nochmal"
+},
+"words": {
+"ru": "слов",
+"uk": "слів",
+"de": "Wörter"
+},
+"soon": {
+"ru": "Этот фонарик зажжётся позже",
+"uk": "Цей ліхтарик засвітиться пізніше",
+"de": "Diese Laterne leuchtet später"
+},
+"loading": {
+"ru": "Луми собирает рюкзак…",
+"uk": "Лумі збирає рюкзак…",
+"de": "Lumi packt den Rucksack …"
+}
+}
+}

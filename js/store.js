@@ -1,4 +1,4 @@
-import { DB_NAME, freshState } from './core.js';
+import { DB_NAME, freshState, migrate } from './core.js';
 // Состояние живёт в памяти, каждое действие пишется в IndexedDB. Если запись не удалась, папа видит предупреждение.
 export const store = {
   state: freshState(), ok: true, error: '', onStatus: () => {}, _db: null, _q: Promise.resolve(),
@@ -18,9 +18,9 @@ export const store = {
       t.oncomplete = () => res(rq.result); t.onerror = t.onabort = () => rej(t.error || new Error('Запись не удалась'));
     });
   },
-  async init(contentVersion) {
-    this.state = freshState(contentVersion);
-    try { this._db = await this.open(); const s = await this.tx('readonly', (o) => o.get('main')); if (s && s.schemaVersion === 1) this.state = s; }
+  async init() {
+    this.state = freshState();
+    try { this._db = await this.open(); const s = await this.tx('readonly', (o) => o.get('main')); const m = migrate(s); if (m) this.state = m; }
     catch (e) { this.fail(e); }
   },
   fail(e) { this.ok = false; this.error = String((e && e.message) || e); this.onStatus(this); },
