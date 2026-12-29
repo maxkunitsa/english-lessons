@@ -1,0 +1,666 @@
+{
+ "n": 21,
+ "title": "Театр лиц",
+ "bg": "stage",
+ "adv": false,
+ "world": 5,
+ "words": [
+  "happy",
+  "sad",
+  "tired",
+  "hungry",
+  "scared",
+  "angry",
+  "thirsty",
+  "cold",
+  "hot",
+  "surprised"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Actors, show me your faces!",
+     "k": "actors-show-me-your-faces-c243e",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "I’m so happy today!",
+     "k": "im-so-happy-today-18b31",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "happy",
+    "sad",
+    "tired",
+    "hungry",
+    "scared"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I’m sad.",
+     "k": "im-sad-60ee9",
+     "w": "sad",
+     "t": [
+      "sad"
+     ],
+     "o": [
+      "surprised",
+      "happy",
+      "hungry"
+     ]
+    },
+    {
+     "s": "I’m hungry.",
+     "k": "im-hungry-f13c1",
+     "w": "hungry",
+     "t": [
+      "hungry"
+     ],
+     "o": [
+      "sad",
+      "cold",
+      "thirsty"
+     ]
+    },
+    {
+     "s": "I’m tired.",
+     "k": "im-tired-9e6d7",
+     "w": "tired",
+     "t": [
+      "tired"
+     ],
+     "o": [
+      "hungry",
+      "sad",
+      "hot"
+     ]
+    },
+    {
+     "s": "I’m scared!",
+     "k": "im-scared-15195",
+     "w": "scared",
+     "t": [
+      "scared"
+     ],
+     "o": [
+      "sad",
+      "angry",
+      "hungry"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "angry",
+    "thirsty",
+    "cold",
+    "hot",
+    "surprised"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I’m angry!",
+     "k": "im-angry-5458f",
+     "w": "angry",
+     "t": [
+      "angry"
+     ],
+     "o": [
+      "thirsty",
+      "tired",
+      "scared"
+     ]
+    },
+    {
+     "s": "I’m surprised!",
+     "k": "im-surprised-63394",
+     "w": "surprised",
+     "t": [
+      "surprised"
+     ],
+     "o": [
+      "tired",
+      "sad",
+      "cold"
+     ]
+    },
+    {
+     "s": "I’m thirsty.",
+     "k": "im-thirsty-93003",
+     "w": "thirsty",
+     "t": [
+      "thirsty"
+     ],
+     "o": [
+      "happy",
+      "angry",
+      "scared"
+     ]
+    },
+    {
+     "s": "I’m hot.",
+     "k": "im-hot-ed1af",
+     "w": "hot",
+     "t": [
+      "hot"
+     ],
+     "o": [
+      "sad",
+      "scared",
+      "happy"
+     ]
+    },
+    {
+     "s": "I’m cold.",
+     "k": "im-cold-c1b66",
+     "w": "cold",
+     "t": [
+      "cold"
+     ],
+     "o": [
+      "scared",
+      "angry",
+      "surprised"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "hungry",
+      "p": "hungry"
+     },
+     {
+      "w": "thirsty",
+      "p": "thirsty"
+     },
+     {
+      "w": "cold",
+      "p": "cold"
+     },
+     {
+      "w": "hot",
+      "p": "hot"
+     }
+    ],
+    [
+     {
+      "w": "some soup",
+      "p": "soup"
+     },
+     {
+      "w": "some water",
+      "p": "water"
+     },
+     {
+      "w": "some ice cream",
+      "p": "ice_cream"
+     },
+     {
+      "w": "some milk",
+      "p": "milk"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "I’m hungry. I’d like some soup, please.",
+     "k": "im-hungry-id-like-some-soup-please-27b4b",
+     "p": "hungry+soup"
+    },
+    "0-1": {
+     "s": "I’m hungry. I’d like some water, please.",
+     "k": "im-hungry-id-like-some-water-please-be793",
+     "p": "hungry+water"
+    },
+    "0-2": {
+     "s": "I’m hungry. I’d like some ice cream, please.",
+     "k": "im-hungry-id-like-some-ice-cream-please-cacd8",
+     "p": "hungry+ice_cream"
+    },
+    "0-3": {
+     "s": "I’m hungry. I’d like some milk, please.",
+     "k": "im-hungry-id-like-some-milk-please-baf27",
+     "p": "hungry+milk"
+    },
+    "1-0": {
+     "s": "I’m thirsty. I’d like some soup, please.",
+     "k": "im-thirsty-id-like-some-soup-please-50384",
+     "p": "thirsty+soup"
+    },
+    "1-1": {
+     "s": "I’m thirsty. I’d like some water, please.",
+     "k": "im-thirsty-id-like-some-water-please-addee",
+     "p": "thirsty+water"
+    },
+    "1-2": {
+     "s": "I’m thirsty. I’d like some ice cream, please.",
+     "k": "im-thirsty-id-like-some-ice-cream-please-daea0",
+     "p": "thirsty+ice_cream"
+    },
+    "1-3": {
+     "s": "I’m thirsty. I’d like some milk, please.",
+     "k": "im-thirsty-id-like-some-milk-please-66b5f",
+     "p": "thirsty+milk"
+    },
+    "2-0": {
+     "s": "I’m cold. I’d like some soup, please.",
+     "k": "im-cold-id-like-some-soup-please-81760",
+     "p": "cold+soup"
+    },
+    "2-1": {
+     "s": "I’m cold. I’d like some water, please.",
+     "k": "im-cold-id-like-some-water-please-5d100",
+     "p": "cold+water"
+    },
+    "2-2": {
+     "s": "I’m cold. I’d like some ice cream, please.",
+     "k": "im-cold-id-like-some-ice-cream-please-13315",
+     "p": "cold+ice_cream"
+    },
+    "2-3": {
+     "s": "I’m cold. I’d like some milk, please.",
+     "k": "im-cold-id-like-some-milk-please-3b6d8",
+     "p": "cold+milk"
+    },
+    "3-0": {
+     "s": "I’m hot. I’d like some soup, please.",
+     "k": "im-hot-id-like-some-soup-please-1da01",
+     "p": "hot+soup"
+    },
+    "3-1": {
+     "s": "I’m hot. I’d like some water, please.",
+     "k": "im-hot-id-like-some-water-please-521fd",
+     "p": "hot+water"
+    },
+    "3-2": {
+     "s": "I’m hot. I’d like some ice cream, please.",
+     "k": "im-hot-id-like-some-ice-cream-please-b6465",
+     "p": "hot+ice_cream"
+    },
+    "3-3": {
+     "s": "I’m hot. I’d like some milk, please.",
+     "k": "im-hot-id-like-some-milk-please-6f9e3",
+     "p": "hot+milk"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "I’m hungry. I’d like some soup.",
+     "k": "im-hungry-id-like-some-soup-66aaf",
+     "t": [
+      "hungry",
+      "soup"
+     ],
+     "o": [
+      "thirsty",
+      "water"
+     ]
+    },
+    {
+     "s": "I’m thirsty. I’d like some water.",
+     "k": "im-thirsty-id-like-some-water-eda22",
+     "t": [
+      "thirsty",
+      "water"
+     ],
+     "o": [
+      "hungry",
+      "bread"
+     ]
+    },
+    {
+     "s": "She isn’t happy. She is sad.",
+     "k": "she-isnt-happy-she-is-sad-be222",
+     "t": [
+      "sad"
+     ],
+     "o": [
+      "happy",
+      "angry",
+      "surprised"
+     ]
+    },
+    {
+     "s": "I’m cold. Can I have my coat?",
+     "k": "im-cold-can-i-have-my-coat-85c7c",
+     "t": [
+      "cold",
+      "brown:coat"
+     ],
+     "o": [
+      "hot",
+      "yellow:hat"
+     ]
+    },
+    {
+     "s": "It’s very hot today. I’d like some ice cream!",
+     "k": "its-very-hot-today-id-like-some-ice-crea-7513b",
+     "t": [
+      "hot",
+      "ice_cream"
+     ],
+     "o": [
+      "cold",
+      "soup"
+     ]
+    },
+    {
+     "s": "I’m tired. I’d like to sleep.",
+     "k": "im-tired-id-like-to-sleep-c5d63",
+     "t": [
+      "tired",
+      "sleep"
+     ],
+     "o": [
+      "angry",
+      "dance"
+     ]
+    },
+    {
+     "s": "There is a mouse under my bed. I’m scared!",
+     "k": "there-is-a-mouse-under-my-bed-im-scared-8222f",
+     "t": [
+      "scared",
+      "mouse@under:bed"
+     ],
+     "o": [
+      "happy",
+      "mouse@on:bed"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "She is happy.",
+     "k": "she-is-happy-87e27",
+     "p": "happy",
+     "a": true
+    },
+    {
+     "s": "She is angry.",
+     "k": "she-is-angry-c6371",
+     "p": "tired",
+     "a": false
+    },
+    {
+     "s": "She is cold.",
+     "k": "she-is-cold-4415c",
+     "p": "cold",
+     "a": true
+    },
+    {
+     "s": "She is surprised.",
+     "k": "she-is-surprised-8d6ad",
+     "p": "surprised",
+     "a": true
+    },
+    {
+     "s": "She is thirsty.",
+     "k": "she-is-thirsty-9119f",
+     "p": "sad",
+     "a": false
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "hot",
+     "k": null,
+     "w": "hot",
+     "t": [
+      "hot"
+     ],
+     "o": [
+      "hungry",
+      "cold",
+      "happy"
+     ]
+    },
+    {
+     "s": "sad",
+     "k": null,
+     "w": "sad",
+     "t": [
+      "sad"
+     ],
+     "o": [
+      "thirsty",
+      "happy",
+      "angry"
+     ]
+    },
+    {
+     "s": "tired",
+     "k": null,
+     "w": "tired",
+     "t": [
+      "tired"
+     ],
+     "o": [
+      "cold",
+      "hungry",
+      "thirsty"
+     ]
+    },
+    {
+     "s": "angry",
+     "k": null,
+     "w": "angry",
+     "t": [
+      "angry"
+     ],
+     "o": [
+      "hungry",
+      "happy",
+      "tired"
+     ]
+    },
+    {
+     "s": "surprised",
+     "k": null,
+     "w": "surprised",
+     "t": [
+      "surprised"
+     ],
+     "o": [
+      "tired",
+      "scared",
+      "sad"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "hungry",
+    "cold"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Грустный клоун",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "The show is today, but the frog is sad.",
+     "k": "the-show-is-today-but-the-frog-is-sad-ea7c5",
+     "cast": [
+      "frog",
+      "sad"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Are you hungry, frog?",
+     "k": "are-you-hungry-frog-a459e",
+     "cast": [
+      "hungry"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "No. He isn’t hungry.",
+     "k": "no-he-isnt-hungry-4008f",
+     "cast": [
+      "lumi_no"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Are you tired?",
+     "k": "are-you-tired-1f093",
+     "cast": [
+      "tired"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "No. He is scared! So many people!",
+     "k": "no-he-is-scared-so-many-people-dbc8a",
+     "cast": [
+      "scared"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Take my hand. We go together.",
+     "k": "take-my-hand-we-go-together-dd787",
+     "cast": [
+      "hand",
+      "friend"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Look! Now the frog is happy!",
+     "k": "look-now-the-frog-is-happy-86f59",
+     "cast": [
+      "frog",
+      "happy"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "First the frog is sad. Now he is...",
+     "k": "first-the-frog-is-sad-now-he-is-58a06",
+     "t": [
+      "happy"
+     ],
+     "o": [
+      "sad",
+      "angry"
+     ]
+    },
+    {
+     "s": "The frog is not hungry. He is...",
+     "k": "the-frog-is-not-hungry-he-is-27f96",
+     "t": [
+      "scared"
+     ],
+     "o": [
+      "hungry",
+      "hot"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "I’m hungry. I’d like some soup.",
+   "k": "im-hungry-id-like-some-soup-66aaf",
+   "t": [
+    "hungry",
+    "soup"
+   ],
+   "o": [
+    "thirsty",
+    "water"
+   ]
+  },
+  {
+   "s": "I’m thirsty. I’d like some water.",
+   "k": "im-thirsty-id-like-some-water-eda22",
+   "t": [
+    "thirsty",
+    "water"
+   ],
+   "o": [
+    "hungry",
+    "bread"
+   ]
+  },
+  {
+   "s": "She isn’t happy. She is sad.",
+   "k": "she-isnt-happy-she-is-sad-be222",
+   "t": [
+    "sad"
+   ],
+   "o": [
+    "happy",
+    "angry",
+    "surprised"
+   ]
+  },
+  {
+   "s": "I’m cold. Can I have my coat?",
+   "k": "im-cold-can-i-have-my-coat-85c7c",
+   "t": [
+    "cold",
+    "brown:coat"
+   ],
+   "o": [
+    "hot",
+    "yellow:hat"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Угадай чувство",
+  "say": [
+   "Are you sad?",
+   "No, I’m tired!",
+   "I’m so happy!"
+  ],
+  "do": "Один показывает лицо, другой спрашивает. Устали по-настоящему? Скажите I’m tired и отдохните."
+ }
+}
