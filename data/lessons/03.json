@@ -1,0 +1,610 @@
+{
+ "n": 3,
+ "title": "Большой и маленький",
+ "bg": "home",
+ "adv": false,
+ "world": 0,
+ "words": [
+  "hello",
+  "goodbye",
+  "yes",
+  "no",
+  "please",
+  "thank_you",
+  "big",
+  "little",
+  "long",
+  "short"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Hello, hello! Big friends and little friends!",
+     "k": "hello-hello-big-friends-and-little-frien-9860c",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Come in, please!",
+     "k": "come-in-please-40e61",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "hello",
+    "goodbye",
+    "yes",
+    "no",
+    "please"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Lumi says goodbye.",
+     "k": "lumi-says-goodbye-c45ab",
+     "w": "goodbye",
+     "t": [
+      "lumi_bye"
+     ],
+     "o": [
+      "lumi_yes",
+      "lumi_please",
+      "lumi_no"
+     ]
+    },
+    {
+     "s": "Lumi says please.",
+     "k": "lumi-says-please-63a3f",
+     "w": "please",
+     "t": [
+      "lumi_please"
+     ],
+     "o": [
+      "lumi_bye",
+      "lumi_hello",
+      "lumi_thanks"
+     ]
+    },
+    {
+     "s": "Lumi says no.",
+     "k": "lumi-says-no-77960",
+     "w": "no",
+     "t": [
+      "lumi_no"
+     ],
+     "o": [
+      "lumi_hello",
+      "lumi_thanks",
+      "lumi_yes"
+     ]
+    },
+    {
+     "s": "Lumi says yes.",
+     "k": "lumi-says-yes-51849",
+     "w": "yes",
+     "t": [
+      "lumi_yes"
+     ],
+     "o": [
+      "lumi_thanks",
+      "lumi_no",
+      "lumi_hello"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "thank_you",
+    "big",
+    "little",
+    "long",
+    "short"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Find the short pencil.",
+     "k": "find-the-short-pencil-1b47c",
+     "w": "short",
+     "t": [
+      "pencil_short"
+     ],
+     "o": [
+      "small.dog",
+      "pencil_long",
+      "big.dog"
+     ]
+    },
+    {
+     "s": "Find the long pencil.",
+     "k": "find-the-long-pencil-385d5",
+     "w": "long",
+     "t": [
+      "pencil_long"
+     ],
+     "o": [
+      "pencil_short",
+      "big.dog",
+      "small.dog"
+     ]
+    },
+    {
+     "s": "Find the little dog.",
+     "k": "find-the-little-dog-1b778",
+     "w": "little",
+     "t": [
+      "small.dog"
+     ],
+     "o": [
+      "big.dog",
+      "pencil_short",
+      "pencil_long"
+     ]
+    },
+    {
+     "s": "Lumi says thank you.",
+     "k": "lumi-says-thank-you-b2697",
+     "w": "thank_you",
+     "t": [
+      "lumi_thanks"
+     ],
+     "o": [
+      "lumi_hello",
+      "lumi_bye",
+      "lumi_yes"
+     ]
+    },
+    {
+     "s": "Find the big dog.",
+     "k": "find-the-big-dog-f6ac8",
+     "w": "big",
+     "t": [
+      "big.dog"
+     ],
+     "o": [
+      "small.dog",
+      "pencil_short",
+      "pencil_long"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "big",
+      "p": "big.dog"
+     },
+     {
+      "w": "little",
+      "p": "small.dog"
+     }
+    ],
+    [
+     {
+      "w": "red",
+      "p": "red:yarn"
+     },
+     {
+      "w": "blue",
+      "p": "blue:yarn"
+     },
+     {
+      "w": "green",
+      "p": "green:yarn"
+     }
+    ],
+    [
+     {
+      "w": "ball",
+      "p": "ball_w"
+     },
+     {
+      "w": "fish",
+      "p": "fish"
+     },
+     {
+      "w": "bird",
+      "p": "bird"
+     }
+    ]
+   ],
+   "out": {
+    "0-0-0": {
+     "s": "The big red ball, please.",
+     "k": "the-big-red-ball-please-8625e",
+     "p": "big.red:ball"
+    },
+    "0-0-1": {
+     "s": "The big red fish, please.",
+     "k": "the-big-red-fish-please-eb38a",
+     "p": "big.red:fish"
+    },
+    "0-0-2": {
+     "s": "The big red bird, please.",
+     "k": "the-big-red-bird-please-4d3e4",
+     "p": "big.red:bird"
+    },
+    "0-1-0": {
+     "s": "The big blue ball, please.",
+     "k": "the-big-blue-ball-please-e3938",
+     "p": "big.blue:ball"
+    },
+    "0-1-1": {
+     "s": "The big blue fish, please.",
+     "k": "the-big-blue-fish-please-d90da",
+     "p": "big.blue:fish"
+    },
+    "0-1-2": {
+     "s": "The big blue bird, please.",
+     "k": "the-big-blue-bird-please-bcb8c",
+     "p": "big.blue:bird"
+    },
+    "0-2-0": {
+     "s": "The big green ball, please.",
+     "k": "the-big-green-ball-please-02653",
+     "p": "big.green:ball"
+    },
+    "0-2-1": {
+     "s": "The big green fish, please.",
+     "k": "the-big-green-fish-please-dd313",
+     "p": "big.green:fish"
+    },
+    "0-2-2": {
+     "s": "The big green bird, please.",
+     "k": "the-big-green-bird-please-06d96",
+     "p": "big.green:bird"
+    },
+    "1-0-0": {
+     "s": "The little red ball, please.",
+     "k": "the-little-red-ball-please-d180e",
+     "p": "small.red:ball"
+    },
+    "1-0-1": {
+     "s": "The little red fish, please.",
+     "k": "the-little-red-fish-please-43d0f",
+     "p": "small.red:fish"
+    },
+    "1-0-2": {
+     "s": "The little red bird, please.",
+     "k": "the-little-red-bird-please-c1370",
+     "p": "small.red:bird"
+    },
+    "1-1-0": {
+     "s": "The little blue ball, please.",
+     "k": "the-little-blue-ball-please-e0b5a",
+     "p": "small.blue:ball"
+    },
+    "1-1-1": {
+     "s": "The little blue fish, please.",
+     "k": "the-little-blue-fish-please-a004e",
+     "p": "small.blue:fish"
+    },
+    "1-1-2": {
+     "s": "The little blue bird, please.",
+     "k": "the-little-blue-bird-please-0fb09",
+     "p": "small.blue:bird"
+    },
+    "1-2-0": {
+     "s": "The little green ball, please.",
+     "k": "the-little-green-ball-please-77f7f",
+     "p": "small.green:ball"
+    },
+    "1-2-1": {
+     "s": "The little green fish, please.",
+     "k": "the-little-green-fish-please-75067",
+     "p": "small.green:fish"
+    },
+    "1-2-2": {
+     "s": "The little green bird, please.",
+     "k": "the-little-green-bird-please-3aeba",
+     "p": "small.green:bird"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "The big red ball, please.",
+     "k": "the-big-red-ball-please-8625e",
+     "t": [
+      "big.red:ball"
+     ],
+     "o": [
+      "small.red:ball",
+      "big.blue:ball",
+      "small.blue:ball"
+     ]
+    },
+    {
+     "s": "The little black cat, please.",
+     "k": "the-little-black-cat-please-ef396",
+     "t": [
+      "small.black:cat"
+     ],
+     "o": [
+      "big.black:cat",
+      "small.white:cat",
+      "big.white:cat"
+     ]
+    },
+    {
+     "s": "No, thank you. Not the big fish. The little fish!",
+     "k": "no-thank-you-not-the-big-fish-the-little-42f72",
+     "t": [
+      "small.fish"
+     ],
+     "o": [
+      "big.fish",
+      "small.bird",
+      "big.bird"
+     ]
+    },
+    {
+     "s": "The big dog and the little mouse, please.",
+     "k": "the-big-dog-and-the-little-mouse-please-0928e",
+     "t": [
+      "big.dog",
+      "small.mouse"
+     ],
+     "o": [
+      "small.dog",
+      "big.mouse"
+     ]
+    },
+    {
+     "s": "Yes, please! The little yellow balloon.",
+     "k": "yes-please-the-little-yellow-balloon-55c3d",
+     "t": [
+      "small.yellow:balloon"
+     ],
+     "o": [
+      "big.yellow:balloon",
+      "small.pink:balloon"
+     ]
+    },
+    {
+     "s": "Hello, big rabbit! Goodbye, little frog!",
+     "k": "hello-big-rabbit-goodbye-little-frog-dbd60",
+     "t": [
+      "big.rabbit",
+      "small.frog"
+     ],
+     "o": [
+      "small.rabbit",
+      "big.frog"
+     ]
+    },
+    {
+     "s": "The long pencil, please.",
+     "k": "the-long-pencil-please-b4e51",
+     "t": [
+      "pencil_long"
+     ],
+     "o": [
+      "pencil_short"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "The dog is big.",
+     "k": "the-dog-is-big-ddb80",
+     "p": "big.dog",
+     "a": true
+    },
+    {
+     "s": "The pencil is long.",
+     "k": "the-pencil-is-long-b2d69",
+     "p": "pencil_short",
+     "a": false
+    },
+    {
+     "s": "Lumi says thank you.",
+     "k": "lumi-says-thank-you-b2697",
+     "p": "lumi_thanks",
+     "a": true
+    },
+    {
+     "s": "It’s a little blue ball.",
+     "k": "its-a-little-blue-ball-5c745",
+     "p": "big.blue:ball",
+     "a": false
+    },
+    {
+     "s": "Lumi says no.",
+     "k": "lumi-says-no-77960",
+     "p": "lumi_yes",
+     "a": false
+    },
+    {
+     "s": "It’s a big green frog.",
+     "k": "its-a-big-green-frog-3133b",
+     "p": "big.green:frog",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "thank_you",
+    "hello"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Маленькая мышь",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Hello, big horse!",
+     "k": "hello-big-horse-775e2",
+     "cast": [
+      "big.horse"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Please help the little mouse!",
+     "k": "please-help-the-little-mouse-30e5c",
+     "cast": [
+      "small.mouse"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Mouse, do you want a big hat?",
+     "k": "mouse-do-you-want-a-big-hat-6bdc7",
+     "cast": [
+      "mouse",
+      "big.yellow:hat"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "No, thank you. It’s too big!",
+     "k": "no-thank-you-its-too-big-0bdf3",
+     "cast": [
+      "lumi_no"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Do you want a little hat?",
+     "k": "do-you-want-a-little-hat-178de",
+     "cast": [
+      "mouse",
+      "small.red:hat"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Yes, please! Thank you, Lumi!",
+     "k": "yes-please-thank-you-lumi-06270",
+     "cast": [
+      "small.red:hat@on:mouse"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Goodbye, little mouse!",
+     "k": "goodbye-little-mouse-2d2d0",
+     "cast": [
+      "lumi_bye"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "The mouse has a little red hat.",
+     "k": "the-mouse-has-a-little-red-hat-bd7fd",
+     "t": [
+      "small.red:hat@on:mouse"
+     ],
+     "o": [
+      "small.yellow:hat@on:mouse",
+      "small.red:hat@on:cat"
+     ]
+    },
+    {
+     "s": "Who is big?",
+     "k": "who-is-big-8711a",
+     "t": [
+      "big.horse"
+     ],
+     "o": [
+      "small.mouse",
+      "small.frog"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "The big red ball, please.",
+   "k": "the-big-red-ball-please-8625e",
+   "t": [
+    "big.red:ball"
+   ],
+   "o": [
+    "small.red:ball",
+    "big.blue:ball",
+    "small.blue:ball"
+   ]
+  },
+  {
+   "s": "The little black cat, please.",
+   "k": "the-little-black-cat-please-ef396",
+   "t": [
+    "small.black:cat"
+   ],
+   "o": [
+    "big.black:cat",
+    "small.white:cat",
+    "big.white:cat"
+   ]
+  },
+  {
+   "s": "No, thank you. Not the big fish. The little fish!",
+   "k": "no-thank-you-not-the-big-fish-the-little-42f72",
+   "t": [
+    "small.fish"
+   ],
+   "o": [
+    "big.fish",
+    "small.bird",
+    "big.bird"
+   ]
+  },
+  {
+   "s": "The big dog and the little mouse, please.",
+   "k": "the-big-dog-and-the-little-mouse-please-0928e",
+   "t": [
+    "big.dog",
+    "small.mouse"
+   ],
+   "o": [
+    "small.dog",
+    "big.mouse"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Вежливый магазин",
+  "say": [
+   "Hello! The big ball, please.",
+   "No, thank you.",
+   "Goodbye!"
+  ],
+  "do": "Игрушки продаются. Сначала покупаете вы, потом она."
+ }
+}
