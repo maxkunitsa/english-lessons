@@ -1,0 +1,654 @@
+{
+ "n": 18,
+ "title": "Луми играет в прятки",
+ "bg": "house",
+ "adv": false,
+ "world": 4,
+ "words": [
+  "house",
+  "door",
+  "window",
+  "kitchen",
+  "bedroom",
+  "bathroom",
+  "garden",
+  "stairs",
+  "lamp",
+  "key"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Come to my house!",
+     "k": "come-to-my-house-16b17",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Where am I? Find me!",
+     "k": "where-am-i-find-me-4e38a",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "house",
+    "door",
+    "window",
+    "kitchen",
+    "bedroom"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Open the door!",
+     "k": "open-the-door-a0e17",
+     "w": "door",
+     "t": [
+      "green:door"
+     ],
+     "o": [
+      "house",
+      "kitchen",
+      "bathroom"
+     ]
+    },
+    {
+     "s": "Look at the house!",
+     "k": "look-at-the-house-b0287",
+     "w": "house",
+     "t": [
+      "house"
+     ],
+     "o": [
+      "stairs",
+      "key",
+      "bedroom"
+     ]
+    },
+    {
+     "s": "Open the window!",
+     "k": "open-the-window-9d6f4",
+     "w": "window",
+     "t": [
+      "window"
+     ],
+     "o": [
+      "house",
+      "key",
+      "bathroom"
+     ]
+    },
+    {
+     "s": "Lumi is in the bedroom.",
+     "k": "lumi-is-in-the-bedroom-587d8",
+     "w": "bedroom",
+     "t": [
+      "bedroom"
+     ],
+     "o": [
+      "lamp",
+      "green:door",
+      "garden"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "bathroom",
+    "garden",
+    "stairs",
+    "lamp",
+    "key"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Where’s the key?",
+     "k": "wheres-the-key-7d73c",
+     "w": "key",
+     "t": [
+      "key"
+     ],
+     "o": [
+      "garden",
+      "house",
+      "bathroom"
+     ]
+    },
+    {
+     "s": "Go up the stairs!",
+     "k": "go-up-the-stairs-3ed49",
+     "w": "stairs",
+     "t": [
+      "stairs"
+     ],
+     "o": [
+      "house",
+      "window",
+      "bedroom"
+     ]
+    },
+    {
+     "s": "Turn on the lamp!",
+     "k": "turn-on-the-lamp-0f9c6",
+     "w": "lamp",
+     "t": [
+      "lamp"
+     ],
+     "o": [
+      "house",
+      "key",
+      "stairs"
+     ]
+    },
+    {
+     "s": "Lumi is in the garden.",
+     "k": "lumi-is-in-the-garden-47986",
+     "w": "garden",
+     "t": [
+      "garden"
+     ],
+     "o": [
+      "bedroom",
+      "window",
+      "house"
+     ]
+    },
+    {
+     "s": "Lumi is in the bathroom.",
+     "k": "lumi-is-in-the-bathroom-3636c",
+     "w": "bathroom",
+     "t": [
+      "bathroom"
+     ],
+     "o": [
+      "stairs",
+      "window",
+      "bedroom"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "cat",
+      "p": "cat"
+     },
+     {
+      "w": "dog",
+      "p": "dog"
+     },
+     {
+      "w": "baby",
+      "p": "baby"
+     }
+    ],
+    [
+     {
+      "w": "kitchen",
+      "p": "kitchen"
+     },
+     {
+      "w": "bathroom",
+      "p": "bathroom"
+     },
+     {
+      "w": "bedroom",
+      "p": "bedroom"
+     },
+     {
+      "w": "garden",
+      "p": "garden"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "The cat is in the kitchen.",
+     "k": "the-cat-is-in-the-kitchen-5b2ea",
+     "p": "cat+kitchen"
+    },
+    "0-1": {
+     "s": "The cat is in the bathroom.",
+     "k": "the-cat-is-in-the-bathroom-e1915",
+     "p": "cat+bathroom"
+    },
+    "0-2": {
+     "s": "The cat is in the bedroom.",
+     "k": "the-cat-is-in-the-bedroom-b28e0",
+     "p": "cat+bedroom"
+    },
+    "0-3": {
+     "s": "The cat is in the garden.",
+     "k": "the-cat-is-in-the-garden-8867a",
+     "p": "cat+garden"
+    },
+    "1-0": {
+     "s": "The dog is in the kitchen.",
+     "k": "the-dog-is-in-the-kitchen-bb967",
+     "p": "dog+kitchen"
+    },
+    "1-1": {
+     "s": "The dog is in the bathroom.",
+     "k": "the-dog-is-in-the-bathroom-a470a",
+     "p": "dog+bathroom"
+    },
+    "1-2": {
+     "s": "The dog is in the bedroom.",
+     "k": "the-dog-is-in-the-bedroom-5e3d4",
+     "p": "dog+bedroom"
+    },
+    "1-3": {
+     "s": "The dog is in the garden.",
+     "k": "the-dog-is-in-the-garden-859f7",
+     "p": "dog+garden"
+    },
+    "2-0": {
+     "s": "The baby is in the kitchen.",
+     "k": "the-baby-is-in-the-kitchen-9afa6",
+     "p": "baby+kitchen"
+    },
+    "2-1": {
+     "s": "The baby is in the bathroom.",
+     "k": "the-baby-is-in-the-bathroom-de9e9",
+     "p": "baby+bathroom"
+    },
+    "2-2": {
+     "s": "The baby is in the bedroom.",
+     "k": "the-baby-is-in-the-bedroom-8f774",
+     "p": "baby+bedroom"
+    },
+    "2-3": {
+     "s": "The baby is in the garden.",
+     "k": "the-baby-is-in-the-garden-10114",
+     "p": "baby+garden"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "Mom is in the kitchen. She has some soup.",
+     "k": "mom-is-in-the-kitchen-she-has-some-soup-63431",
+     "t": [
+      "kitchen",
+      "soup"
+     ],
+     "o": [
+      "bedroom",
+      "cake"
+     ]
+    },
+    {
+     "s": "The baby is in the bedroom.",
+     "k": "the-baby-is-in-the-bedroom-8f774",
+     "t": [
+      "baby",
+      "bedroom"
+     ],
+     "o": [
+      "bathroom",
+      "boy"
+     ]
+    },
+    {
+     "s": "Go up the stairs and open the green door.",
+     "k": "go-up-the-stairs-and-open-the-green-door-6bc88",
+     "t": [
+      "stairs",
+      "green:door"
+     ],
+     "o": [
+      "window",
+      "red:door"
+     ]
+    },
+    {
+     "s": "I can see flowers from the window.",
+     "k": "i-can-see-flowers-from-the-window-c71f6",
+     "t": [
+      "window",
+      "flower_w"
+     ],
+     "o": [
+      "door_w",
+      "tree"
+     ]
+    },
+    {
+     "s": "Wash your hands in the bathroom.",
+     "k": "wash-your-hands-in-the-bathroom-00e51",
+     "t": [
+      "bathroom"
+     ],
+     "o": [
+      "kitchen",
+      "garden",
+      "bedroom"
+     ]
+    },
+    {
+     "s": "The key is for the red door.",
+     "k": "the-key-is-for-the-red-door-a7e66",
+     "t": [
+      "key",
+      "red:door"
+     ],
+     "o": [
+      "lamp",
+      "blue:door"
+     ]
+    },
+    {
+     "s": "It’s night. Turn on two lamps!",
+     "k": "its-night-turn-on-two-lamps-a4b1d",
+     "t": [
+      "night",
+      "2*lamp"
+     ],
+     "o": [
+      "morning",
+      "1*lamp"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "This is the kitchen.",
+     "k": "this-is-the-kitchen-3bc93",
+     "p": "kitchen",
+     "a": true
+    },
+    {
+     "s": "This is the garden.",
+     "k": "this-is-the-garden-11d17",
+     "p": "bathroom",
+     "a": false
+    },
+    {
+     "s": "The door is blue.",
+     "k": "the-door-is-blue-07f91",
+     "p": "blue:door",
+     "a": true
+    },
+    {
+     "s": "I have a key.",
+     "k": "i-have-a-key-e72a3",
+     "p": "key",
+     "a": true
+    },
+    {
+     "s": "This is a window.",
+     "k": "this-is-a-window-fdadb",
+     "p": "lamp",
+     "a": false
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "stairs",
+     "k": null,
+     "w": "stairs",
+     "t": [
+      "stairs"
+     ],
+     "o": [
+      "bedroom",
+      "green:door",
+      "house"
+     ]
+    },
+    {
+     "s": "garden",
+     "k": null,
+     "w": "garden",
+     "t": [
+      "garden"
+     ],
+     "o": [
+      "key",
+      "stairs",
+      "window"
+     ]
+    },
+    {
+     "s": "lamp",
+     "k": null,
+     "w": "lamp",
+     "t": [
+      "lamp"
+     ],
+     "o": [
+      "garden",
+      "green:door",
+      "stairs"
+     ]
+    },
+    {
+     "s": "door",
+     "k": null,
+     "w": "door",
+     "t": [
+      "green:door"
+     ],
+     "o": [
+      "stairs",
+      "lamp",
+      "garden"
+     ]
+    },
+    {
+     "s": "kitchen",
+     "k": null,
+     "w": "kitchen",
+     "t": [
+      "kitchen"
+     ],
+     "o": [
+      "garden",
+      "window",
+      "house"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "house",
+    "bathroom"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Где мой ключ?",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Oh no! Where’s my key?",
+     "k": "oh-no-wheres-my-key-c60d2",
+     "cast": [
+      "house",
+      "lumi_please"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Is it in the kitchen?",
+     "k": "is-it-in-the-kitchen-cadfb",
+     "cast": [
+      "kitchen"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "No. I can see bread and milk.",
+     "k": "no-i-can-see-bread-and-milk-0a863",
+     "cast": [
+      "bread",
+      "milk"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Is it in the bathroom?",
+     "k": "is-it-in-the-bathroom-78716",
+     "cast": [
+      "bathroom"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "No. Let’s go to the garden.",
+     "k": "no-lets-go-to-the-garden-17470",
+     "cast": [
+      "garden"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Look at the dog! What has he got?",
+     "k": "look-at-the-dog-what-has-he-got-15c18",
+     "cast": [
+      "dog"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "My key! Thank you, dog. Open the door!",
+     "k": "my-key-thank-you-dog-open-the-door-d55c8",
+     "cast": [
+      "key",
+      "green:door"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Who has the key?",
+     "k": "who-has-the-key-d0438",
+     "t": [
+      "dog"
+     ],
+     "o": [
+      "cat",
+      "owl"
+     ]
+    },
+    {
+     "s": "What is in the kitchen?",
+     "k": "what-is-in-the-kitchen-9f605",
+     "t": [
+      "bread",
+      "milk"
+     ],
+     "o": [
+      "key",
+      "soup"
+     ]
+    },
+    {
+     "s": "Where is the dog?",
+     "k": "where-is-the-dog-0e0d2",
+     "t": [
+      "garden"
+     ],
+     "o": [
+      "kitchen",
+      "bathroom"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "Mom is in the kitchen. She has some soup.",
+   "k": "mom-is-in-the-kitchen-she-has-some-soup-63431",
+   "t": [
+    "kitchen",
+    "soup"
+   ],
+   "o": [
+    "bedroom",
+    "cake"
+   ]
+  },
+  {
+   "s": "The baby is in the bedroom.",
+   "k": "the-baby-is-in-the-bedroom-8f774",
+   "t": [
+    "baby",
+    "bedroom"
+   ],
+   "o": [
+    "bathroom",
+    "boy"
+   ]
+  },
+  {
+   "s": "Go up the stairs and open the green door.",
+   "k": "go-up-the-stairs-and-open-the-green-door-6bc88",
+   "t": [
+    "stairs",
+    "green:door"
+   ],
+   "o": [
+    "window",
+    "red:door"
+   ]
+  },
+  {
+   "s": "I can see flowers from the window.",
+   "k": "i-can-see-flowers-from-the-window-c71f6",
+   "t": [
+    "window",
+    "flower_w"
+   ],
+   "o": [
+    "door_w",
+    "tree"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Прятки дома",
+  "say": [
+   "Where’s Lumi?",
+   "In the kitchen?",
+   "Yes! Here I am!"
+  ],
+  "do": "Спрячьте игрушку в квартире. Дочка спрашивает про комнаты, вы отвечаете yes или no."
+ }
+}
