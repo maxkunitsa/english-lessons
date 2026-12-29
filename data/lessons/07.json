@@ -1,0 +1,668 @@
+{
+ "n": 7,
+ "title": "Волшебный рюкзак",
+ "bg": "school",
+ "adv": false,
+ "world": 1,
+ "words": [
+  "book",
+  "pen",
+  "pencil",
+  "bag",
+  "school",
+  "teacher",
+  "friend",
+  "paper",
+  "scissors",
+  "ruler"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "My bag is empty. Help me!",
+     "k": "my-bag-is-empty-help-me-4dd9a",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Can I have a pencil, please?",
+     "k": "can-i-have-a-pencil-please-35155",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "book",
+    "pen",
+    "pencil",
+    "bag",
+    "school"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Where’s my pencil?",
+     "k": "wheres-my-pencil-88f6a",
+     "w": "pencil",
+     "t": [
+      "yellow:pencil"
+     ],
+     "o": [
+      "school",
+      "paper",
+      "friend"
+     ]
+    },
+    {
+     "s": "Where’s my pen?",
+     "k": "wheres-my-pen-eca6c",
+     "w": "pen",
+     "t": [
+      "purple:pen"
+     ],
+     "o": [
+      "friend",
+      "red:bag",
+      "teacher"
+     ]
+    },
+    {
+     "s": "Where’s my bag?",
+     "k": "wheres-my-bag-45351",
+     "w": "bag",
+     "t": [
+      "red:bag"
+     ],
+     "o": [
+      "purple:pen",
+      "yellow:pencil",
+      "friend"
+     ]
+    },
+    {
+     "s": "Where’s my book?",
+     "k": "wheres-my-book-fba43",
+     "w": "book",
+     "t": [
+      "blue:book"
+     ],
+     "o": [
+      "friend",
+      "teacher",
+      "paper"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "teacher",
+    "friend",
+    "paper",
+    "scissors",
+    "ruler"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I need a ruler.",
+     "k": "i-need-a-ruler-65f21",
+     "w": "ruler",
+     "t": [
+      "ruler"
+     ],
+     "o": [
+      "teacher",
+      "yellow:pencil",
+      "red:bag"
+     ]
+    },
+    {
+     "s": "This is my friend.",
+     "k": "this-is-my-friend-c83cc",
+     "w": "friend",
+     "t": [
+      "friend"
+     ],
+     "o": [
+      "purple:pen",
+      "ruler",
+      "blue:book"
+     ]
+    },
+    {
+     "s": "This is my teacher.",
+     "k": "this-is-my-teacher-dd219",
+     "w": "teacher",
+     "t": [
+      "teacher"
+     ],
+     "o": [
+      "blue:book",
+      "friend",
+      "scissors"
+     ]
+    },
+    {
+     "s": "I need some paper.",
+     "k": "i-need-some-paper-dbf4a",
+     "w": "paper",
+     "t": [
+      "paper"
+     ],
+     "o": [
+      "yellow:pencil",
+      "friend",
+      "teacher"
+     ]
+    },
+    {
+     "s": "I need the scissors.",
+     "k": "i-need-the-scissors-04726",
+     "w": "scissors",
+     "t": [
+      "scissors"
+     ],
+     "o": [
+      "school",
+      "red:bag",
+      "purple:pen"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "red",
+      "p": "red:yarn"
+     },
+     {
+      "w": "blue",
+      "p": "blue:yarn"
+     },
+     {
+      "w": "green",
+      "p": "green:yarn"
+     },
+     {
+      "w": "purple",
+      "p": "purple:yarn"
+     }
+    ],
+    [
+     {
+      "w": "book",
+      "p": "book_w"
+     },
+     {
+      "w": "pen",
+      "p": "pen_w"
+     },
+     {
+      "w": "pencil",
+      "p": "pencil_w"
+     },
+     {
+      "w": "bag",
+      "p": "bag_w"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "Can I have the red book, please?",
+     "k": "can-i-have-the-red-book-please-7805b",
+     "p": "red:book"
+    },
+    "0-1": {
+     "s": "Can I have the red pen, please?",
+     "k": "can-i-have-the-red-pen-please-52e5c",
+     "p": "red:pen"
+    },
+    "0-2": {
+     "s": "Can I have the red pencil, please?",
+     "k": "can-i-have-the-red-pencil-please-d83ff",
+     "p": "red:pencil"
+    },
+    "0-3": {
+     "s": "Can I have the red bag, please?",
+     "k": "can-i-have-the-red-bag-please-7fd54",
+     "p": "red:bag"
+    },
+    "1-0": {
+     "s": "Can I have the blue book, please?",
+     "k": "can-i-have-the-blue-book-please-760b2",
+     "p": "blue:book"
+    },
+    "1-1": {
+     "s": "Can I have the blue pen, please?",
+     "k": "can-i-have-the-blue-pen-please-0dce9",
+     "p": "blue:pen"
+    },
+    "1-2": {
+     "s": "Can I have the blue pencil, please?",
+     "k": "can-i-have-the-blue-pencil-please-141c2",
+     "p": "blue:pencil"
+    },
+    "1-3": {
+     "s": "Can I have the blue bag, please?",
+     "k": "can-i-have-the-blue-bag-please-277f1",
+     "p": "blue:bag"
+    },
+    "2-0": {
+     "s": "Can I have the green book, please?",
+     "k": "can-i-have-the-green-book-please-acc59",
+     "p": "green:book"
+    },
+    "2-1": {
+     "s": "Can I have the green pen, please?",
+     "k": "can-i-have-the-green-pen-please-c7e96",
+     "p": "green:pen"
+    },
+    "2-2": {
+     "s": "Can I have the green pencil, please?",
+     "k": "can-i-have-the-green-pencil-please-b816e",
+     "p": "green:pencil"
+    },
+    "2-3": {
+     "s": "Can I have the green bag, please?",
+     "k": "can-i-have-the-green-bag-please-f4d8e",
+     "p": "green:bag"
+    },
+    "3-0": {
+     "s": "Can I have the purple book, please?",
+     "k": "can-i-have-the-purple-book-please-846d9",
+     "p": "purple:book"
+    },
+    "3-1": {
+     "s": "Can I have the purple pen, please?",
+     "k": "can-i-have-the-purple-pen-please-c9004",
+     "p": "purple:pen"
+    },
+    "3-2": {
+     "s": "Can I have the purple pencil, please?",
+     "k": "can-i-have-the-purple-pencil-please-f7fa6",
+     "p": "purple:pencil"
+    },
+    "3-3": {
+     "s": "Can I have the purple bag, please?",
+     "k": "can-i-have-the-purple-bag-please-97d9e",
+     "p": "purple:bag"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "Can I have the blue book, please?",
+     "k": "can-i-have-the-blue-book-please-760b2",
+     "t": [
+      "blue:book"
+     ],
+     "o": [
+      "red:book",
+      "blue:bag",
+      "blue:pen"
+     ]
+    },
+    {
+     "s": "Can I have two pencils and a ruler?",
+     "k": "can-i-have-two-pencils-and-a-ruler-34cf0",
+     "t": [
+      "2*yellow:pencil",
+      "ruler"
+     ],
+     "o": [
+      "3*yellow:pencil",
+      "scissors"
+     ]
+    },
+    {
+     "s": "I need the scissors and some paper.",
+     "k": "i-need-the-scissors-and-some-paper-7ce6d",
+     "t": [
+      "scissors",
+      "paper"
+     ],
+     "o": [
+      "ruler",
+      "purple:pen"
+     ]
+    },
+    {
+     "s": "Put the green pen in my bag.",
+     "k": "put-the-green-pen-in-my-bag-a516e",
+     "t": [
+      "green:pen"
+     ],
+     "o": [
+      "red:pen",
+      "green:pencil",
+      "green:book"
+     ]
+    },
+    {
+     "s": "My friend has a pink bag.",
+     "k": "my-friend-has-a-pink-bag-b8a84",
+     "t": [
+      "pink:bag"
+     ],
+     "o": [
+      "blue:bag",
+      "pink:book",
+      "black:bag"
+     ]
+    },
+    {
+     "s": "The teacher needs three books.",
+     "k": "the-teacher-needs-three-books-7cdc5",
+     "t": [
+      "3*red:book"
+     ],
+     "o": [
+      "2*red:book",
+      "4*red:book",
+      "3*red:pen"
+     ]
+    },
+    {
+     "s": "The big black bag and the little red pencil.",
+     "k": "the-big-black-bag-and-the-little-red-pen-47775",
+     "t": [
+      "big.black:bag",
+      "small.red:pencil"
+     ],
+     "o": [
+      "small.black:bag",
+      "small.blue:pencil"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "This is my teacher.",
+     "k": "this-is-my-teacher-dd219",
+     "p": "teacher",
+     "a": true
+    },
+    {
+     "s": "It’s a green book.",
+     "k": "its-a-green-book-c2bc7",
+     "p": "orange:book",
+     "a": false
+    },
+    {
+     "s": "I have two pens.",
+     "k": "i-have-two-pens-30d8a",
+     "p": "2*blue:pen",
+     "a": true
+    },
+    {
+     "s": "This is a ruler.",
+     "k": "this-is-a-ruler-a8540",
+     "p": "scissors",
+     "a": false
+    },
+    {
+     "s": "It’s a yellow bag.",
+     "k": "its-a-yellow-bag-affc9",
+     "p": "yellow:bag",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "ruler",
+     "k": null,
+     "w": "ruler",
+     "t": [
+      "ruler"
+     ],
+     "o": [
+      "red:bag",
+      "purple:pen",
+      "yellow:pencil"
+     ]
+    },
+    {
+     "s": "paper",
+     "k": null,
+     "w": "paper",
+     "t": [
+      "paper"
+     ],
+     "o": [
+      "friend",
+      "ruler",
+      "purple:pen"
+     ]
+    },
+    {
+     "s": "scissors",
+     "k": null,
+     "w": "scissors",
+     "t": [
+      "scissors"
+     ],
+     "o": [
+      "school",
+      "friend",
+      "teacher"
+     ]
+    },
+    {
+     "s": "book",
+     "k": null,
+     "w": "book",
+     "t": [
+      "blue:book"
+     ],
+     "o": [
+      "teacher",
+      "red:bag",
+      "friend"
+     ]
+    },
+    {
+     "s": "friend",
+     "k": null,
+     "w": "friend",
+     "t": [
+      "friend"
+     ],
+     "o": [
+      "blue:book",
+      "paper",
+      "teacher"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "school",
+    "friend"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Первый урок",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "Good morning! I’m your teacher.",
+     "k": "good-morning-im-your-teacher-b3362",
+     "cast": [
+      "owl",
+      "school"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Hello, teacher! Where’s my pencil?",
+     "k": "hello-teacher-wheres-my-pencil-c01e7",
+     "cast": [
+      "lumi"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Look in your bag.",
+     "k": "look-in-your-bag-077c9",
+     "cast": [
+      "red:bag"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "A book, a ruler... no pencil!",
+     "k": "a-book-a-ruler-no-pencil-022ae",
+     "cast": [
+      "blue:book",
+      "ruler"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Ask your friend. Say please!",
+     "k": "ask-your-friend-say-please-52762",
+     "cast": [
+      "friend"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Can I have a pencil, please?",
+     "k": "can-i-have-a-pencil-please-35155",
+     "cast": [
+      "lumi_please"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Here you are! Friends help friends.",
+     "k": "here-you-are-friends-help-friends-d7fad",
+     "cast": [
+      "2*yellow:pencil",
+      "friend"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "What is in the bag?",
+     "k": "what-is-in-the-bag-8e66d",
+     "t": [
+      "blue:book",
+      "ruler"
+     ],
+     "o": [
+      "yellow:pencil",
+      "scissors"
+     ]
+    },
+    {
+     "s": "What does Lumi need?",
+     "k": "what-does-lumi-need-05454",
+     "t": [
+      "yellow:pencil"
+     ],
+     "o": [
+      "blue:book",
+      "paper",
+      "purple:pen"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "Can I have the blue book, please?",
+   "k": "can-i-have-the-blue-book-please-760b2",
+   "t": [
+    "blue:book"
+   ],
+   "o": [
+    "red:book",
+    "blue:bag",
+    "blue:pen"
+   ]
+  },
+  {
+   "s": "Can I have two pencils and a ruler?",
+   "k": "can-i-have-two-pencils-and-a-ruler-34cf0",
+   "t": [
+    "2*yellow:pencil",
+    "ruler"
+   ],
+   "o": [
+    "3*yellow:pencil",
+    "scissors"
+   ]
+  },
+  {
+   "s": "I need the scissors and some paper.",
+   "k": "i-need-the-scissors-and-some-paper-7ce6d",
+   "t": [
+    "scissors",
+    "paper"
+   ],
+   "o": [
+    "ruler",
+    "purple:pen"
+   ]
+  },
+  {
+   "s": "Put the green pen in my bag.",
+   "k": "put-the-green-pen-in-my-bag-a516e",
+   "t": [
+    "green:pen"
+   ],
+   "o": [
+    "red:pen",
+    "green:pencil",
+    "green:book"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Собираем портфель",
+  "say": [
+   "Can I have the book, please?",
+   "Here you are!",
+   "Where’s my pen?"
+  ],
+  "do": "Положите школьные вещи на стол. Дочка собирает по просьбе, потом просит сама."
+ }
+}
