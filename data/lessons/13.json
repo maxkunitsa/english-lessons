@@ -1,0 +1,725 @@
+{
+ "n": 13,
+ "title": "Зарядка супергероя",
+ "bg": "camp",
+ "adv": false,
+ "world": 3,
+ "words": [
+  "head",
+  "hand",
+  "foot",
+  "arm",
+  "leg",
+  "eye",
+  "nose",
+  "mouth",
+  "ear",
+  "hair"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Good morning, heroes!",
+     "k": "good-morning-heroes-05f03",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Touch your nose! Now touch your ear!",
+     "k": "touch-your-nose-now-touch-your-ear-ddbd6",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "head",
+    "hand",
+    "foot",
+    "arm",
+    "leg"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Touch your foot!",
+     "k": "touch-your-foot-94567",
+     "w": "foot",
+     "t": [
+      "foot"
+     ],
+     "o": [
+      "hair",
+      "ear",
+      "head"
+     ]
+    },
+    {
+     "s": "Touch your leg!",
+     "k": "touch-your-leg-995c5",
+     "w": "leg",
+     "t": [
+      "leg"
+     ],
+     "o": [
+      "foot",
+      "mouth",
+      "nose"
+     ]
+    },
+    {
+     "s": "Show me your arm!",
+     "k": "show-me-your-arm-ad1cf",
+     "w": "arm",
+     "t": [
+      "arm"
+     ],
+     "o": [
+      "head",
+      "foot",
+      "ear"
+     ]
+    },
+    {
+     "s": "Touch your head!",
+     "k": "touch-your-head-ef00f",
+     "w": "head",
+     "t": [
+      "head"
+     ],
+     "o": [
+      "hand",
+      "foot",
+      "arm"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "eye",
+    "nose",
+    "mouth",
+    "ear",
+    "hair"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Touch your ear!",
+     "k": "touch-your-ear-944d9",
+     "w": "ear",
+     "t": [
+      "ear"
+     ],
+     "o": [
+      "head",
+      "eye",
+      "foot"
+     ]
+    },
+    {
+     "s": "Open your mouth!",
+     "k": "open-your-mouth-a69ec",
+     "w": "mouth",
+     "t": [
+      "mouth"
+     ],
+     "o": [
+      "head",
+      "arm",
+      "leg"
+     ]
+    },
+    {
+     "s": "Touch your hair!",
+     "k": "touch-your-hair-04238",
+     "w": "hair",
+     "t": [
+      "hair"
+     ],
+     "o": [
+      "head",
+      "nose",
+      "eye"
+     ]
+    },
+    {
+     "s": "Close one eye!",
+     "k": "close-one-eye-09e70",
+     "w": "eye",
+     "t": [
+      "eye"
+     ],
+     "o": [
+      "mouth",
+      "ear",
+      "head"
+     ]
+    },
+    {
+     "s": "Touch your nose!",
+     "k": "touch-your-nose-44f7e",
+     "w": "nose",
+     "t": [
+      "nose"
+     ],
+     "o": [
+      "hand",
+      "foot",
+      "leg"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "two",
+      "p": "#2"
+     },
+     {
+      "w": "three",
+      "p": "#3"
+     }
+    ],
+    [
+     {
+      "w": "eyes",
+      "p": "eye"
+     },
+     {
+      "w": "ears",
+      "p": "ear"
+     }
+    ],
+    [
+     {
+      "w": "four",
+      "p": "#4"
+     },
+     {
+      "w": "five",
+      "p": "#5"
+     }
+    ],
+    [
+     {
+      "w": "legs",
+      "p": "leg"
+     },
+     {
+      "w": "arms",
+      "p": "arm"
+     }
+    ]
+   ],
+   "out": {
+    "0-0-0-0": {
+     "s": "My monster has two eyes and four legs!",
+     "k": "my-monster-has-two-eyes-and-four-legs-9f6a4",
+     "p": "2*eye+4*leg"
+    },
+    "0-0-0-1": {
+     "s": "My monster has two eyes and four arms!",
+     "k": "my-monster-has-two-eyes-and-four-arms-ec5f1",
+     "p": "2*eye+4*arm"
+    },
+    "0-0-1-0": {
+     "s": "My monster has two eyes and five legs!",
+     "k": "my-monster-has-two-eyes-and-five-legs-b3a05",
+     "p": "2*eye+5*leg"
+    },
+    "0-0-1-1": {
+     "s": "My monster has two eyes and five arms!",
+     "k": "my-monster-has-two-eyes-and-five-arms-6e1ca",
+     "p": "2*eye+5*arm"
+    },
+    "0-1-0-0": {
+     "s": "My monster has two ears and four legs!",
+     "k": "my-monster-has-two-ears-and-four-legs-c795e",
+     "p": "2*ear+4*leg"
+    },
+    "0-1-0-1": {
+     "s": "My monster has two ears and four arms!",
+     "k": "my-monster-has-two-ears-and-four-arms-79212",
+     "p": "2*ear+4*arm"
+    },
+    "0-1-1-0": {
+     "s": "My monster has two ears and five legs!",
+     "k": "my-monster-has-two-ears-and-five-legs-cd14f",
+     "p": "2*ear+5*leg"
+    },
+    "0-1-1-1": {
+     "s": "My monster has two ears and five arms!",
+     "k": "my-monster-has-two-ears-and-five-arms-b352a",
+     "p": "2*ear+5*arm"
+    },
+    "1-0-0-0": {
+     "s": "My monster has three eyes and four legs!",
+     "k": "my-monster-has-three-eyes-and-four-legs-b2690",
+     "p": "3*eye+4*leg"
+    },
+    "1-0-0-1": {
+     "s": "My monster has three eyes and four arms!",
+     "k": "my-monster-has-three-eyes-and-four-arms-9efe7",
+     "p": "3*eye+4*arm"
+    },
+    "1-0-1-0": {
+     "s": "My monster has three eyes and five legs!",
+     "k": "my-monster-has-three-eyes-and-five-legs-42056",
+     "p": "3*eye+5*leg"
+    },
+    "1-0-1-1": {
+     "s": "My monster has three eyes and five arms!",
+     "k": "my-monster-has-three-eyes-and-five-arms-06774",
+     "p": "3*eye+5*arm"
+    },
+    "1-1-0-0": {
+     "s": "My monster has three ears and four legs!",
+     "k": "my-monster-has-three-ears-and-four-legs-74482",
+     "p": "3*ear+4*leg"
+    },
+    "1-1-0-1": {
+     "s": "My monster has three ears and four arms!",
+     "k": "my-monster-has-three-ears-and-four-arms-1265e",
+     "p": "3*ear+4*arm"
+    },
+    "1-1-1-0": {
+     "s": "My monster has three ears and five legs!",
+     "k": "my-monster-has-three-ears-and-five-legs-76d6c",
+     "p": "3*ear+5*leg"
+    },
+    "1-1-1-1": {
+     "s": "My monster has three ears and five arms!",
+     "k": "my-monster-has-three-ears-and-five-arms-6d29e",
+     "p": "3*ear+5*arm"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "I have two eyes and one nose.",
+     "k": "i-have-two-eyes-and-one-nose-ec8e6",
+     "t": [
+      "2*eye",
+      "1*nose"
+     ],
+     "o": [
+      "3*eye",
+      "2*nose"
+     ]
+    },
+    {
+     "s": "The monster has three arms and four legs!",
+     "k": "the-monster-has-three-arms-and-four-legs-059a0",
+     "t": [
+      "3*arm",
+      "4*leg"
+     ],
+     "o": [
+      "2*arm",
+      "3*leg"
+     ]
+    },
+    {
+     "s": "Listen! What do you need?",
+     "k": "listen-what-do-you-need-2125f",
+     "t": [
+      "ear"
+     ],
+     "o": [
+      "eye",
+      "foot",
+      "hair"
+     ]
+    },
+    {
+     "s": "Look! What do you need?",
+     "k": "look-what-do-you-need-03e1f",
+     "t": [
+      "eye"
+     ],
+     "o": [
+      "ear",
+      "leg",
+      "nose"
+     ]
+    },
+    {
+     "s": "The rabbit has long ears.",
+     "k": "the-rabbit-has-long-ears-89e2b",
+     "t": [
+      "rabbit"
+     ],
+     "o": [
+      "mouse",
+      "cat",
+      "frog"
+     ]
+    },
+    {
+     "s": "Clap! What do you need?",
+     "k": "clap-what-do-you-need-bc669",
+     "t": [
+      "2*hand"
+     ],
+     "o": [
+      "2*foot",
+      "2*eye",
+      "2*ear"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "Head, nose, foot!",
+     "k": "head-nose-foot-1d18f",
+     "t": [
+      "head",
+      "nose",
+      "foot"
+     ],
+     "o": [
+      "ear",
+      "hand"
+     ]
+    },
+    {
+     "s": "Touch your ear, then your mouth.",
+     "k": "touch-your-ear-then-your-mouth-8f1de",
+     "t": [
+      "ear",
+      "mouth"
+     ],
+     "o": [
+      "eye",
+      "hair"
+     ]
+    },
+    {
+     "s": "First your left hand, then your leg.",
+     "k": "first-your-left-hand-then-your-leg-9a089",
+     "t": [
+      "hand",
+      "leg"
+     ],
+     "o": [
+      "arm",
+      "foot"
+     ]
+    },
+    {
+     "s": "Eye, ear, mouth, nose!",
+     "k": "eye-ear-mouth-nose-9fbff",
+     "t": [
+      "eye",
+      "ear",
+      "mouth",
+      "nose"
+     ],
+     "o": [
+      "hair",
+      "hand"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "This is a hand.",
+     "k": "this-is-a-hand-29446",
+     "p": "hand",
+     "a": true
+    },
+    {
+     "s": "This is a foot.",
+     "k": "this-is-a-foot-034b3",
+     "p": "arm",
+     "a": false
+    },
+    {
+     "s": "I have two ears.",
+     "k": "i-have-two-ears-94d51",
+     "p": "2*ear",
+     "a": true
+    },
+    {
+     "s": "The hair is long.",
+     "k": "the-hair-is-long-d6404",
+     "p": "hair",
+     "a": true
+    },
+    {
+     "s": "This is my nose.",
+     "k": "this-is-my-nose-e7c0d",
+     "p": "mouth",
+     "a": false
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "mouth",
+     "k": null,
+     "w": "mouth",
+     "t": [
+      "mouth"
+     ],
+     "o": [
+      "ear",
+      "head",
+      "arm"
+     ]
+    },
+    {
+     "s": "hair",
+     "k": null,
+     "w": "hair",
+     "t": [
+      "hair"
+     ],
+     "o": [
+      "ear",
+      "foot",
+      "nose"
+     ]
+    },
+    {
+     "s": "leg",
+     "k": null,
+     "w": "leg",
+     "t": [
+      "leg"
+     ],
+     "o": [
+      "nose",
+      "hair",
+      "arm"
+     ]
+    },
+    {
+     "s": "hand",
+     "k": null,
+     "w": "hand",
+     "t": [
+      "hand"
+     ],
+     "o": [
+      "leg",
+      "arm",
+      "hair"
+     ]
+    },
+    {
+     "s": "eye",
+     "k": null,
+     "w": "eye",
+     "t": [
+      "eye"
+     ],
+     "o": [
+      "leg",
+      "nose",
+      "mouth"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "nose",
+    "hand"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Смешной монстр",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "I can draw a monster!",
+     "k": "i-can-draw-a-monster-886a5",
+     "cast": [
+      "yellow:pencil",
+      "paper"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "How many eyes?",
+     "k": "how-many-eyes-5ef1d",
+     "cast": [
+      "eye"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Three eyes and one big nose.",
+     "k": "three-eyes-and-one-big-nose-bdcca",
+     "cast": [
+      "3*eye",
+      "big.nose"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "And how many legs?",
+     "k": "and-how-many-legs-42ef4",
+     "cast": [
+      "leg"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Five legs! It is very fast.",
+     "k": "five-legs-it-is-very-fast-9dfd1",
+     "cast": [
+      "5*leg"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "And the hair?",
+     "k": "and-the-hair-98ef0",
+     "cast": [
+      "hair"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "No hair. But a very big hat!",
+     "k": "no-hair-but-a-very-big-hat-66fc3",
+     "cast": [
+      "big.purple:hat"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "How many eyes?",
+     "k": "how-many-eyes-5ef1d",
+     "t": [
+      "3*eye"
+     ],
+     "o": [
+      "2*eye",
+      "4*eye"
+     ]
+    },
+    {
+     "s": "How many legs?",
+     "k": "how-many-legs-2d262",
+     "t": [
+      "5*leg"
+     ],
+     "o": [
+      "2*leg",
+      "3*leg"
+     ]
+    },
+    {
+     "s": "What is big?",
+     "k": "what-is-big-8cf6a",
+     "t": [
+      "big.nose",
+      "big.purple:hat"
+     ],
+     "o": [
+      "small.eye",
+      "small.ear"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "I have two eyes and one nose.",
+   "k": "i-have-two-eyes-and-one-nose-ec8e6",
+   "t": [
+    "2*eye",
+    "1*nose"
+   ],
+   "o": [
+    "3*eye",
+    "2*nose"
+   ]
+  },
+  {
+   "s": "The monster has three arms and four legs!",
+   "k": "the-monster-has-three-arms-and-four-legs-059a0",
+   "t": [
+    "3*arm",
+    "4*leg"
+   ],
+   "o": [
+    "2*arm",
+    "3*leg"
+   ]
+  },
+  {
+   "s": "Listen! What do you need?",
+   "k": "listen-what-do-you-need-2125f",
+   "t": [
+    "ear"
+   ],
+   "o": [
+    "eye",
+    "foot",
+    "hair"
+   ]
+  },
+  {
+   "s": "Look! What do you need?",
+   "k": "look-what-do-you-need-03e1f",
+   "t": [
+    "eye"
+   ],
+   "o": [
+    "ear",
+    "leg",
+    "nose"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Simon says",
+  "say": [
+   "Simon says: touch your nose!",
+   "Touch your ear!",
+   "You’re out! No, come back!"
+  ],
+  "do": "Команду выполняют, только если прозвучало Simon says. Меняйтесь ролями."
+ }
+}
