@@ -1,0 +1,721 @@
+{
+ "n": 23,
+ "title": "День артиста",
+ "bg": "home",
+ "adv": false,
+ "world": 5,
+ "words": [
+  "get_up",
+  "eat",
+  "drink",
+  "sleep",
+  "wash",
+  "read",
+  "brush",
+  "cook",
+  "morning",
+  "night"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Good morning! Get up!",
+     "k": "good-morning-get-up-33a85",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Today is a big day!",
+     "k": "today-is-a-big-day-3ad07",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "get_up",
+    "eat",
+    "drink",
+    "sleep",
+    "wash"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I drink my juice.",
+     "k": "i-drink-my-juice-2fb31",
+     "w": "drink",
+     "t": [
+      "drink"
+     ],
+     "o": [
+      "get_up",
+      "brush",
+      "wash"
+     ]
+    },
+    {
+     "s": "I get up.",
+     "k": "i-get-up-80b12",
+     "w": "get_up",
+     "t": [
+      "get_up"
+     ],
+     "o": [
+      "sleep",
+      "drink",
+      "brush"
+     ]
+    },
+    {
+     "s": "I sleep in my bed.",
+     "k": "i-sleep-in-my-bed-ca2ce",
+     "w": "sleep",
+     "t": [
+      "sleep"
+     ],
+     "o": [
+      "eat",
+      "night",
+      "morning"
+     ]
+    },
+    {
+     "s": "I eat my soup.",
+     "k": "i-eat-my-soup-bfbe1",
+     "w": "eat",
+     "t": [
+      "eat"
+     ],
+     "o": [
+      "night",
+      "wash",
+      "sleep"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "read",
+    "brush",
+    "cook",
+    "morning",
+    "night"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Good night!",
+     "k": "good-night-c3bc7",
+     "w": "night",
+     "t": [
+      "night"
+     ],
+     "o": [
+      "brush",
+      "get_up",
+      "drink"
+     ]
+    },
+    {
+     "s": "I can cook.",
+     "k": "i-can-cook-f014e",
+     "w": "cook",
+     "t": [
+      "cook"
+     ],
+     "o": [
+      "sleep",
+      "get_up",
+      "read"
+     ]
+    },
+    {
+     "s": "Good morning!",
+     "k": "good-morning-4a5b0",
+     "w": "morning",
+     "t": [
+      "morning"
+     ],
+     "o": [
+      "read",
+      "cook",
+      "brush"
+     ]
+    },
+    {
+     "s": "I brush my teeth.",
+     "k": "i-brush-my-teeth-0bc64",
+     "w": "brush",
+     "t": [
+      "brush"
+     ],
+     "o": [
+      "sleep",
+      "get_up",
+      "morning"
+     ]
+    },
+    {
+     "s": "I read a book.",
+     "k": "i-read-a-book-76c1c",
+     "w": "read",
+     "t": [
+      "read"
+     ],
+     "o": [
+      "morning",
+      "eat",
+      "brush"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "get up",
+      "p": "get_up"
+     },
+     {
+      "w": "wash",
+      "p": "wash"
+     },
+     {
+      "w": "eat",
+      "p": "eat"
+     },
+     {
+      "w": "cook",
+      "p": "cook"
+     }
+    ],
+    [
+     {
+      "w": "read",
+      "p": "read"
+     },
+     {
+      "w": "drink",
+      "p": "drink"
+     },
+     {
+      "w": "brush my teeth",
+      "p": "brush"
+     },
+     {
+      "w": "sleep",
+      "p": "sleep"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "First I get up, then I read.",
+     "k": "first-i-get-up-then-i-read-3f02b",
+     "p": "get_up+read"
+    },
+    "0-1": {
+     "s": "First I get up, then I drink.",
+     "k": "first-i-get-up-then-i-drink-2e730",
+     "p": "get_up+drink"
+    },
+    "0-2": {
+     "s": "First I get up, then I brush my teeth.",
+     "k": "first-i-get-up-then-i-brush-my-teeth-07903",
+     "p": "get_up+brush"
+    },
+    "0-3": {
+     "s": "First I get up, then I sleep.",
+     "k": "first-i-get-up-then-i-sleep-092b8",
+     "p": "get_up+sleep"
+    },
+    "1-0": {
+     "s": "First I wash, then I read.",
+     "k": "first-i-wash-then-i-read-e6a66",
+     "p": "wash+read"
+    },
+    "1-1": {
+     "s": "First I wash, then I drink.",
+     "k": "first-i-wash-then-i-drink-3373c",
+     "p": "wash+drink"
+    },
+    "1-2": {
+     "s": "First I wash, then I brush my teeth.",
+     "k": "first-i-wash-then-i-brush-my-teeth-07004",
+     "p": "wash+brush"
+    },
+    "1-3": {
+     "s": "First I wash, then I sleep.",
+     "k": "first-i-wash-then-i-sleep-56c3c",
+     "p": "wash+sleep"
+    },
+    "2-0": {
+     "s": "First I eat, then I read.",
+     "k": "first-i-eat-then-i-read-d456a",
+     "p": "eat+read"
+    },
+    "2-1": {
+     "s": "First I eat, then I drink.",
+     "k": "first-i-eat-then-i-drink-10c4d",
+     "p": "eat+drink"
+    },
+    "2-2": {
+     "s": "First I eat, then I brush my teeth.",
+     "k": "first-i-eat-then-i-brush-my-teeth-990ab",
+     "p": "eat+brush"
+    },
+    "2-3": {
+     "s": "First I eat, then I sleep.",
+     "k": "first-i-eat-then-i-sleep-5b9ed",
+     "p": "eat+sleep"
+    },
+    "3-0": {
+     "s": "First I cook, then I read.",
+     "k": "first-i-cook-then-i-read-d71c5",
+     "p": "cook+read"
+    },
+    "3-1": {
+     "s": "First I cook, then I drink.",
+     "k": "first-i-cook-then-i-drink-1c4f4",
+     "p": "cook+drink"
+    },
+    "3-2": {
+     "s": "First I cook, then I brush my teeth.",
+     "k": "first-i-cook-then-i-brush-my-teeth-86203",
+     "p": "cook+brush"
+    },
+    "3-3": {
+     "s": "First I cook, then I sleep.",
+     "k": "first-i-cook-then-i-sleep-8726c",
+     "p": "cook+sleep"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "It’s morning. I get up.",
+     "k": "its-morning-i-get-up-6b4fd",
+     "t": [
+      "morning",
+      "get_up"
+     ],
+     "o": [
+      "night",
+      "sleep"
+     ]
+    },
+    {
+     "s": "I’m thirsty. I drink some water.",
+     "k": "im-thirsty-i-drink-some-water-3cef7",
+     "t": [
+      "thirsty",
+      "drink"
+     ],
+     "o": [
+      "hungry",
+      "eat"
+     ]
+    },
+    {
+     "s": "Dad can cook. I’d like some soup!",
+     "k": "dad-can-cook-id-like-some-soup-4197e",
+     "t": [
+      "cook",
+      "soup"
+     ],
+     "o": [
+      "read",
+      "cake"
+     ]
+    },
+    {
+     "s": "I don’t sleep. I read a book in my bed.",
+     "k": "i-dont-sleep-i-read-a-book-in-my-bed-08857",
+     "t": [
+      "read"
+     ],
+     "o": [
+      "sleep",
+      "eat",
+      "get_up"
+     ]
+    },
+    {
+     "s": "Good night, moon! Good night, stars!",
+     "k": "good-night-moon-good-night-stars-30a79",
+     "t": [
+      "night"
+     ],
+     "o": [
+      "morning",
+      "sun",
+      "rain"
+     ]
+    },
+    {
+     "s": "Wash your hands, please. Then eat!",
+     "k": "wash-your-hands-please-then-eat-b7ef1",
+     "t": [
+      "wash",
+      "eat"
+     ],
+     "o": [
+      "brush",
+      "drink"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "First I get up, then I wash.",
+     "k": "first-i-get-up-then-i-wash-502f9",
+     "t": [
+      "get_up",
+      "wash"
+     ],
+     "o": [
+      "sleep",
+      "cook"
+     ]
+    },
+    {
+     "s": "I eat, then I brush my teeth.",
+     "k": "i-eat-then-i-brush-my-teeth-d2b3b",
+     "t": [
+      "eat",
+      "brush"
+     ],
+     "o": [
+      "drink",
+      "read"
+     ]
+    },
+    {
+     "s": "In the morning I get up, wash and eat.",
+     "k": "in-the-morning-i-get-up-wash-and-eat-24ee4",
+     "t": [
+      "get_up",
+      "wash",
+      "eat"
+     ],
+     "o": [
+      "sleep",
+      "read"
+     ]
+    },
+    {
+     "s": "At night I brush my teeth, read a book and sleep.",
+     "k": "at-night-i-brush-my-teeth-read-a-book-an-281ed",
+     "t": [
+      "brush",
+      "read",
+      "sleep"
+     ],
+     "o": [
+      "get_up",
+      "cook"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "She is sleeping.",
+     "k": "she-is-sleeping-ddcb2",
+     "p": "sleep",
+     "a": true
+    },
+    {
+     "s": "She is cooking.",
+     "k": "she-is-cooking-42032",
+     "p": "read",
+     "a": false
+    },
+    {
+     "s": "Good morning!",
+     "k": "good-morning-4a5b0",
+     "p": "morning",
+     "a": true
+    },
+    {
+     "s": "She is drinking.",
+     "k": "she-is-drinking-df8b2",
+     "p": "drink",
+     "a": true
+    },
+    {
+     "s": "She is washing her hands.",
+     "k": "she-is-washing-her-hands-2e9e5",
+     "p": "brush",
+     "a": false
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "morning",
+     "k": null,
+     "w": "morning",
+     "t": [
+      "morning"
+     ],
+     "o": [
+      "eat",
+      "drink",
+      "brush"
+     ]
+    },
+    {
+     "s": "drink",
+     "k": null,
+     "w": "drink",
+     "t": [
+      "drink"
+     ],
+     "o": [
+      "cook",
+      "read",
+      "sleep"
+     ]
+    },
+    {
+     "s": "eat",
+     "k": null,
+     "w": "eat",
+     "t": [
+      "eat"
+     ],
+     "o": [
+      "read",
+      "sleep",
+      "morning"
+     ]
+    },
+    {
+     "s": "sleep",
+     "k": null,
+     "w": "sleep",
+     "t": [
+      "sleep"
+     ],
+     "o": [
+      "brush",
+      "cook",
+      "get_up"
+     ]
+    },
+    {
+     "s": "cook",
+     "k": null,
+     "w": "cook",
+     "t": [
+      "cook"
+     ],
+     "o": [
+      "morning",
+      "get_up",
+      "sleep"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "morning",
+    "night"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Луми проспал",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "Good morning, Lumi! Get up!",
+     "k": "good-morning-lumi-get-up-13fde",
+     "cast": [
+      "morning",
+      "owl"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "No... I’m tired. I sleep.",
+     "k": "no-im-tired-i-sleep-bfe61",
+     "cast": [
+      "sleep"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "The show is today!",
+     "k": "the-show-is-today-16722",
+     "cast": [
+      "star_s"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Oh no! I brush my hat and wash my book!",
+     "k": "oh-no-i-brush-my-hat-and-wash-my-book-e9cba",
+     "cast": [
+      "yellow:hat",
+      "blue:book"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "No, Lumi! Brush your teeth and wash your hands!",
+     "k": "no-lumi-brush-your-teeth-and-wash-your-h-e6396",
+     "cast": [
+      "brush",
+      "wash"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Now I eat and drink.",
+     "k": "now-i-eat-and-drink-ede84",
+     "cast": [
+      "eat",
+      "drink"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Ready? Run, Lumi, run!",
+     "k": "ready-run-lumi-run-0a73f",
+     "cast": [
+      "lumi_run"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Is it morning or night?",
+     "k": "is-it-morning-or-night-2c112",
+     "t": [
+      "morning"
+     ],
+     "o": [
+      "night"
+     ]
+    },
+    {
+     "s": "Brush your teeth and wash your hands.",
+     "k": "brush-your-teeth-and-wash-your-hands-e5e59",
+     "t": [
+      "brush",
+      "wash"
+     ],
+     "o": [
+      "yellow:hat",
+      "blue:book"
+     ]
+    },
+    {
+     "s": "Lumi is tired. What does he do?",
+     "k": "lumi-is-tired-what-does-he-do-8ddef",
+     "t": [
+      "sleep"
+     ],
+     "o": [
+      "cook",
+      "read"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "It’s morning. I get up.",
+   "k": "its-morning-i-get-up-6b4fd",
+   "t": [
+    "morning",
+    "get_up"
+   ],
+   "o": [
+    "night",
+    "sleep"
+   ]
+  },
+  {
+   "s": "I’m thirsty. I drink some water.",
+   "k": "im-thirsty-i-drink-some-water-3cef7",
+   "t": [
+    "thirsty",
+    "drink"
+   ],
+   "o": [
+    "hungry",
+    "eat"
+   ]
+  },
+  {
+   "s": "Dad can cook. I’d like some soup!",
+   "k": "dad-can-cook-id-like-some-soup-4197e",
+   "t": [
+    "cook",
+    "soup"
+   ],
+   "o": [
+    "read",
+    "cake"
+   ]
+  },
+  {
+   "s": "I don’t sleep. I read a book in my bed.",
+   "k": "i-dont-sleep-i-read-a-book-in-my-bed-08857",
+   "t": [
+    "read"
+   ],
+   "o": [
+    "sleep",
+    "eat",
+    "get_up"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "День без слов",
+  "say": [
+   "I get up.",
+   "I brush my teeth.",
+   "Good night!"
+  ],
+  "do": "Покажите свой день движениями, дочка называет. Потом наоборот."
+ }
+}
