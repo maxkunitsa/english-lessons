@@ -1,0 +1,667 @@
+{
+ "n": 22,
+ "title": "Костюмерная",
+ "bg": "stage",
+ "adv": false,
+ "world": 5,
+ "words": [
+  "dress",
+  "shoes",
+  "hat",
+  "t_shirt",
+  "coat",
+  "socks",
+  "pants",
+  "skirt",
+  "scarf",
+  "boots"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "What do I put on?",
+     "k": "what-do-i-put-on-f0e5a",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Help me with my costume!",
+     "k": "help-me-with-my-costume-f1a53",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "dress",
+    "shoes",
+    "hat",
+    "t_shirt",
+    "coat"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Put on your shoes.",
+     "k": "put-on-your-shoes-72d2c",
+     "w": "shoes",
+     "t": [
+      "red:shoes"
+     ],
+     "o": [
+      "green:socks",
+      "orange:scarf",
+      "brown:coat"
+     ]
+    },
+    {
+     "s": "Put on your coat.",
+     "k": "put-on-your-coat-796f5",
+     "w": "coat",
+     "t": [
+      "brown:coat"
+     ],
+     "o": [
+      "orange:scarf",
+      "yellow:boots",
+      "yellow:hat"
+     ]
+    },
+    {
+     "s": "Put on your dress.",
+     "k": "put-on-your-dress-7070e",
+     "w": "dress",
+     "t": [
+      "pink:dress"
+     ],
+     "o": [
+      "blue:pants",
+      "purple:skirt",
+      "yellow:boots"
+     ]
+    },
+    {
+     "s": "Put on your T-shirt.",
+     "k": "put-on-your-t-shirt-75b9e",
+     "w": "t_shirt",
+     "t": [
+      "blue:tshirt"
+     ],
+     "o": [
+      "orange:scarf",
+      "pink:dress",
+      "green:socks"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "socks",
+    "pants",
+    "skirt",
+    "scarf",
+    "boots"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Put on your skirt.",
+     "k": "put-on-your-skirt-922ee",
+     "w": "skirt",
+     "t": [
+      "purple:skirt"
+     ],
+     "o": [
+      "orange:scarf",
+      "red:shoes",
+      "blue:pants"
+     ]
+    },
+    {
+     "s": "Put on your boots.",
+     "k": "put-on-your-boots-88854",
+     "w": "boots",
+     "t": [
+      "yellow:boots"
+     ],
+     "o": [
+      "pink:dress",
+      "brown:coat",
+      "purple:skirt"
+     ]
+    },
+    {
+     "s": "Put on your scarf.",
+     "k": "put-on-your-scarf-f65a6",
+     "w": "scarf",
+     "t": [
+      "orange:scarf"
+     ],
+     "o": [
+      "purple:skirt",
+      "red:shoes",
+      "yellow:boots"
+     ]
+    },
+    {
+     "s": "Put on your socks.",
+     "k": "put-on-your-socks-cfffc",
+     "w": "socks",
+     "t": [
+      "green:socks"
+     ],
+     "o": [
+      "blue:pants",
+      "brown:coat",
+      "orange:scarf"
+     ]
+    },
+    {
+     "s": "Put on your pants.",
+     "k": "put-on-your-pants-9b6d1",
+     "w": "pants",
+     "t": [
+      "blue:pants"
+     ],
+     "o": [
+      "red:shoes",
+      "yellow:hat",
+      "brown:coat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "red",
+      "p": "red:yarn"
+     },
+     {
+      "w": "blue",
+      "p": "blue:yarn"
+     },
+     {
+      "w": "pink",
+      "p": "pink:yarn"
+     },
+     {
+      "w": "green",
+      "p": "green:yarn"
+     }
+    ],
+    [
+     {
+      "w": "hat",
+      "p": "hat_w"
+     },
+     {
+      "w": "dress",
+      "p": "dress_w"
+     },
+     {
+      "w": "scarf",
+      "p": "scarf_w"
+     },
+     {
+      "w": "coat",
+      "p": "coat_w"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "Put on your red hat!",
+     "k": "put-on-your-red-hat-a6467",
+     "p": "red:hat"
+    },
+    "0-1": {
+     "s": "Put on your red dress!",
+     "k": "put-on-your-red-dress-0ce03",
+     "p": "red:dress"
+    },
+    "0-2": {
+     "s": "Put on your red scarf!",
+     "k": "put-on-your-red-scarf-c5b4a",
+     "p": "red:scarf"
+    },
+    "0-3": {
+     "s": "Put on your red coat!",
+     "k": "put-on-your-red-coat-10198",
+     "p": "red:coat"
+    },
+    "1-0": {
+     "s": "Put on your blue hat!",
+     "k": "put-on-your-blue-hat-8965c",
+     "p": "blue:hat"
+    },
+    "1-1": {
+     "s": "Put on your blue dress!",
+     "k": "put-on-your-blue-dress-3215e",
+     "p": "blue:dress"
+    },
+    "1-2": {
+     "s": "Put on your blue scarf!",
+     "k": "put-on-your-blue-scarf-98081",
+     "p": "blue:scarf"
+    },
+    "1-3": {
+     "s": "Put on your blue coat!",
+     "k": "put-on-your-blue-coat-b8bf7",
+     "p": "blue:coat"
+    },
+    "2-0": {
+     "s": "Put on your pink hat!",
+     "k": "put-on-your-pink-hat-1c002",
+     "p": "pink:hat"
+    },
+    "2-1": {
+     "s": "Put on your pink dress!",
+     "k": "put-on-your-pink-dress-334ae",
+     "p": "pink:dress"
+    },
+    "2-2": {
+     "s": "Put on your pink scarf!",
+     "k": "put-on-your-pink-scarf-c6810",
+     "p": "pink:scarf"
+    },
+    "2-3": {
+     "s": "Put on your pink coat!",
+     "k": "put-on-your-pink-coat-40ca4",
+     "p": "pink:coat"
+    },
+    "3-0": {
+     "s": "Put on your green hat!",
+     "k": "put-on-your-green-hat-7af57",
+     "p": "green:hat"
+    },
+    "3-1": {
+     "s": "Put on your green dress!",
+     "k": "put-on-your-green-dress-03334",
+     "p": "green:dress"
+    },
+    "3-2": {
+     "s": "Put on your green scarf!",
+     "k": "put-on-your-green-scarf-77289",
+     "p": "green:scarf"
+    },
+    "3-3": {
+     "s": "Put on your green coat!",
+     "k": "put-on-your-green-coat-66eb4",
+     "p": "green:coat"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "Put on your red hat and your blue scarf.",
+     "k": "put-on-your-red-hat-and-your-blue-scarf-6e269",
+     "t": [
+      "red:hat",
+      "blue:scarf"
+     ],
+     "o": [
+      "blue:hat",
+      "green:scarf"
+     ]
+    },
+    {
+     "s": "It’s cold. Put on your coat and your boots.",
+     "k": "its-cold-put-on-your-coat-and-your-boots-a291f",
+     "t": [
+      "brown:coat",
+      "yellow:boots"
+     ],
+     "o": [
+      "pink:dress",
+      "blue:tshirt"
+     ]
+    },
+    {
+     "s": "She has a long purple dress.",
+     "k": "she-has-a-long-purple-dress-4fcd7",
+     "t": [
+      "purple:dress"
+     ],
+     "o": [
+      "purple:skirt",
+      "pink:dress",
+      "purple:coat"
+     ]
+    },
+    {
+     "s": "I can’t find my green socks!",
+     "k": "i-cant-find-my-green-socks-237d6",
+     "t": [
+      "green:socks"
+     ],
+     "o": [
+      "green:shoes",
+      "red:socks",
+      "green:pants"
+     ]
+    },
+    {
+     "s": "My brother has black pants and a white T-shirt.",
+     "k": "my-brother-has-black-pants-and-a-white-t-b670d",
+     "t": [
+      "black:pants",
+      "white:tshirt"
+     ],
+     "o": [
+      "white:pants",
+      "black:tshirt"
+     ]
+    },
+    {
+     "s": "Not the shoes. The boots! Look at the rain!",
+     "k": "not-the-shoes-the-boots-look-at-the-rain-2ff91",
+     "t": [
+      "yellow:boots",
+      "rain"
+     ],
+     "o": [
+      "red:shoes",
+      "sun"
+     ]
+    },
+    {
+     "s": "A yellow skirt, pink socks and orange shoes, please.",
+     "k": "a-yellow-skirt-pink-socks-and-orange-sho-422df",
+     "t": [
+      "yellow:skirt",
+      "pink:socks",
+      "orange:shoes"
+     ],
+     "o": [
+      "yellow:dress",
+      "pink:shoes"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "The dress is pink.",
+     "k": "the-dress-is-pink-57abd",
+     "p": "pink:dress",
+     "a": true
+    },
+    {
+     "s": "The hat is blue.",
+     "k": "the-hat-is-blue-ed243",
+     "p": "orange:hat",
+     "a": false
+    },
+    {
+     "s": "These are boots.",
+     "k": "these-are-boots-de07a",
+     "p": "brown:boots",
+     "a": true
+    },
+    {
+     "s": "These are socks.",
+     "k": "these-are-socks-7a08c",
+     "p": "blue:shoes",
+     "a": false
+    },
+    {
+     "s": "It’s a green coat.",
+     "k": "its-a-green-coat-6fd19",
+     "p": "green:coat",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "dress",
+     "k": null,
+     "w": "dress",
+     "t": [
+      "pink:dress"
+     ],
+     "o": [
+      "purple:skirt",
+      "blue:tshirt",
+      "green:socks"
+     ]
+    },
+    {
+     "s": "scarf",
+     "k": null,
+     "w": "scarf",
+     "t": [
+      "orange:scarf"
+     ],
+     "o": [
+      "yellow:hat",
+      "green:socks",
+      "brown:coat"
+     ]
+    },
+    {
+     "s": "pants",
+     "k": null,
+     "w": "pants",
+     "t": [
+      "blue:pants"
+     ],
+     "o": [
+      "yellow:boots",
+      "purple:skirt",
+      "yellow:hat"
+     ]
+    },
+    {
+     "s": "hat",
+     "k": null,
+     "w": "hat",
+     "t": [
+      "yellow:hat"
+     ],
+     "o": [
+      "brown:coat",
+      "red:shoes",
+      "green:socks"
+     ]
+    },
+    {
+     "s": "shoes",
+     "k": null,
+     "w": "shoes",
+     "t": [
+      "red:shoes"
+     ],
+     "o": [
+      "blue:pants",
+      "brown:coat",
+      "purple:skirt"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "shoes",
+    "hat"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Всё не по размеру",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "The show starts! Where’s my hat?",
+     "k": "the-show-starts-wheres-my-hat-44032",
+     "cast": [
+      "lumi",
+      "yellow:hat"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "This hat is for the horse. It’s too big.",
+     "k": "this-hat-is-for-the-horse-its-too-big-8a99e",
+     "cast": [
+      "big.yellow:hat@on:horse"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "And this T-shirt?",
+     "k": "and-this-t-shirt-6ee70",
+     "cast": [
+      "blue:tshirt"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "It’s for the mouse. Too little!",
+     "k": "its-for-the-mouse-too-little-7f7fa",
+     "cast": [
+      "small.blue:tshirt",
+      "mouse"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I’m sad. I have no costume.",
+     "k": "im-sad-i-have-no-costume-eb29a",
+     "cast": [
+      "lumi_please"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Take my green scarf, Lumi.",
+     "k": "take-my-green-scarf-lumi-87b53",
+     "cast": [
+      "green:scarf"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "It’s not big and not little. I love it!",
+     "k": "its-not-big-and-not-little-i-love-it-34607",
+     "cast": [
+      "green:scarf",
+      "lumi_thanks"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Whose hat is it?",
+     "k": "whose-hat-is-it-fa90d",
+     "t": [
+      "big.yellow:hat@on:horse"
+     ],
+     "o": [
+      "small.yellow:hat@on:mouse",
+      "small.yellow:hat@on:cat"
+     ]
+    },
+    {
+     "s": "What does Lumi have now?",
+     "k": "what-does-lumi-have-now-2dd7a",
+     "t": [
+      "green:scarf"
+     ],
+     "o": [
+      "blue:tshirt",
+      "yellow:hat"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "Put on your red hat and your blue scarf.",
+   "k": "put-on-your-red-hat-and-your-blue-scarf-6e269",
+   "t": [
+    "red:hat",
+    "blue:scarf"
+   ],
+   "o": [
+    "blue:hat",
+    "green:scarf"
+   ]
+  },
+  {
+   "s": "It’s cold. Put on your coat and your boots.",
+   "k": "its-cold-put-on-your-coat-and-your-boots-a291f",
+   "t": [
+    "brown:coat",
+    "yellow:boots"
+   ],
+   "o": [
+    "pink:dress",
+    "blue:tshirt"
+   ]
+  },
+  {
+   "s": "She has a long purple dress.",
+   "k": "she-has-a-long-purple-dress-4fcd7",
+   "t": [
+    "purple:dress"
+   ],
+   "o": [
+    "purple:skirt",
+    "pink:dress",
+    "purple:coat"
+   ]
+  },
+  {
+   "s": "I can’t find my green socks!",
+   "k": "i-cant-find-my-green-socks-237d6",
+   "t": [
+    "green:socks"
+   ],
+   "o": [
+    "green:shoes",
+    "red:socks",
+    "green:pants"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Переодевание на скорость",
+  "say": [
+   "Put on your hat!",
+   "Now your scarf!",
+   "Take off your socks!"
+  ],
+  "do": "Включите музыку и одевайтесь по командам. Можно в папины вещи."
+ }
+}
