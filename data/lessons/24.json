@@ -1,0 +1,579 @@
+{
+ "n": 24,
+ "title": "Большое шоу и диплом",
+ "bg": "stage",
+ "adv": true,
+ "world": 5,
+ "words": [],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "This is the big show!",
+     "k": "this-is-the-big-show-f0643",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "All my friends are here!",
+     "k": "all-my-friends-are-here-c1448",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 16
+  },
+  {
+   "type": "story",
+   "title": "За кулисами",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "Good evening! Are you happy, Lumi?",
+     "k": "good-evening-are-you-happy-lumi-e59c8",
+     "cast": [
+      "owl",
+      "happy"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I’m happy and a little scared.",
+     "k": "im-happy-and-a-little-scared-68749",
+     "cast": [
+      "happy",
+      "scared"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Your family is here. Look!",
+     "k": "your-family-is-here-look-d5e0a",
+     "cast": [
+      "family"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Mom, Dad, Grandma! Hello!",
+     "k": "mom-dad-grandma-hello-c3517",
+     "cast": [
+      "mom",
+      "dad",
+      "grandma"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Put on your red hat. One, two, three!",
+     "k": "put-on-your-red-hat-one-two-three-3f8b1",
+     "cast": [
+      "red:hat",
+      "#3"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Lumi is happy and...",
+     "k": "lumi-is-happy-and-b7865",
+     "t": [
+      "scared"
+     ],
+     "o": [
+      "hungry",
+      "tired"
+     ]
+    },
+    {
+     "s": "Put on your red hat.",
+     "k": "put-on-your-red-hat-ab468",
+     "t": [
+      "red:hat"
+     ],
+     "o": [
+      "blue:hat",
+      "red:scarf"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "The black cat plays the piano.",
+     "k": "the-black-cat-plays-the-piano-aa56b",
+     "t": [
+      "black:cat",
+      "piano_s"
+     ],
+     "o": [
+      "white:cat",
+      "guitar"
+     ]
+    },
+    {
+     "s": "The unicorn has a pink bow and yellow boots.",
+     "k": "the-unicorn-has-a-pink-bow-and-yellow-bo-65677",
+     "t": [
+      "pink:bow",
+      "yellow:boots"
+     ],
+     "o": [
+      "blue:bow",
+      "red:shoes"
+     ]
+    },
+    {
+     "s": "Five little mice dance under the table.",
+     "k": "five-little-mice-dance-under-the-table-62b34",
+     "t": [
+      "5*small.mouse",
+      "table"
+     ],
+     "o": [
+      "3*small.mouse",
+      "bed"
+     ]
+    },
+    {
+     "s": "She can sing, dance and fly!",
+     "k": "she-can-sing-dance-and-fly-1a7a4",
+     "t": [
+      "sing",
+      "dance",
+      "fly"
+     ],
+     "o": [
+      "swim",
+      "cook"
+     ]
+    },
+    {
+     "s": "I’m thirsty. Can I have some water, please?",
+     "k": "im-thirsty-can-i-have-some-water-please-691cd",
+     "t": [
+      "thirsty",
+      "water"
+     ],
+     "o": [
+      "hungry",
+      "milk"
+     ]
+    },
+    {
+     "s": "The owl is on the box and the frog is in the box.",
+     "k": "the-owl-is-on-the-box-and-the-frog-is-in-d1300",
+     "t": [
+      "owl@on:box&frog@in"
+     ],
+     "o": [
+      "frog@on:box&owl@in",
+      "owl@on:box&cat@in"
+     ]
+    },
+    {
+     "s": "Two tickets for my grandma and my grandpa.",
+     "k": "two-tickets-for-my-grandma-and-my-grandp-04916",
+     "t": [
+      "2*ticket",
+      "grandma",
+      "grandpa"
+     ],
+     "o": [
+      "baby",
+      "3*ticket"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "red",
+      "p": "red:yarn"
+     },
+     {
+      "w": "blue",
+      "p": "blue:yarn"
+     },
+     {
+      "w": "pink",
+      "p": "pink:yarn"
+     }
+    ],
+    [
+     {
+      "w": "unicorn",
+      "p": "unicorn"
+     },
+     {
+      "w": "cat",
+      "p": "cat"
+     },
+     {
+      "w": "bird",
+      "p": "bird"
+     }
+    ],
+    [
+     {
+      "w": "dance",
+      "p": "dance"
+     },
+     {
+      "w": "sing",
+      "p": "sing"
+     },
+     {
+      "w": "fly",
+      "p": "fly"
+     }
+    ]
+   ],
+   "out": {
+    "0-0-0": {
+     "s": "The red unicorn can dance!",
+     "k": "the-red-unicorn-can-dance-ca464",
+     "p": "red:unicorn+dance"
+    },
+    "0-0-1": {
+     "s": "The red unicorn can sing!",
+     "k": "the-red-unicorn-can-sing-d0547",
+     "p": "red:unicorn+sing"
+    },
+    "0-0-2": {
+     "s": "The red unicorn can fly!",
+     "k": "the-red-unicorn-can-fly-dc879",
+     "p": "red:unicorn+fly"
+    },
+    "0-1-0": {
+     "s": "The red cat can dance!",
+     "k": "the-red-cat-can-dance-f2662",
+     "p": "red:cat+dance"
+    },
+    "0-1-1": {
+     "s": "The red cat can sing!",
+     "k": "the-red-cat-can-sing-bcda6",
+     "p": "red:cat+sing"
+    },
+    "0-1-2": {
+     "s": "The red cat can fly!",
+     "k": "the-red-cat-can-fly-e86e1",
+     "p": "red:cat+fly"
+    },
+    "0-2-0": {
+     "s": "The red bird can dance!",
+     "k": "the-red-bird-can-dance-3e021",
+     "p": "red:bird+dance"
+    },
+    "0-2-1": {
+     "s": "The red bird can sing!",
+     "k": "the-red-bird-can-sing-3305e",
+     "p": "red:bird+sing"
+    },
+    "0-2-2": {
+     "s": "The red bird can fly!",
+     "k": "the-red-bird-can-fly-27d4c",
+     "p": "red:bird+fly"
+    },
+    "1-0-0": {
+     "s": "The blue unicorn can dance!",
+     "k": "the-blue-unicorn-can-dance-1d66a",
+     "p": "blue:unicorn+dance"
+    },
+    "1-0-1": {
+     "s": "The blue unicorn can sing!",
+     "k": "the-blue-unicorn-can-sing-50ec2",
+     "p": "blue:unicorn+sing"
+    },
+    "1-0-2": {
+     "s": "The blue unicorn can fly!",
+     "k": "the-blue-unicorn-can-fly-28ec5",
+     "p": "blue:unicorn+fly"
+    },
+    "1-1-0": {
+     "s": "The blue cat can dance!",
+     "k": "the-blue-cat-can-dance-5e489",
+     "p": "blue:cat+dance"
+    },
+    "1-1-1": {
+     "s": "The blue cat can sing!",
+     "k": "the-blue-cat-can-sing-7c27f",
+     "p": "blue:cat+sing"
+    },
+    "1-1-2": {
+     "s": "The blue cat can fly!",
+     "k": "the-blue-cat-can-fly-138ee",
+     "p": "blue:cat+fly"
+    },
+    "1-2-0": {
+     "s": "The blue bird can dance!",
+     "k": "the-blue-bird-can-dance-c4c4c",
+     "p": "blue:bird+dance"
+    },
+    "1-2-1": {
+     "s": "The blue bird can sing!",
+     "k": "the-blue-bird-can-sing-a0198",
+     "p": "blue:bird+sing"
+    },
+    "1-2-2": {
+     "s": "The blue bird can fly!",
+     "k": "the-blue-bird-can-fly-8e9d1",
+     "p": "blue:bird+fly"
+    },
+    "2-0-0": {
+     "s": "The pink unicorn can dance!",
+     "k": "the-pink-unicorn-can-dance-923eb",
+     "p": "pink:unicorn+dance"
+    },
+    "2-0-1": {
+     "s": "The pink unicorn can sing!",
+     "k": "the-pink-unicorn-can-sing-47ec1",
+     "p": "pink:unicorn+sing"
+    },
+    "2-0-2": {
+     "s": "The pink unicorn can fly!",
+     "k": "the-pink-unicorn-can-fly-3fafd",
+     "p": "pink:unicorn+fly"
+    },
+    "2-1-0": {
+     "s": "The pink cat can dance!",
+     "k": "the-pink-cat-can-dance-e949f",
+     "p": "pink:cat+dance"
+    },
+    "2-1-1": {
+     "s": "The pink cat can sing!",
+     "k": "the-pink-cat-can-sing-e8310",
+     "p": "pink:cat+sing"
+    },
+    "2-1-2": {
+     "s": "The pink cat can fly!",
+     "k": "the-pink-cat-can-fly-44173",
+     "p": "pink:cat+fly"
+    },
+    "2-2-0": {
+     "s": "The pink bird can dance!",
+     "k": "the-pink-bird-can-dance-e6357",
+     "p": "pink:bird+dance"
+    },
+    "2-2-1": {
+     "s": "The pink bird can sing!",
+     "k": "the-pink-bird-can-sing-12b69",
+     "p": "pink:bird+sing"
+    },
+    "2-2-2": {
+     "s": "The pink bird can fly!",
+     "k": "the-pink-bird-can-fly-090ab",
+     "p": "pink:bird+fly"
+    }
+   }
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "Stand up, turn around and clap!",
+     "k": "stand-up-turn-around-and-clap-2c693",
+     "t": [
+      "lumi_stand",
+      "lumi_turn",
+      "lumi_clap"
+     ],
+     "o": [
+      "lumi_sit",
+      "lumi_jump"
+     ]
+    },
+    {
+     "s": "First the cat, then the dog, then the unicorn.",
+     "k": "first-the-cat-then-the-dog-then-the-unic-65bad",
+     "t": [
+      "cat",
+      "dog",
+      "unicorn"
+     ],
+     "o": [
+      "frog",
+      "owl"
+     ]
+    },
+    {
+     "s": "First sing, then dance, then sleep.",
+     "k": "first-sing-then-dance-then-sleep-5395c",
+     "t": [
+      "sing",
+      "dance",
+      "sleep"
+     ],
+     "o": [
+      "cook",
+      "swim"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "The show is on the stage.",
+     "k": "the-show-is-on-the-stage-6a349",
+     "p": "podium",
+     "a": true
+    },
+    {
+     "s": "I love my friends.",
+     "k": "i-love-my-friends-8de75",
+     "p": "love",
+     "a": true
+    },
+    {
+     "s": "Lumi says no.",
+     "k": "lumi-says-no-77960",
+     "p": "lumi_yes",
+     "a": false
+    },
+    {
+     "s": "Ten stars for you!",
+     "k": "ten-stars-for-you-b27f3",
+     "p": "10*star_s",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Диплом",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "What a great show!",
+     "k": "what-a-great-show-160e3",
+     "cast": [
+      "music",
+      "star_s"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Thank you, cat. Thank you, dog. Thank you, Owl!",
+     "k": "thank-you-cat-thank-you-dog-thank-you-ow-cc712",
+     "cast": [
+      "cat",
+      "dog",
+      "owl"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "And a big star for my best friend. You!",
+     "k": "and-a-big-star-for-my-best-friend-you-ca0d3",
+     "cast": [
+      "big.star_s"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "You can speak English! I love you!",
+     "k": "you-can-speak-english-i-love-you-e5d86",
+     "cast": [
+      "love",
+      "lumi_thanks"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Goodbye! See you soon!",
+     "k": "goodbye-see-you-soon-844ab",
+     "cast": [
+      "lumi_bye"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Who gets the big star? You!",
+     "k": "who-gets-the-big-star-you-e2a37",
+     "t": [
+      "big.star_s"
+     ],
+     "o": [
+      "moon",
+      "sun"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "The black cat plays the piano.",
+   "k": "the-black-cat-plays-the-piano-aa56b",
+   "t": [
+    "black:cat",
+    "piano_s"
+   ],
+   "o": [
+    "white:cat",
+    "guitar"
+   ]
+  },
+  {
+   "s": "The unicorn has a pink bow and yellow boots.",
+   "k": "the-unicorn-has-a-pink-bow-and-yellow-bo-65677",
+   "t": [
+    "pink:bow",
+    "yellow:boots"
+   ],
+   "o": [
+    "blue:bow",
+    "red:shoes"
+   ]
+  },
+  {
+   "s": "Five little mice dance under the table.",
+   "k": "five-little-mice-dance-under-the-table-62b34",
+   "t": [
+    "5*small.mouse",
+    "table"
+   ],
+   "o": [
+    "3*small.mouse",
+    "bed"
+   ]
+  },
+  {
+   "s": "She can sing, dance and fly!",
+   "k": "she-can-sing-dance-and-fly-1a7a4",
+   "t": [
+    "sing",
+    "dance",
+    "fly"
+   ],
+   "o": [
+    "swim",
+    "cook"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Домашняя премьера",
+  "say": [
+   "Welcome to the show!",
+   "The unicorn, please!",
+   "Again!"
+  ],
+  "do": "Дочка ставит собственное шоу для семьи, если хочет. Показывать английский гостям необязательно."
+ }
+}
