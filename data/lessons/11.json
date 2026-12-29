@@ -1,0 +1,631 @@
+{
+ "n": 11,
+ "title": "Дорога через мост",
+ "bg": "road",
+ "adv": false,
+ "world": 2,
+ "words": [
+  "go",
+  "run",
+  "walk",
+  "left",
+  "right",
+  "up",
+  "down",
+  "fast",
+  "slow",
+  "bridge"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Left or right? Up or down?",
+     "k": "left-or-right-up-or-down-ec2bf",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Show me the way!",
+     "k": "show-me-the-way-bd0ea",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "go",
+    "run",
+    "walk",
+    "left",
+    "right"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Go left!",
+     "k": "go-left-b71b2",
+     "w": "left",
+     "t": [
+      "arrow_left"
+     ],
+     "o": [
+      "arrow_right",
+      "bridge",
+      "fast"
+     ]
+    },
+    {
+     "s": "Go right!",
+     "k": "go-right-5376b",
+     "w": "right",
+     "t": [
+      "arrow_right"
+     ],
+     "o": [
+      "bridge",
+      "fast",
+      "slow"
+     ]
+    },
+    {
+     "s": "Run, Lumi, run!",
+     "k": "run-lumi-run-d3847",
+     "w": "run",
+     "t": [
+      "lumi_run"
+     ],
+     "o": [
+      "arrow_right",
+      "arrow_down",
+      "arrow_left"
+     ]
+    },
+    {
+     "s": "Go, Lumi, go!",
+     "k": "go-lumi-go-bf087",
+     "w": "go",
+     "t": [
+      "lumi_go"
+     ],
+     "o": [
+      "lumi_run",
+      "fast",
+      "arrow_left"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "up",
+    "down",
+    "fast",
+    "slow",
+    "bridge"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "The snail is slow.",
+     "k": "the-snail-is-slow-d78be",
+     "w": "slow",
+     "t": [
+      "slow"
+     ],
+     "o": [
+      "arrow_left",
+      "lumi_run",
+      "arrow_up"
+     ]
+    },
+    {
+     "s": "Go up!",
+     "k": "go-up-bd54a",
+     "w": "up",
+     "t": [
+      "arrow_up"
+     ],
+     "o": [
+      "fast",
+      "lumi_walk",
+      "slow"
+     ]
+    },
+    {
+     "s": "The rabbit is fast.",
+     "k": "the-rabbit-is-fast-6dd5d",
+     "w": "fast",
+     "t": [
+      "fast"
+     ],
+     "o": [
+      "arrow_left",
+      "lumi_walk",
+      "arrow_right"
+     ]
+    },
+    {
+     "s": "Go over the bridge!",
+     "k": "go-over-the-bridge-53541",
+     "w": "bridge",
+     "t": [
+      "bridge"
+     ],
+     "o": [
+      "lumi_run",
+      "arrow_right",
+      "lumi_walk"
+     ]
+    },
+    {
+     "s": "Go down!",
+     "k": "go-down-827ab",
+     "w": "down",
+     "t": [
+      "arrow_down"
+     ],
+     "o": [
+      "bridge",
+      "arrow_left",
+      "lumi_run"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "left",
+      "p": "arrow_left"
+     },
+     {
+      "w": "right",
+      "p": "arrow_right"
+     }
+    ],
+    [
+     {
+      "w": "up",
+      "p": "arrow_up"
+     },
+     {
+      "w": "down",
+      "p": "arrow_down"
+     },
+     {
+      "w": "over the bridge",
+      "p": "bridge"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "Go left, then go up!",
+     "k": "go-left-then-go-up-0173c",
+     "p": "arrow_left+arrow_up"
+    },
+    "0-1": {
+     "s": "Go left, then go down!",
+     "k": "go-left-then-go-down-72d15",
+     "p": "arrow_left+arrow_down"
+    },
+    "0-2": {
+     "s": "Go left, then go over the bridge!",
+     "k": "go-left-then-go-over-the-bridge-e56b6",
+     "p": "arrow_left+bridge"
+    },
+    "1-0": {
+     "s": "Go right, then go up!",
+     "k": "go-right-then-go-up-1d495",
+     "p": "arrow_right+arrow_up"
+    },
+    "1-1": {
+     "s": "Go right, then go down!",
+     "k": "go-right-then-go-down-29bd6",
+     "p": "arrow_right+arrow_down"
+    },
+    "1-2": {
+     "s": "Go right, then go over the bridge!",
+     "k": "go-right-then-go-over-the-bridge-636b9",
+     "p": "arrow_right+bridge"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "The rabbit is fast. The snail is slow. Who is slow?",
+     "k": "the-rabbit-is-fast-the-snail-is-slow-who-a1f5f",
+     "t": [
+      "slow"
+     ],
+     "o": [
+      "fast",
+      "horse"
+     ]
+    },
+    {
+     "s": "Don’t run. Walk, please!",
+     "k": "dont-run-walk-please-a1de3",
+     "t": [
+      "lumi_walk"
+     ],
+     "o": [
+      "lumi_run",
+      "lumi_go",
+      "lumi_jump"
+     ]
+    },
+    {
+     "s": "Not left! Go right!",
+     "k": "not-left-go-right-bd0b5",
+     "t": [
+      "arrow_right"
+     ],
+     "o": [
+      "arrow_left",
+      "arrow_up",
+      "arrow_down"
+     ]
+    },
+    {
+     "s": "The cat is on the bridge.",
+     "k": "the-cat-is-on-the-bridge-95a82",
+     "t": [
+      "cat@on:bridge"
+     ],
+     "o": [
+      "cat@next:bridge",
+      "dog@on:bridge"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "Go left, then go up.",
+     "k": "go-left-then-go-up-f673b",
+     "t": [
+      "arrow_left",
+      "arrow_up"
+     ],
+     "o": [
+      "arrow_right",
+      "arrow_down"
+     ]
+    },
+    {
+     "s": "Go right, go down and stop.",
+     "k": "go-right-go-down-and-stop-74ac1",
+     "t": [
+      "arrow_right",
+      "arrow_down",
+      "lumi_stop"
+     ],
+     "o": [
+      "arrow_left",
+      "arrow_up"
+     ]
+    },
+    {
+     "s": "Go up, go left and go over the bridge.",
+     "k": "go-up-go-left-and-go-over-the-bridge-0719a",
+     "t": [
+      "arrow_up",
+      "arrow_left",
+      "bridge"
+     ],
+     "o": [
+      "arrow_down",
+      "river"
+     ]
+    },
+    {
+     "s": "First walk, then run!",
+     "k": "first-walk-then-run-e8d93",
+     "t": [
+      "lumi_walk",
+      "lumi_run"
+     ],
+     "o": [
+      "lumi_stop",
+      "lumi_sit"
+     ]
+    },
+    {
+     "s": "Run to the tree, jump and walk to the river.",
+     "k": "run-to-the-tree-jump-and-walk-to-the-riv-3a2bf",
+     "t": [
+      "lumi_run",
+      "lumi_jump",
+      "lumi_walk"
+     ],
+     "o": [
+      "lumi_sit",
+      "lumi_turn"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "The snail is slow.",
+     "k": "the-snail-is-slow-d78be",
+     "p": "slow",
+     "a": true
+    },
+    {
+     "s": "Lumi is running.",
+     "k": "lumi-is-running-88a69",
+     "p": "lumi_walk",
+     "a": false
+    },
+    {
+     "s": "Go down!",
+     "k": "go-down-827ab",
+     "p": "arrow_down",
+     "a": true
+    },
+    {
+     "s": "Go left!",
+     "k": "go-left-b71b2",
+     "p": "arrow_right",
+     "a": false
+    },
+    {
+     "s": "The dog is on the bridge.",
+     "k": "the-dog-is-on-the-bridge-38e8e",
+     "p": "dog@on:bridge",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "walk",
+     "k": null,
+     "w": "walk",
+     "t": [
+      "lumi_walk"
+     ],
+     "o": [
+      "arrow_left",
+      "lumi_go",
+      "arrow_right"
+     ]
+    },
+    {
+     "s": "left",
+     "k": null,
+     "w": "left",
+     "t": [
+      "arrow_left"
+     ],
+     "o": [
+      "bridge",
+      "arrow_up",
+      "lumi_run"
+     ]
+    },
+    {
+     "s": "run",
+     "k": null,
+     "w": "run",
+     "t": [
+      "lumi_run"
+     ],
+     "o": [
+      "lumi_walk",
+      "arrow_down",
+      "arrow_right"
+     ]
+    },
+    {
+     "s": "go",
+     "k": null,
+     "w": "go",
+     "t": [
+      "lumi_go"
+     ],
+     "o": [
+      "arrow_left",
+      "bridge",
+      "arrow_up"
+     ]
+    },
+    {
+     "s": "down",
+     "k": null,
+     "w": "down",
+     "t": [
+      "arrow_down"
+     ],
+     "o": [
+      "lumi_run",
+      "lumi_walk",
+      "fast"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "bridge",
+    "run"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Заяц и улитка",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "Hello, Rabbit! Hello, Snail! Ready?",
+     "k": "hello-rabbit-hello-snail-ready-3d9bc",
+     "cast": [
+      "rabbit",
+      "snail"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "One, two, three, go!",
+     "k": "one-two-three-go-da035",
+     "cast": [
+      "lumi_go"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "The rabbit is very fast!",
+     "k": "the-rabbit-is-very-fast-aeaad",
+     "cast": [
+      "fast"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "The snail is slow. Go, Snail, go!",
+     "k": "the-snail-is-slow-go-snail-go-55bf7",
+     "cast": [
+      "slow"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Oh! The rabbit stops. He sleeps under a tree.",
+     "k": "oh-the-rabbit-stops-he-sleeps-under-a-tr-e65bc",
+     "cast": [
+      "rabbit@under:tree"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "The snail goes up. The snail goes over the bridge.",
+     "k": "the-snail-goes-up-the-snail-goes-over-th-633f3",
+     "cast": [
+      "snail@on:bridge"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "The snail is first! Well done, Snail!",
+     "k": "the-snail-is-first-well-done-snail-83153",
+     "cast": [
+      "snail",
+      "star_s"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Who is first?",
+     "k": "who-is-first-58717",
+     "t": [
+      "snail"
+     ],
+     "o": [
+      "rabbit",
+      "owl"
+     ]
+    },
+    {
+     "s": "Where is the rabbit?",
+     "k": "where-is-the-rabbit-da05c",
+     "t": [
+      "rabbit@under:tree"
+     ],
+     "o": [
+      "rabbit@on:bridge",
+      "snail@on:bridge"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "The rabbit is fast. The snail is slow. Who is slow?",
+   "k": "the-rabbit-is-fast-the-snail-is-slow-who-a1f5f",
+   "t": [
+    "slow"
+   ],
+   "o": [
+    "fast",
+    "horse"
+   ]
+  },
+  {
+   "s": "Don’t run. Walk, please!",
+   "k": "dont-run-walk-please-a1de3",
+   "t": [
+    "lumi_walk"
+   ],
+   "o": [
+    "lumi_run",
+    "lumi_go",
+    "lumi_jump"
+   ]
+  },
+  {
+   "s": "Not left! Go right!",
+   "k": "not-left-go-right-bd0b5",
+   "t": [
+    "arrow_right"
+   ],
+   "o": [
+    "arrow_left",
+    "arrow_up",
+    "arrow_down"
+   ]
+  },
+  {
+   "s": "The cat is on the bridge.",
+   "k": "the-cat-is-on-the-bridge-95a82",
+   "t": [
+    "cat@on:bridge"
+   ],
+   "o": [
+    "cat@next:bridge",
+    "dog@on:bridge"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Поводырь",
+  "say": [
+   "Go left!",
+   "Stop!",
+   "Go right! Slow!"
+  ],
+  "do": "Закройте глаза, дочка ведёт вас командами по комнате. Потом наоборот."
+ }
+}
