@@ -1,0 +1,644 @@
+{
+ "n": 15,
+ "title": "Мой талант",
+ "bg": "camp",
+ "adv": false,
+ "world": 3,
+ "words": [
+  "ballet",
+  "piano",
+  "pool",
+  "music",
+  "team",
+  "love",
+  "ball",
+  "bike",
+  "guitar",
+  "drum"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "I love music!",
+     "k": "i-love-music-39437",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "And you? What do you love?",
+     "k": "and-you-what-do-you-love-9063f",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "ballet",
+    "piano",
+    "pool",
+    "music",
+    "team"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I play the piano.",
+     "k": "i-play-the-piano-b104f",
+     "w": "piano",
+     "t": [
+      "piano_s"
+     ],
+     "o": [
+      "love",
+      "guitar",
+      "red:ball"
+     ]
+    },
+    {
+     "s": "I love ballet.",
+     "k": "i-love-ballet-fa8df",
+     "w": "ballet",
+     "t": [
+      "ballet"
+     ],
+     "o": [
+      "piano_s",
+      "love",
+      "pool"
+     ]
+    },
+    {
+     "s": "I’m at the pool.",
+     "k": "im-at-the-pool-31a79",
+     "w": "pool",
+     "t": [
+      "pool"
+     ],
+     "o": [
+      "ballet",
+      "love",
+      "guitar"
+     ]
+    },
+    {
+     "s": "I like music.",
+     "k": "i-like-music-e9271",
+     "w": "music",
+     "t": [
+      "music"
+     ],
+     "o": [
+      "love",
+      "pool",
+      "piano_s"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "love",
+    "ball",
+    "bike",
+    "guitar",
+    "drum"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I play the guitar.",
+     "k": "i-play-the-guitar-43115",
+     "w": "guitar",
+     "t": [
+      "guitar"
+     ],
+     "o": [
+      "music",
+      "love",
+      "pool"
+     ]
+    },
+    {
+     "s": "I ride my bike.",
+     "k": "i-ride-my-bike-dad30",
+     "w": "bike",
+     "t": [
+      "bike"
+     ],
+     "o": [
+      "pool",
+      "red:ball",
+      "love"
+     ]
+    },
+    {
+     "s": "I play the drum.",
+     "k": "i-play-the-drum-27355",
+     "w": "drum",
+     "t": [
+      "drum"
+     ],
+     "o": [
+      "red:ball",
+      "guitar",
+      "bike"
+     ]
+    },
+    {
+     "s": "I like my ball.",
+     "k": "i-like-my-ball-76ccc",
+     "w": "ball",
+     "t": [
+      "red:ball"
+     ],
+     "o": [
+      "music",
+      "guitar",
+      "bike"
+     ]
+    },
+    {
+     "s": "I love you!",
+     "k": "i-love-you-29b38",
+     "w": "love",
+     "t": [
+      "love"
+     ],
+     "o": [
+      "red:ball",
+      "team",
+      "piano_s"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "ballet",
+      "p": "ballet"
+     },
+     {
+      "w": "music",
+      "p": "music"
+     },
+     {
+      "w": "my team",
+      "p": "team"
+     }
+    ],
+    [
+     {
+      "w": "piano",
+      "p": "piano_s"
+     },
+     {
+      "w": "guitar",
+      "p": "guitar"
+     },
+     {
+      "w": "drum",
+      "p": "drum"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "I love ballet and I play the piano.",
+     "k": "i-love-ballet-and-i-play-the-piano-657b7",
+     "p": "ballet+piano_s"
+    },
+    "0-1": {
+     "s": "I love ballet and I play the guitar.",
+     "k": "i-love-ballet-and-i-play-the-guitar-aeb89",
+     "p": "ballet+guitar"
+    },
+    "0-2": {
+     "s": "I love ballet and I play the drum.",
+     "k": "i-love-ballet-and-i-play-the-drum-89410",
+     "p": "ballet+drum"
+    },
+    "1-0": {
+     "s": "I love music and I play the piano.",
+     "k": "i-love-music-and-i-play-the-piano-e1b76",
+     "p": "music+piano_s"
+    },
+    "1-1": {
+     "s": "I love music and I play the guitar.",
+     "k": "i-love-music-and-i-play-the-guitar-a29e8",
+     "p": "music+guitar"
+    },
+    "1-2": {
+     "s": "I love music and I play the drum.",
+     "k": "i-love-music-and-i-play-the-drum-d933e",
+     "p": "music+drum"
+    },
+    "2-0": {
+     "s": "I love my team and I play the piano.",
+     "k": "i-love-my-team-and-i-play-the-piano-a39f6",
+     "p": "team+piano_s"
+    },
+    "2-1": {
+     "s": "I love my team and I play the guitar.",
+     "k": "i-love-my-team-and-i-play-the-guitar-78cd9",
+     "p": "team+guitar"
+    },
+    "2-2": {
+     "s": "I love my team and I play the drum.",
+     "k": "i-love-my-team-and-i-play-the-drum-f50e8",
+     "p": "team+drum"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "I love ballet and I play the piano.",
+     "k": "i-love-ballet-and-i-play-the-piano-657b7",
+     "t": [
+      "ballet",
+      "piano_s"
+     ],
+     "o": [
+      "guitar",
+      "bike"
+     ]
+    },
+    {
+     "s": "My brother plays the drum.",
+     "k": "my-brother-plays-the-drum-56dcc",
+     "t": [
+      "drum"
+     ],
+     "o": [
+      "guitar",
+      "piano_s",
+      "red:ball"
+     ]
+    },
+    {
+     "s": "She is at the pool. She can swim.",
+     "k": "she-is-at-the-pool-she-can-swim-50c70",
+     "t": [
+      "pool",
+      "swim"
+     ],
+     "o": [
+      "river",
+      "ballet"
+     ]
+    },
+    {
+     "s": "I have a red bike and a red ball.",
+     "k": "i-have-a-red-bike-and-a-red-ball-9f697",
+     "t": [
+      "bike",
+      "red:ball"
+     ],
+     "o": [
+      "blue:ball",
+      "drum"
+     ]
+    },
+    {
+     "s": "My team has three balls.",
+     "k": "my-team-has-three-balls-54e2f",
+     "t": [
+      "3*red:ball"
+     ],
+     "o": [
+      "2*red:ball",
+      "4*red:ball"
+     ]
+    },
+    {
+     "s": "I don’t play the guitar. I play the drum!",
+     "k": "i-dont-play-the-guitar-i-play-the-drum-267aa",
+     "t": [
+      "drum"
+     ],
+     "o": [
+      "guitar",
+      "piano_s",
+      "music"
+     ]
+    },
+    {
+     "s": "I like music, but I love dancing!",
+     "k": "i-like-music-but-i-love-dancing-124b1",
+     "t": [
+      "music",
+      "dance"
+     ],
+     "o": [
+      "draw",
+      "pool"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "I play the piano.",
+     "k": "i-play-the-piano-b104f",
+     "p": "piano_s",
+     "a": true
+    },
+    {
+     "s": "This is my team.",
+     "k": "this-is-my-team-aab92",
+     "p": "team",
+     "a": true
+    },
+    {
+     "s": "I love ballet.",
+     "k": "i-love-ballet-fa8df",
+     "p": "ride",
+     "a": false
+    },
+    {
+     "s": "I’m at the pool.",
+     "k": "im-at-the-pool-31a79",
+     "p": "pool",
+     "a": true
+    },
+    {
+     "s": "It’s a guitar.",
+     "k": "its-a-guitar-71c81",
+     "p": "drum",
+     "a": false
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "piano",
+     "k": null,
+     "w": "piano",
+     "t": [
+      "piano_s"
+     ],
+     "o": [
+      "bike",
+      "guitar",
+      "drum"
+     ]
+    },
+    {
+     "s": "bike",
+     "k": null,
+     "w": "bike",
+     "t": [
+      "bike"
+     ],
+     "o": [
+      "piano_s",
+      "red:ball",
+      "drum"
+     ]
+    },
+    {
+     "s": "ball",
+     "k": null,
+     "w": "ball",
+     "t": [
+      "red:ball"
+     ],
+     "o": [
+      "ballet",
+      "bike",
+      "pool"
+     ]
+    },
+    {
+     "s": "music",
+     "k": null,
+     "w": "music",
+     "t": [
+      "music"
+     ],
+     "o": [
+      "red:ball",
+      "bike",
+      "drum"
+     ]
+    },
+    {
+     "s": "ballet",
+     "k": null,
+     "w": "ballet",
+     "t": [
+      "ballet"
+     ],
+     "o": [
+      "bike",
+      "red:ball",
+      "pool"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "music",
+    "ball"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Большой концерт",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Listen! I can hear music.",
+     "k": "listen-i-can-hear-music-cf85e",
+     "cast": [
+      "lumi_listen",
+      "music"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "The cat plays the piano.",
+     "k": "the-cat-plays-the-piano-68621",
+     "cast": [
+      "cat",
+      "piano_s"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "The dog plays the drum. It’s loud!",
+     "k": "the-dog-plays-the-drum-its-loud-73515",
+     "cast": [
+      "dog",
+      "drum"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "And who plays the guitar?",
+     "k": "and-who-plays-the-guitar-c00a7",
+     "cast": [
+      "guitar"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "The mouse! A big guitar and a little mouse!",
+     "k": "the-mouse-a-big-guitar-and-a-little-mous-e3b32",
+     "cast": [
+      "small.mouse",
+      "big.guitar"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "And you, Lumi?",
+     "k": "and-you-lumi-e0523",
+     "cast": [
+      "owl"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I dance! I love ballet!",
+     "k": "i-dance-i-love-ballet-b9a47",
+     "cast": [
+      "ballet"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "What a great team!",
+     "k": "what-a-great-team-9d390",
+     "cast": [
+      "cat",
+      "dog",
+      "mouse"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Who plays the drum?",
+     "k": "who-plays-the-drum-2ddbe",
+     "t": [
+      "dog"
+     ],
+     "o": [
+      "cat",
+      "mouse"
+     ]
+    },
+    {
+     "s": "Who plays the guitar?",
+     "k": "who-plays-the-guitar-f7d60",
+     "t": [
+      "mouse"
+     ],
+     "o": [
+      "dog",
+      "owl"
+     ]
+    },
+    {
+     "s": "What does the cat play?",
+     "k": "what-does-the-cat-play-e4e7d",
+     "t": [
+      "piano_s"
+     ],
+     "o": [
+      "guitar",
+      "drum"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "I love ballet and I play the piano.",
+   "k": "i-love-ballet-and-i-play-the-piano-657b7",
+   "t": [
+    "ballet",
+    "piano_s"
+   ],
+   "o": [
+    "guitar",
+    "bike"
+   ]
+  },
+  {
+   "s": "My brother plays the drum.",
+   "k": "my-brother-plays-the-drum-56dcc",
+   "t": [
+    "drum"
+   ],
+   "o": [
+    "guitar",
+    "piano_s",
+    "red:ball"
+   ]
+  },
+  {
+   "s": "She is at the pool. She can swim.",
+   "k": "she-is-at-the-pool-she-can-swim-50c70",
+   "t": [
+    "pool",
+    "swim"
+   ],
+   "o": [
+    "river",
+    "ballet"
+   ]
+  },
+  {
+   "s": "I have a red bike and a red ball.",
+   "k": "i-have-a-red-bike-and-a-red-ball-9f697",
+   "t": [
+    "bike",
+    "red:ball"
+   ],
+   "o": [
+    "blue:ball",
+    "drum"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Угадай талант",
+  "say": [
+   "I play the piano!",
+   "I love ballet!",
+   "And you?"
+  ],
+  "do": "Покажите занятие без слов, другой называет по-английски."
+ }
+}
