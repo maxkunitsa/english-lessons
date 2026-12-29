@@ -1,0 +1,710 @@
+{
+ "n": 14,
+ "title": "Что ты умеешь?",
+ "bg": "camp",
+ "adv": false,
+ "world": 3,
+ "words": [
+  "swim",
+  "dance",
+  "sing",
+  "fly",
+  "climb",
+  "play",
+  "draw",
+  "ride",
+  "throw",
+  "catch"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "I’m Super Lumi! I can fly!",
+     "k": "im-super-lumi-i-can-fly-464c3",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "What can you do?",
+     "k": "what-can-you-do-ec45c",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "swim",
+    "dance",
+    "sing",
+    "fly",
+    "climb"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "She can swim.",
+     "k": "she-can-swim-575ad",
+     "w": "swim",
+     "t": [
+      "swim"
+     ],
+     "o": [
+      "dance",
+      "throw",
+      "catch"
+     ]
+    },
+    {
+     "s": "She can dance.",
+     "k": "she-can-dance-134bb",
+     "w": "dance",
+     "t": [
+      "dance"
+     ],
+     "o": [
+      "swim",
+      "climb",
+      "draw"
+     ]
+    },
+    {
+     "s": "She can fly.",
+     "k": "she-can-fly-f4896",
+     "w": "fly",
+     "t": [
+      "fly"
+     ],
+     "o": [
+      "climb",
+      "draw",
+      "swim"
+     ]
+    },
+    {
+     "s": "She can sing.",
+     "k": "she-can-sing-7075b",
+     "w": "sing",
+     "t": [
+      "sing"
+     ],
+     "o": [
+      "throw",
+      "play",
+      "climb"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "play",
+    "draw",
+    "ride",
+    "throw",
+    "catch"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "She can catch the ball.",
+     "k": "she-can-catch-the-ball-dc24c",
+     "w": "catch",
+     "t": [
+      "catch"
+     ],
+     "o": [
+      "throw",
+      "ride",
+      "climb"
+     ]
+    },
+    {
+     "s": "She can throw the ball.",
+     "k": "she-can-throw-the-ball-3537f",
+     "w": "throw",
+     "t": [
+      "throw"
+     ],
+     "o": [
+      "dance",
+      "catch",
+      "swim"
+     ]
+    },
+    {
+     "s": "She can ride.",
+     "k": "she-can-ride-8f8f9",
+     "w": "ride",
+     "t": [
+      "ride"
+     ],
+     "o": [
+      "throw",
+      "fly",
+      "draw"
+     ]
+    },
+    {
+     "s": "She can play.",
+     "k": "she-can-play-332b3",
+     "w": "play",
+     "t": [
+      "play"
+     ],
+     "o": [
+      "swim",
+      "sing",
+      "climb"
+     ]
+    },
+    {
+     "s": "She can draw.",
+     "k": "she-can-draw-6d821",
+     "w": "draw",
+     "t": [
+      "draw"
+     ],
+     "o": [
+      "play",
+      "sing",
+      "dance"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "swim",
+      "p": "swim"
+     },
+     {
+      "w": "dance",
+      "p": "dance"
+     },
+     {
+      "w": "sing",
+      "p": "sing"
+     },
+     {
+      "w": "draw",
+      "p": "draw"
+     }
+    ],
+    [
+     {
+      "w": "climb",
+      "p": "climb"
+     },
+     {
+      "w": "ride",
+      "p": "ride"
+     },
+     {
+      "w": "catch",
+      "p": "catch"
+     },
+     {
+      "w": "fly",
+      "p": "fly"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "I can swim and I can climb!",
+     "k": "i-can-swim-and-i-can-climb-51791",
+     "p": "swim+climb"
+    },
+    "0-1": {
+     "s": "I can swim and I can ride!",
+     "k": "i-can-swim-and-i-can-ride-dc987",
+     "p": "swim+ride"
+    },
+    "0-2": {
+     "s": "I can swim and I can catch!",
+     "k": "i-can-swim-and-i-can-catch-ca1e5",
+     "p": "swim+catch"
+    },
+    "0-3": {
+     "s": "I can swim and I can fly!",
+     "k": "i-can-swim-and-i-can-fly-22a36",
+     "p": "swim+fly"
+    },
+    "1-0": {
+     "s": "I can dance and I can climb!",
+     "k": "i-can-dance-and-i-can-climb-55506",
+     "p": "dance+climb"
+    },
+    "1-1": {
+     "s": "I can dance and I can ride!",
+     "k": "i-can-dance-and-i-can-ride-096a8",
+     "p": "dance+ride"
+    },
+    "1-2": {
+     "s": "I can dance and I can catch!",
+     "k": "i-can-dance-and-i-can-catch-20519",
+     "p": "dance+catch"
+    },
+    "1-3": {
+     "s": "I can dance and I can fly!",
+     "k": "i-can-dance-and-i-can-fly-7b165",
+     "p": "dance+fly"
+    },
+    "2-0": {
+     "s": "I can sing and I can climb!",
+     "k": "i-can-sing-and-i-can-climb-4c901",
+     "p": "sing+climb"
+    },
+    "2-1": {
+     "s": "I can sing and I can ride!",
+     "k": "i-can-sing-and-i-can-ride-5b29b",
+     "p": "sing+ride"
+    },
+    "2-2": {
+     "s": "I can sing and I can catch!",
+     "k": "i-can-sing-and-i-can-catch-2e639",
+     "p": "sing+catch"
+    },
+    "2-3": {
+     "s": "I can sing and I can fly!",
+     "k": "i-can-sing-and-i-can-fly-cc94a",
+     "p": "sing+fly"
+    },
+    "3-0": {
+     "s": "I can draw and I can climb!",
+     "k": "i-can-draw-and-i-can-climb-f8bf4",
+     "p": "draw+climb"
+    },
+    "3-1": {
+     "s": "I can draw and I can ride!",
+     "k": "i-can-draw-and-i-can-ride-20986",
+     "p": "draw+ride"
+    },
+    "3-2": {
+     "s": "I can draw and I can catch!",
+     "k": "i-can-draw-and-i-can-catch-6d147",
+     "p": "draw+catch"
+    },
+    "3-3": {
+     "s": "I can draw and I can fly!",
+     "k": "i-can-draw-and-i-can-fly-f4f64",
+     "p": "draw+fly"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "She can swim, but she can’t fly.",
+     "k": "she-can-swim-but-she-cant-fly-a6f4e",
+     "t": [
+      "swim"
+     ],
+     "o": [
+      "fly",
+      "climb",
+      "ride"
+     ]
+    },
+    {
+     "s": "She can’t sing, but she can draw.",
+     "k": "she-cant-sing-but-she-can-draw-b1c7a",
+     "t": [
+      "draw"
+     ],
+     "o": [
+      "sing",
+      "dance",
+      "play"
+     ]
+    },
+    {
+     "s": "I can throw and I can catch.",
+     "k": "i-can-throw-and-i-can-catch-348c5",
+     "t": [
+      "throw",
+      "catch"
+     ],
+     "o": [
+      "climb",
+      "swim"
+     ]
+    },
+    {
+     "s": "The fish can swim. The bird can fly.",
+     "k": "the-fish-can-swim-the-bird-can-fly-b28e3",
+     "t": [
+      "fish",
+      "bird"
+     ],
+     "o": [
+      "dog",
+      "rabbit"
+     ]
+    },
+    {
+     "s": "Who can jump? The frog can!",
+     "k": "who-can-jump-the-frog-can-46df3",
+     "t": [
+      "frog"
+     ],
+     "o": [
+      "fish",
+      "snail",
+      "horse"
+     ]
+    },
+    {
+     "s": "Can you ride a horse? Yes, I can!",
+     "k": "can-you-ride-a-horse-yes-i-can-c0911",
+     "t": [
+      "ride"
+     ],
+     "o": [
+      "draw",
+      "climb",
+      "play"
+     ]
+    },
+    {
+     "s": "She can dance, sing and climb.",
+     "k": "she-can-dance-sing-and-climb-709ab",
+     "t": [
+      "dance",
+      "sing",
+      "climb"
+     ],
+     "o": [
+      "swim",
+      "throw"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "First swim, then climb.",
+     "k": "first-swim-then-climb-b89d1",
+     "t": [
+      "swim",
+      "climb"
+     ],
+     "o": [
+      "ride",
+      "fly"
+     ]
+    },
+    {
+     "s": "Sing, dance and draw!",
+     "k": "sing-dance-and-draw-b6e44",
+     "t": [
+      "sing",
+      "dance",
+      "draw"
+     ],
+     "o": [
+      "catch",
+      "play"
+     ]
+    },
+    {
+     "s": "Throw, catch and ride!",
+     "k": "throw-catch-and-ride-80474",
+     "t": [
+      "throw",
+      "catch",
+      "ride"
+     ],
+     "o": [
+      "sing",
+      "swim"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "She can swim.",
+     "k": "she-can-swim-575ad",
+     "p": "swim",
+     "a": true
+    },
+    {
+     "s": "She can climb.",
+     "k": "she-can-climb-bb4df",
+     "p": "sing",
+     "a": false
+    },
+    {
+     "s": "A bird can fly.",
+     "k": "a-bird-can-fly-28cf4",
+     "p": "bird",
+     "a": true
+    },
+    {
+     "s": "A fish can ride a bike.",
+     "k": "a-fish-can-ride-a-bike-56d30",
+     "p": "fish",
+     "a": false
+    },
+    {
+     "s": "She can draw a house.",
+     "k": "she-can-draw-a-house-9a2a5",
+     "p": "draw",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "draw",
+     "k": null,
+     "w": "draw",
+     "t": [
+      "draw"
+     ],
+     "o": [
+      "swim",
+      "play",
+      "ride"
+     ]
+    },
+    {
+     "s": "fly",
+     "k": null,
+     "w": "fly",
+     "t": [
+      "fly"
+     ],
+     "o": [
+      "draw",
+      "throw",
+      "dance"
+     ]
+    },
+    {
+     "s": "ride",
+     "k": null,
+     "w": "ride",
+     "t": [
+      "ride"
+     ],
+     "o": [
+      "sing",
+      "draw",
+      "catch"
+     ]
+    },
+    {
+     "s": "catch",
+     "k": null,
+     "w": "catch",
+     "t": [
+      "catch"
+     ],
+     "o": [
+      "climb",
+      "play",
+      "fly"
+     ]
+    },
+    {
+     "s": "climb",
+     "k": null,
+     "w": "climb",
+     "t": [
+      "climb"
+     ],
+     "o": [
+      "fly",
+      "ride",
+      "play"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "swim",
+    "dance"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Школа супергероев",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "Hello, hero! Can you fly?",
+     "k": "hello-hero-can-you-fly-dfd34",
+     "cast": [
+      "owl",
+      "fly"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Yes, I can! Look!",
+     "k": "yes-i-can-look-525ab",
+     "cast": [
+      "lumi_jump"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Can you swim?",
+     "k": "can-you-swim-9f4e6",
+     "cast": [
+      "swim"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "No, I can’t. The water is cold!",
+     "k": "no-i-cant-the-water-is-cold-0c9d9",
+     "cast": [
+      "lumi_no"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Help! The cat is in the river!",
+     "k": "help-the-cat-is-in-the-river-e5d6c",
+     "cast": [
+      "cat",
+      "river"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I can’t swim, but I can fly!",
+     "k": "i-cant-swim-but-i-can-fly-281bc",
+     "cast": [
+      "fly"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "You have the cat! You are a hero!",
+     "k": "you-have-the-cat-you-are-a-hero-992c8",
+     "cast": [
+      "cat",
+      "lumi_thanks"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "What can Lumi do?",
+     "k": "what-can-lumi-do-f778f",
+     "t": [
+      "fly"
+     ],
+     "o": [
+      "swim",
+      "ride"
+     ]
+    },
+    {
+     "s": "Who is in the river?",
+     "k": "who-is-in-the-river-7302c",
+     "t": [
+      "cat"
+     ],
+     "o": [
+      "owl",
+      "dog"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "She can swim, but she can’t fly.",
+   "k": "she-can-swim-but-she-cant-fly-a6f4e",
+   "t": [
+    "swim"
+   ],
+   "o": [
+    "fly",
+    "climb",
+    "ride"
+   ]
+  },
+  {
+   "s": "She can’t sing, but she can draw.",
+   "k": "she-cant-sing-but-she-can-draw-b1c7a",
+   "t": [
+    "draw"
+   ],
+   "o": [
+    "sing",
+    "dance",
+    "play"
+   ]
+  },
+  {
+   "s": "I can throw and I can catch.",
+   "k": "i-can-throw-and-i-can-catch-348c5",
+   "t": [
+    "throw",
+    "catch"
+   ],
+   "o": [
+    "climb",
+    "swim"
+   ]
+  },
+  {
+   "s": "The fish can swim. The bird can fly.",
+   "k": "the-fish-can-swim-the-bird-can-fly-b28e3",
+   "t": [
+    "fish",
+    "bird"
+   ],
+   "o": [
+    "dog",
+    "rabbit"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Интервью с героем",
+  "say": [
+   "Can you swim?",
+   "Yes, I can!",
+   "No, I can’t."
+  ],
+  "do": "Один репортёр, другой супергерой. Спрашивайте, показывайте, меняйтесь."
+ }
+}
