@@ -107,3 +107,6 @@
 .said,.tile b,.words .lab,.wordrow span,.yn,.cmp div>span,.detect .lang b{font-family:var(--txt)!important;font-weight:800!important;letter-spacing:.01em}
 @media (orientation:portrait){.mapfoot{top:calc(var(--sa-t) + 88px)}}
 body.sheeted .finger{display:none}
+.fin .biglan{min-width:120px}
+.diploma{display:grid;justify-items:center;gap:1.4dvh;text-align:center;padding:2dvh 3vw;border:6px double #d9a441;border-radius:28px;background:radial-gradient(circle at 50% 20%,#fffdf5,#ffefc9)}.diploma h3{font-size:clamp(38px,6dvh,64px);margin:0;color:#b8352f}.diploma p{margin:0;font-size:22px}.diploma b{font-size:32px;color:#1f7a72}.diploma .heroes{display:flex;gap:2vw}.diploma .heroes>span{position:relative;width:min(20vw,17dvh);height:min(20vw,17dvh)}.dstars{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;max-width:520px}.dstars img{width:34px}.diploma .sign{font-family:Kurale,serif;font-size:26px}
+.tale{grid-template-columns:minmax(0,1fr)}.cast{min-width:0}.cast .who{flex:0 1 auto;min-width:0}.talebar .said{flex-basis:0}

@@ -72,7 +72,7 @@ function card(n) {
   sheetOpen(`${n}. ${L.title}`, h('div', { class: 'lcard' }, h('div', { class: 'wpics' }, pics.map((p) => h('span', {}, pic(p)))),
     h('div', { class: 'go2' },
       h('button', { class: 'patch', type: 'button', 'data-go': 'lesson', onclick: () => start(n) }, h('img', { src: src('lumi_hello'), alt: '' }), st.step ? ui('go_on') : st.finished ? ui('again') : ui('lesson'), h('small', {}, w.length ? `${w.length} ${ui('words')}` : L.theme)),
-      h('button', { class: 'patch teal', type: 'button', 'data-go': 'mission', disabled: !st.finished && !S().settings.openAll, onclick: () => mission(n) }, h('img', { src: src('owl'), alt: '' }), ui('mission'), h('small', {}, st.finished || S().settings.openAll ? '★' : ui('after_lesson'))))));
+      h('button', { class: 'patch teal', type: 'button', 'data-go': 'mission', disabled: !st.finished && !S().settings.openAll, onclick: () => mission(n) }, h('img', { src: src('owl'), alt: '' }), ui('mission'), h('small', {}, st.finished || S().settings.openAll ? '★' : ui('after_lesson'))), n === C.LESSONS && st.finished ? diplomaButton() : null)));
 }
 
 /* ───────────── Загрузка занятия ───────────── */
@@ -124,12 +124,18 @@ function runStep(i) {
     default: return finishStep(L, live);
   }
 }
+function diploma() {
+  const known = app.words.filter((w) => S().words[w.id]).length, stars = S().awards.filter((a) => a.startsWith('star-')).length;
+  sheetOpen('Диплом', h('div', { class: 'diploma', lang: 'en' }, h('div', { class: 'heroes' }, ['owl', 'lumi_hello', 'unicorn'].map((p) => h('span', {}, pic(p)))), h('h3', {}, 'Diploma'), h('p', {}, 'The Big Show is a big success!'), h('b', {}, `${known} English words`), stars ? h('div', { class: 'dstars', 'aria-label': `${stars} stars` }, Array.from({ length: stars }, () => img('star'))) : null, h('p', { class: 'sign' }, 'Lumi and Owl')));
+  sparkle($('#sheet .diploma h3'), 24); audio.play('en-a/_well_done');
+}
+const diplomaButton = () => h('button', { class: 'patch', type: 'button', 'data-go': 'diploma', onclick: diploma }, icon('star'), 'Диплом');
 function finishStep(L, live) {
   const n = L.n, st = C.lessonState(S(), n), last = n === C.LESSONS;
   G.finish({ L, live, done: () => { C.grant(S(), 'lantern-' + n); st.finished++; st.step = null; save(); },
     extra: () => [h('button', { class: 'patch', type: 'button', 'data-go': 'map', onclick: () => map(n) }, icon('home'), ui('to_map')), h('button', { class: 'patch teal', type: 'button', onclick: () => mission(n) }, icon('star'), ui('mission')),
       h('button', { class: 'patch paperish', type: 'button', onclick: () => sheetOpen(`${ui('offscreen')}: ${L.dad.title}`, h('p', { class: 'lead' }, L.dad.do), L.dad.say.map((s) => h('p', { class: 'say', lang: 'en' }, s)), h('p', { class: 'quiet' }, 'По желанию. Принимайте любой ответ: жест, другой язык или одно слово.')) }, icon('hand'), ui('offscreen')),
-      h('button', { class: 'patch paperish', type: 'button', onclick: () => sheetOpen('Три отметки папы', observationForm(app, n, () => { sheet.replaceChildren(); document.body.classList.remove('sheeted'); toast('Записано'); })) }, icon('book'), 'Папе'), last && null] });
+      h('button', { class: 'patch paperish', type: 'button', onclick: () => sheetOpen('Три отметки папы', observationForm(app, n, () => { sheet.replaceChildren(); document.body.classList.remove('sheeted'); toast('Записано'); })) }, icon('book'), 'Папе'), last && diplomaButton()] });
 }
 
 /* ───────────── Миссия «Сама»: голос Совы, новые слова вперемешку со старыми ───────────── */
