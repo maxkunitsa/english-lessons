@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "1.0.0",
+  "locales": ["en-US", "uk-UA", "ru-RU", "de-CH"],
+  "goals": {
+    "cat": {"items": ["cat"]},
+    "unicorn": {"items": ["unicorn"]},
+    "request_please": {"items": ["ask_cat", "ask_uni"]}
+  },
+  "items": {
+    "cat": {
+      "kind": "thing",
+      "text": {"en-US": "cat", "uk-UA": "кіт", "ru-RU": "кот", "de-CH": "die Katze"},
+      "compare": {"kind": "listen", "title": "Послушай, что похоже", "pairs": {"de-CH": "Katze", "ru-RU": "кот", "uk-UA": "кіт"}}
+    },
+    "unicorn": {
+      "kind": "thing",
+      "text": {"en-US": "unicorn", "uk-UA": "єдиноріг", "ru-RU": "единорог", "de-CH": "das Einhorn"},
+      "compare": {"kind": "meaning", "title": "Везде спрятан один рог", "pairs": {"de-CH": "ein Horn", "ru-RU": "один рог", "uk-UA": "один ріг"}}
+    },
+    "ask_cat": {
+      "kind": "request", "targetId": "cat",
+      "text": {"en-US": "The cat, please.", "uk-UA": "Дай кота, будь ласка.", "ru-RU": "Дай кота, пожалуйста.", "de-CH": "Gib mir bitte die Katze."}
+    },
+    "ask_uni": {
+      "kind": "request", "targetId": "unicorn",
+      "text": {"en-US": "The unicorn, please.", "uk-UA": "Дай єдинорога, будь ласка.", "ru-RU": "Дай единорога, пожалуйста.", "de-CH": "Gib mir bitte das Einhorn."}
+    }
+  },
+  "lines": {
+    "hello": {"en-US": "Hello! I’m Lumi."},
+    "thanks": {"en-US": "Thank you!"},
+    "bye": {"en-US": "Goodbye!"},
+    "again": {"en-US": "Again?"},
+    "listen_again": {"en-US": "Listen again."},
+    "done": {"en-US": "All done!"},
+    "tap": {"en-US": "Listen. Tap the animal.", "uk-UA": "Послухай і торкнися тваринки.", "ru-RU": "Послушай и коснись животного.", "de-CH": "Hör zu und tippe auf das Tier."}
+  },
+  "voices": {
+    "a": {"locale": "en-US", "folder": "en-US", "who": "lumi", "lines": ["cat", "unicorn", "ask_cat", "ask_uni", "hello", "thanks", "bye", "again", "tap", "listen_again", "done"]},
+    "b": {"locale": "en-US", "folder": "en-US-b", "who": "owl", "lines": ["ask_cat", "ask_uni", "thanks"]}
+  },
+  "sfx": ["chime", "pling"]
+}
