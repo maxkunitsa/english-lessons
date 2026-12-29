@@ -1,0 +1,654 @@
+{
+ "n": 17,
+ "title": "Фотоальбом",
+ "bg": "house",
+ "adv": false,
+ "world": 4,
+ "words": [
+  "mom",
+  "dad",
+  "sister",
+  "brother",
+  "grandma",
+  "grandpa",
+  "baby",
+  "girl",
+  "boy",
+  "family"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "This is my photo book!",
+     "k": "this-is-my-photo-book-7c6bf",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Who is this?",
+     "k": "who-is-this-c40e6",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "mom",
+    "dad",
+    "sister",
+    "brother",
+    "grandma"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "This is my grandma.",
+     "k": "this-is-my-grandma-257b9",
+     "w": "grandma",
+     "t": [
+      "grandma"
+     ],
+     "o": [
+      "dad",
+      "brother",
+      "mom"
+     ]
+    },
+    {
+     "s": "This is my brother.",
+     "k": "this-is-my-brother-742fa",
+     "w": "brother",
+     "t": [
+      "brother"
+     ],
+     "o": [
+      "mom",
+      "dad",
+      "grandpa"
+     ]
+    },
+    {
+     "s": "This is my dad.",
+     "k": "this-is-my-dad-b3982",
+     "w": "dad",
+     "t": [
+      "dad"
+     ],
+     "o": [
+      "grandma",
+      "boy",
+      "baby"
+     ]
+    },
+    {
+     "s": "This is my sister.",
+     "k": "this-is-my-sister-dfd78",
+     "w": "sister",
+     "t": [
+      "sister"
+     ],
+     "o": [
+      "grandma",
+      "boy",
+      "dad"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "grandpa",
+    "baby",
+    "girl",
+    "boy",
+    "family"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "This is my family.",
+     "k": "this-is-my-family-75d35",
+     "w": "family",
+     "t": [
+      "family"
+     ],
+     "o": [
+      "girl",
+      "dad",
+      "grandma"
+     ]
+    },
+    {
+     "s": "He is a boy.",
+     "k": "he-is-a-boy-843ea",
+     "w": "boy",
+     "t": [
+      "boy"
+     ],
+     "o": [
+      "baby",
+      "girl",
+      "dad"
+     ]
+    },
+    {
+     "s": "She is a girl.",
+     "k": "she-is-a-girl-410e5",
+     "w": "girl",
+     "t": [
+      "girl"
+     ],
+     "o": [
+      "grandma",
+      "boy",
+      "mom"
+     ]
+    },
+    {
+     "s": "This is my grandpa.",
+     "k": "this-is-my-grandpa-a496d",
+     "w": "grandpa",
+     "t": [
+      "grandpa"
+     ],
+     "o": [
+      "mom",
+      "sister",
+      "brother"
+     ]
+    },
+    {
+     "s": "This is the baby.",
+     "k": "this-is-the-baby-421ee",
+     "w": "baby",
+     "t": [
+      "baby"
+     ],
+     "o": [
+      "brother",
+      "grandma",
+      "girl"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "mom",
+      "p": "mom"
+     },
+     {
+      "w": "dad",
+      "p": "dad"
+     },
+     {
+      "w": "sister",
+      "p": "sister"
+     },
+     {
+      "w": "brother",
+      "p": "brother"
+     }
+    ],
+    [
+     {
+      "w": "grandma",
+      "p": "grandma"
+     },
+     {
+      "w": "grandpa",
+      "p": "grandpa"
+     },
+     {
+      "w": "family",
+      "p": "family"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "This is my mom and this is my grandma.",
+     "k": "this-is-my-mom-and-this-is-my-grandma-057df",
+     "p": "mom+grandma"
+    },
+    "0-1": {
+     "s": "This is my mom and this is my grandpa.",
+     "k": "this-is-my-mom-and-this-is-my-grandpa-cdbb8",
+     "p": "mom+grandpa"
+    },
+    "0-2": {
+     "s": "This is my mom and this is my family.",
+     "k": "this-is-my-mom-and-this-is-my-family-ce962",
+     "p": "mom+family"
+    },
+    "1-0": {
+     "s": "This is my dad and this is my grandma.",
+     "k": "this-is-my-dad-and-this-is-my-grandma-3b324",
+     "p": "dad+grandma"
+    },
+    "1-1": {
+     "s": "This is my dad and this is my grandpa.",
+     "k": "this-is-my-dad-and-this-is-my-grandpa-0819e",
+     "p": "dad+grandpa"
+    },
+    "1-2": {
+     "s": "This is my dad and this is my family.",
+     "k": "this-is-my-dad-and-this-is-my-family-175a3",
+     "p": "dad+family"
+    },
+    "2-0": {
+     "s": "This is my sister and this is my grandma.",
+     "k": "this-is-my-sister-and-this-is-my-grandma-b0543",
+     "p": "sister+grandma"
+    },
+    "2-1": {
+     "s": "This is my sister and this is my grandpa.",
+     "k": "this-is-my-sister-and-this-is-my-grandpa-5cd57",
+     "p": "sister+grandpa"
+    },
+    "2-2": {
+     "s": "This is my sister and this is my family.",
+     "k": "this-is-my-sister-and-this-is-my-family-1cdff",
+     "p": "sister+family"
+    },
+    "3-0": {
+     "s": "This is my brother and this is my grandma.",
+     "k": "this-is-my-brother-and-this-is-my-grandm-7f373",
+     "p": "brother+grandma"
+    },
+    "3-1": {
+     "s": "This is my brother and this is my grandpa.",
+     "k": "this-is-my-brother-and-this-is-my-grandp-b24f8",
+     "p": "brother+grandpa"
+    },
+    "3-2": {
+     "s": "This is my brother and this is my family.",
+     "k": "this-is-my-brother-and-this-is-my-family-3a2d6",
+     "p": "brother+family"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "This is my mom and this is my grandma.",
+     "k": "this-is-my-mom-and-this-is-my-grandma-057df",
+     "t": [
+      "mom",
+      "grandma"
+     ],
+     "o": [
+      "dad",
+      "baby"
+     ]
+    },
+    {
+     "s": "My grandpa has a hat.",
+     "k": "my-grandpa-has-a-hat-22bc8",
+     "t": [
+      "grandpa"
+     ],
+     "o": [
+      "dad",
+      "boy",
+      "grandma"
+     ]
+    },
+    {
+     "s": "My sister can sing, and my brother has a ball.",
+     "k": "my-sister-can-sing-and-my-brother-has-a-bae9a",
+     "t": [
+      "sing",
+      "brother"
+     ],
+     "o": [
+      "baby",
+      "grandpa"
+     ]
+    },
+    {
+     "s": "She is not my mom. She is my grandma!",
+     "k": "she-is-not-my-mom-she-is-my-grandma-01ed9",
+     "t": [
+      "grandma"
+     ],
+     "o": [
+      "mom",
+      "sister",
+      "grandpa"
+     ]
+    },
+    {
+     "s": "The baby and the dad, please.",
+     "k": "the-baby-and-the-dad-please-8f236",
+     "t": [
+      "baby",
+      "dad"
+     ],
+     "o": [
+      "brother",
+      "mom"
+     ]
+    },
+    {
+     "s": "The girl has long hair. The boy has short hair.",
+     "k": "the-girl-has-long-hair-the-boy-has-short-dba36",
+     "t": [
+      "girl",
+      "boy"
+     ],
+     "o": [
+      "baby",
+      "grandpa"
+     ]
+    },
+    {
+     "s": "Hello, Mom! Hello, Dad! Hello, baby!",
+     "k": "hello-mom-hello-dad-hello-baby-6a2aa",
+     "t": [
+      "mom",
+      "dad",
+      "baby"
+     ],
+     "o": [
+      "grandpa",
+      "sister"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "This is my grandpa.",
+     "k": "this-is-my-grandpa-a496d",
+     "p": "grandpa",
+     "a": true
+    },
+    {
+     "s": "This is my mom.",
+     "k": "this-is-my-mom-fb09b",
+     "p": "dad",
+     "a": false
+    },
+    {
+     "s": "This is a big family.",
+     "k": "this-is-a-big-family-fc276",
+     "p": "family",
+     "a": true
+    },
+    {
+     "s": "The baby is a big boy.",
+     "k": "the-baby-is-a-big-boy-30af4",
+     "p": "baby",
+     "a": false
+    },
+    {
+     "s": "She is my grandma.",
+     "k": "she-is-my-grandma-2a56f",
+     "p": "grandma",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "mom",
+     "k": null,
+     "w": "mom",
+     "t": [
+      "mom"
+     ],
+     "o": [
+      "grandma",
+      "girl",
+      "family"
+     ]
+    },
+    {
+     "s": "grandpa",
+     "k": null,
+     "w": "grandpa",
+     "t": [
+      "grandpa"
+     ],
+     "o": [
+      "family",
+      "sister",
+      "brother"
+     ]
+    },
+    {
+     "s": "family",
+     "k": null,
+     "w": "family",
+     "t": [
+      "family"
+     ],
+     "o": [
+      "grandma",
+      "grandpa",
+      "brother"
+     ]
+    },
+    {
+     "s": "brother",
+     "k": null,
+     "w": "brother",
+     "t": [
+      "brother"
+     ],
+     "o": [
+      "family",
+      "dad",
+      "grandma"
+     ]
+    },
+    {
+     "s": "boy",
+     "k": null,
+     "w": "boy",
+     "t": [
+      "boy"
+     ],
+     "o": [
+      "grandpa",
+      "mom",
+      "family"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "brother",
+    "mom"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Чей день рождения",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "This is a big day for my family!",
+     "k": "this-is-a-big-day-for-my-family-eda2c",
+     "cast": [
+      "family"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Who has a cake?",
+     "k": "who-has-a-cake-0796f",
+     "cast": [
+      "cake"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Grandma has a pink cake.",
+     "k": "grandma-has-a-pink-cake-11bf5",
+     "cast": [
+      "grandma",
+      "cake"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "And Grandpa?",
+     "k": "and-grandpa-73eb8",
+     "cast": [
+      "grandpa"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Grandpa plays the guitar.",
+     "k": "grandpa-plays-the-guitar-a31a7",
+     "cast": [
+      "grandpa",
+      "guitar"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Is it for your brother?",
+     "k": "is-it-for-your-brother-20a93",
+     "cast": [
+      "brother"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "No! It’s for the baby. One year old!",
+     "k": "no-its-for-the-baby-one-year-old-79203",
+     "cast": [
+      "baby",
+      "#1"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Who has the cake?",
+     "k": "who-has-the-cake-ebade",
+     "t": [
+      "grandma"
+     ],
+     "o": [
+      "grandpa",
+      "mom"
+     ]
+    },
+    {
+     "s": "Who plays the guitar?",
+     "k": "who-plays-the-guitar-f7d60",
+     "t": [
+      "grandpa"
+     ],
+     "o": [
+      "dad",
+      "brother"
+     ]
+    },
+    {
+     "s": "The cake is for...",
+     "k": "the-cake-is-for-bf016",
+     "t": [
+      "baby"
+     ],
+     "o": [
+      "brother",
+      "grandma"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "This is my mom and this is my grandma.",
+   "k": "this-is-my-mom-and-this-is-my-grandma-057df",
+   "t": [
+    "mom",
+    "grandma"
+   ],
+   "o": [
+    "dad",
+    "baby"
+   ]
+  },
+  {
+   "s": "My grandpa has a hat.",
+   "k": "my-grandpa-has-a-hat-22bc8",
+   "t": [
+    "grandpa"
+   ],
+   "o": [
+    "dad",
+    "boy",
+    "grandma"
+   ]
+  },
+  {
+   "s": "My sister can sing, and my brother has a ball.",
+   "k": "my-sister-can-sing-and-my-brother-has-a-bae9a",
+   "t": [
+    "sing",
+    "brother"
+   ],
+   "o": [
+    "baby",
+    "grandpa"
+   ]
+  },
+  {
+   "s": "She is not my mom. She is my grandma!",
+   "k": "she-is-not-my-mom-she-is-my-grandma-01ed9",
+   "t": [
+    "grandma"
+   ],
+   "o": [
+    "mom",
+    "sister",
+    "grandpa"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Семья Луми",
+  "say": [
+   "This is my mom.",
+   "This is my dad.",
+   "Who is this?"
+  ],
+  "do": "Представьте Луми семью по настоящим фотографиям дома."
+ }
+}
