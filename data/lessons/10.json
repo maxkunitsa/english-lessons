@@ -1,0 +1,649 @@
+{
+ "n": 10,
+ "title": "Кафе «У дракончика»",
+ "bg": "road",
+ "adv": false,
+ "world": 2,
+ "words": [
+  "apple",
+  "bread",
+  "milk",
+  "water",
+  "cheese",
+  "banana",
+  "cake",
+  "egg",
+  "soup",
+  "ice_cream"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Welcome to my café!",
+     "k": "welcome-to-my-caf-a0170",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "What would you like?",
+     "k": "what-would-you-like-e81a4",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "apple",
+    "bread",
+    "milk",
+    "water",
+    "cheese"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I’d like some cheese.",
+     "k": "id-like-some-cheese-e482f",
+     "w": "cheese",
+     "t": [
+      "cheese"
+     ],
+     "o": [
+      "banana",
+      "cake",
+      "ice_cream"
+     ]
+    },
+    {
+     "s": "I’d like an apple.",
+     "k": "id-like-an-apple-f04a9",
+     "w": "apple",
+     "t": [
+      "apple"
+     ],
+     "o": [
+      "banana",
+      "cheese",
+      "egg"
+     ]
+    },
+    {
+     "s": "I’d like some bread.",
+     "k": "id-like-some-bread-91fb9",
+     "w": "bread",
+     "t": [
+      "bread"
+     ],
+     "o": [
+      "banana",
+      "milk",
+      "apple"
+     ]
+    },
+    {
+     "s": "I’d like some milk.",
+     "k": "id-like-some-milk-f9ff6",
+     "w": "milk",
+     "t": [
+      "milk"
+     ],
+     "o": [
+      "ice_cream",
+      "soup",
+      "apple"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "banana",
+    "cake",
+    "egg",
+    "soup",
+    "ice_cream"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I’d like some cake.",
+     "k": "id-like-some-cake-981d0",
+     "w": "cake",
+     "t": [
+      "cake"
+     ],
+     "o": [
+      "milk",
+      "apple",
+      "bread"
+     ]
+    },
+    {
+     "s": "I’d like some ice cream.",
+     "k": "id-like-some-ice-cream-a46aa",
+     "w": "ice_cream",
+     "t": [
+      "ice_cream"
+     ],
+     "o": [
+      "cheese",
+      "egg",
+      "apple"
+     ]
+    },
+    {
+     "s": "I’d like a banana.",
+     "k": "id-like-a-banana-804d3",
+     "w": "banana",
+     "t": [
+      "banana"
+     ],
+     "o": [
+      "milk",
+      "bread",
+      "water"
+     ]
+    },
+    {
+     "s": "I’d like some soup.",
+     "k": "id-like-some-soup-610ea",
+     "w": "soup",
+     "t": [
+      "soup"
+     ],
+     "o": [
+      "egg",
+      "cheese",
+      "ice_cream"
+     ]
+    },
+    {
+     "s": "I’d like an egg.",
+     "k": "id-like-an-egg-97058",
+     "w": "egg",
+     "t": [
+      "egg"
+     ],
+     "o": [
+      "soup",
+      "apple",
+      "cheese"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "soup",
+      "p": "soup"
+     },
+     {
+      "w": "bread",
+      "p": "bread"
+     },
+     {
+      "w": "cheese",
+      "p": "cheese"
+     },
+     {
+      "w": "cake",
+      "p": "cake"
+     }
+    ],
+    [
+     {
+      "w": "milk",
+      "p": "milk"
+     },
+     {
+      "w": "water",
+      "p": "water"
+     },
+     {
+      "w": "ice cream",
+      "p": "ice_cream"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "I’d like some soup and some milk, please.",
+     "k": "id-like-some-soup-and-some-milk-please-17b1d",
+     "p": "soup+milk"
+    },
+    "0-1": {
+     "s": "I’d like some soup and some water, please.",
+     "k": "id-like-some-soup-and-some-water-please-a2c60",
+     "p": "soup+water"
+    },
+    "0-2": {
+     "s": "I’d like some soup and some ice cream, please.",
+     "k": "id-like-some-soup-and-some-ice-cream-ple-c5468",
+     "p": "soup+ice_cream"
+    },
+    "1-0": {
+     "s": "I’d like some bread and some milk, please.",
+     "k": "id-like-some-bread-and-some-milk-please-f4733",
+     "p": "bread+milk"
+    },
+    "1-1": {
+     "s": "I’d like some bread and some water, please.",
+     "k": "id-like-some-bread-and-some-water-please-28c0f",
+     "p": "bread+water"
+    },
+    "1-2": {
+     "s": "I’d like some bread and some ice cream, please.",
+     "k": "id-like-some-bread-and-some-ice-cream-pl-1d93e",
+     "p": "bread+ice_cream"
+    },
+    "2-0": {
+     "s": "I’d like some cheese and some milk, please.",
+     "k": "id-like-some-cheese-and-some-milk-please-caa7c",
+     "p": "cheese+milk"
+    },
+    "2-1": {
+     "s": "I’d like some cheese and some water, please.",
+     "k": "id-like-some-cheese-and-some-water-pleas-a2000",
+     "p": "cheese+water"
+    },
+    "2-2": {
+     "s": "I’d like some cheese and some ice cream, please.",
+     "k": "id-like-some-cheese-and-some-ice-cream-p-65b52",
+     "p": "cheese+ice_cream"
+    },
+    "3-0": {
+     "s": "I’d like some cake and some milk, please.",
+     "k": "id-like-some-cake-and-some-milk-please-c2dbd",
+     "p": "cake+milk"
+    },
+    "3-1": {
+     "s": "I’d like some cake and some water, please.",
+     "k": "id-like-some-cake-and-some-water-please-0763c",
+     "p": "cake+water"
+    },
+    "3-2": {
+     "s": "I’d like some cake and some ice cream, please.",
+     "k": "id-like-some-cake-and-some-ice-cream-ple-90471",
+     "p": "cake+ice_cream"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "I’d like some milk and a banana, please.",
+     "k": "id-like-some-milk-and-a-banana-please-e600b",
+     "t": [
+      "milk",
+      "banana"
+     ],
+     "o": [
+      "water",
+      "apple"
+     ]
+    },
+    {
+     "s": "I’d like two eggs and some bread.",
+     "k": "id-like-two-eggs-and-some-bread-1e72e",
+     "t": [
+      "2*egg",
+      "bread"
+     ],
+     "o": [
+      "3*egg",
+      "cheese"
+     ]
+    },
+    {
+     "s": "No soup, thank you. I’d like some cake!",
+     "k": "no-soup-thank-you-id-like-some-cake-cc03b",
+     "t": [
+      "cake"
+     ],
+     "o": [
+      "soup",
+      "ice_cream",
+      "bread"
+     ]
+    },
+    {
+     "s": "The mouse would like some cheese.",
+     "k": "the-mouse-would-like-some-cheese-6bd80",
+     "t": [
+      "cheese"
+     ],
+     "o": [
+      "milk",
+      "bread",
+      "egg"
+     ]
+    },
+    {
+     "s": "I’d like a green apple, not a red apple.",
+     "k": "id-like-a-green-apple-not-a-red-apple-2fc52",
+     "t": [
+      "green:apple"
+     ],
+     "o": [
+      "red:apple",
+      "yellow:apple",
+      "banana"
+     ]
+    },
+    {
+     "s": "Water for the dog and milk for the cat.",
+     "k": "water-for-the-dog-and-milk-for-the-cat-48911",
+     "t": [
+      "water",
+      "milk"
+     ],
+     "o": [
+      "soup",
+      "ice_cream"
+     ]
+    },
+    {
+     "s": "Three bananas, some soup and an ice cream, please.",
+     "k": "three-bananas-some-soup-and-an-ice-cream-7b594",
+     "t": [
+      "3*banana",
+      "soup",
+      "ice_cream"
+     ],
+     "o": [
+      "2*banana",
+      "cake"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "I have some soup.",
+     "k": "i-have-some-soup-ddf16",
+     "p": "soup",
+     "a": true
+    },
+    {
+     "s": "It’s a green apple.",
+     "k": "its-a-green-apple-9ac05",
+     "p": "red:apple",
+     "a": false
+    },
+    {
+     "s": "I like cheese.",
+     "k": "i-like-cheese-32681",
+     "p": "cheese",
+     "a": true
+    },
+    {
+     "s": "I have four eggs.",
+     "k": "i-have-four-eggs-bd00f",
+     "p": "2*egg",
+     "a": false
+    },
+    {
+     "s": "The cake is pink.",
+     "k": "the-cake-is-pink-47e42",
+     "p": "cake",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "bread",
+     "k": null,
+     "w": "bread",
+     "t": [
+      "bread"
+     ],
+     "o": [
+      "milk",
+      "banana",
+      "apple"
+     ]
+    },
+    {
+     "s": "cheese",
+     "k": null,
+     "w": "cheese",
+     "t": [
+      "cheese"
+     ],
+     "o": [
+      "water",
+      "cake",
+      "banana"
+     ]
+    },
+    {
+     "s": "egg",
+     "k": null,
+     "w": "egg",
+     "t": [
+      "egg"
+     ],
+     "o": [
+      "apple",
+      "cheese",
+      "banana"
+     ]
+    },
+    {
+     "s": "milk",
+     "k": null,
+     "w": "milk",
+     "t": [
+      "milk"
+     ],
+     "o": [
+      "water",
+      "egg",
+      "apple"
+     ]
+    },
+    {
+     "s": "ice cream",
+     "k": null,
+     "w": "ice_cream",
+     "t": [
+      "ice_cream"
+     ],
+     "o": [
+      "apple",
+      "cake",
+      "milk"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "milk",
+    "water"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Голодный дракон",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "Hello! What would you like?",
+     "k": "hello-what-would-you-like-7d3c6",
+     "cast": [
+      "owl"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I’d like three cakes, please.",
+     "k": "id-like-three-cakes-please-fb684",
+     "cast": [
+      "3*cake"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Three cakes? And some soup?",
+     "k": "three-cakes-and-some-soup-e197c",
+     "cast": [
+      "soup"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Yes, please! And ten bananas.",
+     "k": "yes-please-and-ten-bananas-41c1f",
+     "cast": [
+      "10*banana"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Here you are. Now some water?",
+     "k": "here-you-are-now-some-water-adfdf",
+     "cast": [
+      "water"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "No, thank you. I’m very, very full!",
+     "k": "no-thank-you-im-very-very-full-12612",
+     "cast": [
+      "lumi_no"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Oh! And who would like ice cream?",
+     "k": "oh-and-who-would-like-ice-cream-412f6",
+     "cast": [
+      "ice_cream"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Me! Me! I like ice cream!",
+     "k": "me-me-i-like-ice-cream-029a1",
+     "cast": [
+      "lumi_yes"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "How many cakes?",
+     "k": "how-many-cakes-3b2e7",
+     "t": [
+      "3*cake"
+     ],
+     "o": [
+      "2*cake",
+      "5*cake"
+     ]
+    },
+    {
+     "s": "What does Lumi not want?",
+     "k": "what-does-lumi-not-want-3ffa7",
+     "t": [
+      "water"
+     ],
+     "o": [
+      "ice_cream",
+      "soup",
+      "3*cake"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "I’d like some milk and a banana, please.",
+   "k": "id-like-some-milk-and-a-banana-please-e600b",
+   "t": [
+    "milk",
+    "banana"
+   ],
+   "o": [
+    "water",
+    "apple"
+   ]
+  },
+  {
+   "s": "I’d like two eggs and some bread.",
+   "k": "id-like-two-eggs-and-some-bread-1e72e",
+   "t": [
+    "2*egg",
+    "bread"
+   ],
+   "o": [
+    "3*egg",
+    "cheese"
+   ]
+  },
+  {
+   "s": "No soup, thank you. I’d like some cake!",
+   "k": "no-soup-thank-you-id-like-some-cake-cc03b",
+   "t": [
+    "cake"
+   ],
+   "o": [
+    "soup",
+    "ice_cream",
+    "bread"
+   ]
+  },
+  {
+   "s": "The mouse would like some cheese.",
+   "k": "the-mouse-would-like-some-cheese-6bd80",
+   "t": [
+    "cheese"
+   ],
+   "o": [
+    "milk",
+    "bread",
+    "egg"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Домашнее кафе",
+  "say": [
+   "What would you like?",
+   "I’d like some milk, please.",
+   "Here you are!"
+  ],
+  "do": "Настоящий перекус: дочка заказывает, вы приносите. Потом поменяйтесь."
+ }
+}
