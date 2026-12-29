@@ -1,0 +1,589 @@
+{
+ "n": 1,
+ "title": "Два билета на шоу",
+ "bg": "stage",
+ "adv": false,
+ "world": 0,
+ "words": [
+  "cat",
+  "dog",
+  "unicorn",
+  "horse",
+  "mouse",
+  "fish",
+  "bird",
+  "rabbit",
+  "frog",
+  "owl"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Hello! I’m Lumi.",
+     "k": "hello-im-lumi-fb104",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Let’s make a show!",
+     "k": "lets-make-a-show-f785b",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "cat",
+    "dog",
+    "unicorn",
+    "horse",
+    "mouse"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Find the dog.",
+     "k": "find-the-dog-815d2",
+     "w": "dog",
+     "t": [
+      "dog"
+     ],
+     "o": [
+      "horse",
+      "fish",
+      "cat"
+     ]
+    },
+    {
+     "s": "Find the cat.",
+     "k": "find-the-cat-0810d",
+     "w": "cat",
+     "t": [
+      "cat"
+     ],
+     "o": [
+      "horse",
+      "bird",
+      "unicorn"
+     ]
+    },
+    {
+     "s": "Where’s the mouse?",
+     "k": "wheres-the-mouse-7651f",
+     "w": "mouse",
+     "t": [
+      "mouse"
+     ],
+     "o": [
+      "unicorn",
+      "horse",
+      "owl"
+     ]
+    },
+    {
+     "s": "Find the horse.",
+     "k": "find-the-horse-01450",
+     "w": "horse",
+     "t": [
+      "horse"
+     ],
+     "o": [
+      "bird",
+      "frog",
+      "unicorn"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "fish",
+    "bird",
+    "rabbit",
+    "frog",
+    "owl"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Find the rabbit.",
+     "k": "find-the-rabbit-b8f06",
+     "w": "rabbit",
+     "t": [
+      "rabbit"
+     ],
+     "o": [
+      "fish",
+      "bird",
+      "unicorn"
+     ]
+    },
+    {
+     "s": "Where’s the bird?",
+     "k": "wheres-the-bird-7874c",
+     "w": "bird",
+     "t": [
+      "bird"
+     ],
+     "o": [
+      "owl",
+      "cat",
+      "unicorn"
+     ]
+    },
+    {
+     "s": "Where’s the owl?",
+     "k": "wheres-the-owl-1add0",
+     "w": "owl",
+     "t": [
+      "owl"
+     ],
+     "o": [
+      "dog",
+      "cat",
+      "unicorn"
+     ]
+    },
+    {
+     "s": "Where’s the fish?",
+     "k": "wheres-the-fish-db168",
+     "w": "fish",
+     "t": [
+      "fish"
+     ],
+     "o": [
+      "cat",
+      "unicorn",
+      "mouse"
+     ]
+    },
+    {
+     "s": "Where’s the frog?",
+     "k": "wheres-the-frog-4c6b2",
+     "w": "frog",
+     "t": [
+      "frog"
+     ],
+     "o": [
+      "bird",
+      "horse",
+      "unicorn"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "cat",
+      "p": "cat"
+     },
+     {
+      "w": "dog",
+      "p": "dog"
+     },
+     {
+      "w": "unicorn",
+      "p": "unicorn"
+     },
+     {
+      "w": "owl",
+      "p": "owl"
+     }
+    ],
+    [
+     {
+      "w": "frog",
+      "p": "frog"
+     },
+     {
+      "w": "mouse",
+      "p": "mouse"
+     },
+     {
+      "w": "horse",
+      "p": "horse"
+     },
+     {
+      "w": "bird",
+      "p": "bird"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "The cat and the frog, please.",
+     "k": "the-cat-and-the-frog-please-934a4",
+     "p": "cat+frog"
+    },
+    "0-1": {
+     "s": "The cat and the mouse, please.",
+     "k": "the-cat-and-the-mouse-please-813a6",
+     "p": "cat+mouse"
+    },
+    "0-2": {
+     "s": "The cat and the horse, please.",
+     "k": "the-cat-and-the-horse-please-5193e",
+     "p": "cat+horse"
+    },
+    "0-3": {
+     "s": "The cat and the bird, please.",
+     "k": "the-cat-and-the-bird-please-07b44",
+     "p": "cat+bird"
+    },
+    "1-0": {
+     "s": "The dog and the frog, please.",
+     "k": "the-dog-and-the-frog-please-2c3d8",
+     "p": "dog+frog"
+    },
+    "1-1": {
+     "s": "The dog and the mouse, please.",
+     "k": "the-dog-and-the-mouse-please-e5a7a",
+     "p": "dog+mouse"
+    },
+    "1-2": {
+     "s": "The dog and the horse, please.",
+     "k": "the-dog-and-the-horse-please-174a3",
+     "p": "dog+horse"
+    },
+    "1-3": {
+     "s": "The dog and the bird, please.",
+     "k": "the-dog-and-the-bird-please-6a6c7",
+     "p": "dog+bird"
+    },
+    "2-0": {
+     "s": "The unicorn and the frog, please.",
+     "k": "the-unicorn-and-the-frog-please-b7b21",
+     "p": "unicorn+frog"
+    },
+    "2-1": {
+     "s": "The unicorn and the mouse, please.",
+     "k": "the-unicorn-and-the-mouse-please-fe986",
+     "p": "unicorn+mouse"
+    },
+    "2-2": {
+     "s": "The unicorn and the horse, please.",
+     "k": "the-unicorn-and-the-horse-please-e3f3f",
+     "p": "unicorn+horse"
+    },
+    "2-3": {
+     "s": "The unicorn and the bird, please.",
+     "k": "the-unicorn-and-the-bird-please-62cf9",
+     "p": "unicorn+bird"
+    },
+    "3-0": {
+     "s": "The owl and the frog, please.",
+     "k": "the-owl-and-the-frog-please-9c00a",
+     "p": "owl+frog"
+    },
+    "3-1": {
+     "s": "The owl and the mouse, please.",
+     "k": "the-owl-and-the-mouse-please-e2f6f",
+     "p": "owl+mouse"
+    },
+    "3-2": {
+     "s": "The owl and the horse, please.",
+     "k": "the-owl-and-the-horse-please-7250e",
+     "p": "owl+horse"
+    },
+    "3-3": {
+     "s": "The owl and the bird, please.",
+     "k": "the-owl-and-the-bird-please-50f51",
+     "p": "owl+bird"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "The cat and the dog, please.",
+     "k": "the-cat-and-the-dog-please-5a478",
+     "t": [
+      "cat",
+      "dog"
+     ],
+     "o": [
+      "mouse",
+      "horse"
+     ]
+    },
+    {
+     "s": "The bird and the fish, please.",
+     "k": "the-bird-and-the-fish-please-d9101",
+     "t": [
+      "bird",
+      "fish"
+     ],
+     "o": [
+      "frog",
+      "owl"
+     ]
+    },
+    {
+     "s": "Not the horse. The unicorn, please!",
+     "k": "not-the-horse-the-unicorn-please-360bc",
+     "t": [
+      "unicorn"
+     ],
+     "o": [
+      "horse",
+      "dog",
+      "rabbit"
+     ]
+    },
+    {
+     "s": "The mouse and the frog, please.",
+     "k": "the-mouse-and-the-frog-please-facb1",
+     "t": [
+      "mouse",
+      "frog"
+     ],
+     "o": [
+      "rabbit",
+      "bird"
+     ]
+    },
+    {
+     "s": "Not the dog. The rabbit, please!",
+     "k": "not-the-dog-the-rabbit-please-bc176",
+     "t": [
+      "rabbit"
+     ],
+     "o": [
+      "dog",
+      "cat",
+      "mouse"
+     ]
+    },
+    {
+     "s": "The owl, the cat and the horse, please.",
+     "k": "the-owl-the-cat-and-the-horse-please-640ef",
+     "t": [
+      "owl",
+      "cat",
+      "horse"
+     ],
+     "o": [
+      "unicorn",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "It’s a frog.",
+     "k": "its-a-frog-ff19c",
+     "p": "frog",
+     "a": true
+    },
+    {
+     "s": "It’s a mouse.",
+     "k": "its-a-mouse-30808",
+     "p": "rabbit",
+     "a": false
+    },
+    {
+     "s": "It’s a horse.",
+     "k": "its-a-horse-3ea2c",
+     "p": "horse",
+     "a": true
+    },
+    {
+     "s": "It’s a bird.",
+     "k": "its-a-bird-7d3d6",
+     "p": "fish",
+     "a": false
+    },
+    {
+     "s": "It’s an owl.",
+     "k": "its-an-owl-35354",
+     "p": "owl",
+     "a": true
+    },
+    {
+     "s": "It’s a dog.",
+     "k": "its-a-dog-14cd6",
+     "p": "cat",
+     "a": false
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "unicorn",
+    "cat"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Кто выйдет на сцену",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Look! Two tickets!",
+     "k": "look-two-tickets-dd51f",
+     "cast": [
+      "ticket",
+      "ticket"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Hello, Lumi! One ticket for the cat, please.",
+     "k": "hello-lumi-one-ticket-for-the-cat-please-887b1",
+     "cast": [
+      "owl",
+      "cat"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Here you are, cat!",
+     "k": "here-you-are-cat-eff7b",
+     "cast": [
+      "cat"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "And one ticket for the frog.",
+     "k": "and-one-ticket-for-the-frog-21627",
+     "cast": [
+      "owl",
+      "frog"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Oh no! Where’s the frog?",
+     "k": "oh-no-wheres-the-frog-54bbd",
+     "cast": [
+      "lumi_look"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Look! The frog is on the horse!",
+     "k": "look-the-frog-is-on-the-horse-8f4ee",
+     "cast": [
+      "frog@on:horse"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Come on, frog! It’s show time!",
+     "k": "come-on-frog-its-show-time-4d612",
+     "cast": [
+      "cat",
+      "frog"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Who has a ticket?",
+     "k": "who-has-a-ticket-47d06",
+     "t": [
+      "cat",
+      "frog"
+     ],
+     "o": [
+      "dog",
+      "fish"
+     ]
+    },
+    {
+     "s": "Where’s the frog?",
+     "k": "wheres-the-frog-4c6b2",
+     "t": [
+      "frog@on:horse"
+     ],
+     "o": [
+      "frog@next:box",
+      "cat@on:box"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "The cat and the dog, please.",
+   "k": "the-cat-and-the-dog-please-5a478",
+   "t": [
+    "cat",
+    "dog"
+   ],
+   "o": [
+    "mouse",
+    "horse"
+   ]
+  },
+  {
+   "s": "The bird and the fish, please.",
+   "k": "the-bird-and-the-fish-please-d9101",
+   "t": [
+    "bird",
+    "fish"
+   ],
+   "o": [
+    "frog",
+    "owl"
+   ]
+  },
+  {
+   "s": "Not the horse. The unicorn, please!",
+   "k": "not-the-horse-the-unicorn-please-360bc",
+   "t": [
+    "unicorn"
+   ],
+   "o": [
+    "horse",
+    "dog",
+    "rabbit"
+   ]
+  },
+  {
+   "s": "The mouse and the frog, please.",
+   "k": "the-mouse-and-the-frog-please-facb1",
+   "t": [
+    "mouse",
+    "frog"
+   ],
+   "o": [
+    "rabbit",
+    "bird"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Билеты для игрушек",
+  "say": [
+   "The cat, please.",
+   "Here you are!",
+   "Thank you!"
+  ],
+  "do": "Разложите игрушки, дочка раздаёт два билета. Потом просит она, а вы передаёте."
+ }
+}
