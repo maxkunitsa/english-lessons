@@ -1,0 +1,422 @@
+{
+ "n": 20,
+ "title": "Приключение: ночные гости",
+ "bg": "house",
+ "adv": true,
+ "world": 4,
+ "words": [],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "It’s night. Listen!",
+     "k": "its-night-listen-e7c52",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Somebody is in the house!",
+     "k": "somebody-is-in-the-house-4bedd",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 16
+  },
+  {
+   "type": "story",
+   "title": "Кто там?",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "I can hear something in the kitchen.",
+     "k": "i-can-hear-something-in-the-kitchen-c8a17",
+     "cast": [
+      "lumi_listen",
+      "kitchen"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Is it Grandpa?",
+     "k": "is-it-grandpa-15e2a",
+     "cast": [
+      "grandpa"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "No! Grandpa is in the bedroom.",
+     "k": "no-grandpa-is-in-the-bedroom-1629a",
+     "cast": [
+      "grandpa",
+      "bedroom"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Take the lamp. Go down the stairs.",
+     "k": "take-the-lamp-go-down-the-stairs-f58a9",
+     "cast": [
+      "lamp",
+      "stairs"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Where is Grandpa?",
+     "k": "where-is-grandpa-7c3c2",
+     "t": [
+      "bedroom"
+     ],
+     "o": [
+      "kitchen",
+      "garden"
+     ]
+    },
+    {
+     "s": "What does Lumi take?",
+     "k": "what-does-lumi-take-a804e",
+     "t": [
+      "lamp"
+     ],
+     "o": [
+      "key",
+      "red:ball"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "Put the big box behind the door.",
+     "k": "put-the-big-box-behind-the-door-e343e",
+     "t": [
+      "big.box",
+      "door_w"
+     ],
+     "o": [
+      "small.box",
+      "window"
+     ]
+    },
+    {
+     "s": "My sister hides under the bed. My brother hides behind the box.",
+     "k": "my-sister-hides-under-the-bed-my-brother-8277b",
+     "t": [
+      "sister",
+      "brother"
+     ],
+     "o": [
+      "baby",
+      "grandma"
+     ]
+    },
+    {
+     "s": "Put three balls on the stairs.",
+     "k": "put-three-balls-on-the-stairs-607a7",
+     "t": [
+      "3*red:ball",
+      "stairs"
+     ],
+     "o": [
+      "2*red:ball",
+      "bridge"
+     ]
+    },
+    {
+     "s": "The key is under the chair.",
+     "k": "the-key-is-under-the-chair-88d5d",
+     "t": [
+      "key@under:chair"
+     ],
+     "o": [
+      "key@on:chair",
+      "key@under:table"
+     ]
+    },
+    {
+     "s": "Mom is in the garden and Dad is in the kitchen.",
+     "k": "mom-is-in-the-garden-and-dad-is-in-the-k-e0558",
+     "t": [
+      "mom",
+      "garden",
+      "dad",
+      "kitchen"
+     ],
+     "o": [
+      "bathroom",
+      "grandma"
+     ]
+    },
+    {
+     "s": "The banana is next to the lamp.",
+     "k": "the-banana-is-next-to-the-lamp-9d800",
+     "t": [
+      "banana@next:lamp"
+     ],
+     "o": [
+      "apple@next:lamp",
+      "banana@next:chair"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "owl",
+      "p": "owl"
+     },
+     {
+      "w": "frog",
+      "p": "frog"
+     },
+     {
+      "w": "dog",
+      "p": "dog"
+     }
+    ],
+    [
+     {
+      "w": "in",
+      "p": "cat@in:box"
+     },
+     {
+      "w": "on",
+      "p": "cat@on:box"
+     },
+     {
+      "w": "behind",
+      "p": "cat@behind:box"
+     }
+    ],
+    [
+     {
+      "w": "box",
+      "p": "box"
+     }
+    ]
+   ],
+   "out": {
+    "0-0-0": {
+     "s": "The owl is in the box!",
+     "k": "the-owl-is-in-the-box-5804b",
+     "p": "owl@in:box"
+    },
+    "0-1-0": {
+     "s": "The owl is on the box!",
+     "k": "the-owl-is-on-the-box-57ce5",
+     "p": "owl@on:box"
+    },
+    "0-2-0": {
+     "s": "The owl is behind the box!",
+     "k": "the-owl-is-behind-the-box-03d9b",
+     "p": "owl@behind:box"
+    },
+    "1-0-0": {
+     "s": "The frog is in the box!",
+     "k": "the-frog-is-in-the-box-1037c",
+     "p": "frog@in:box"
+    },
+    "1-1-0": {
+     "s": "The frog is on the box!",
+     "k": "the-frog-is-on-the-box-56e01",
+     "p": "frog@on:box"
+    },
+    "1-2-0": {
+     "s": "The frog is behind the box!",
+     "k": "the-frog-is-behind-the-box-27b5e",
+     "p": "frog@behind:box"
+    },
+    "2-0-0": {
+     "s": "The dog is in the box!",
+     "k": "the-dog-is-in-the-box-5359f",
+     "p": "dog@in:box"
+    },
+    "2-1-0": {
+     "s": "The dog is on the box!",
+     "k": "the-dog-is-on-the-box-fe993",
+     "p": "dog@on:box"
+    },
+    "2-2-0": {
+     "s": "The dog is behind the box!",
+     "k": "the-dog-is-behind-the-box-3e49c",
+     "p": "dog@behind:box"
+    }
+   }
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "The cat is on the chair.",
+     "k": "the-cat-is-on-the-chair-f4122",
+     "p": "cat@on:chair",
+     "a": true
+    },
+    {
+     "s": "The key is in the box.",
+     "k": "the-key-is-in-the-box-b3d7e",
+     "p": "key@in:box",
+     "a": true
+    },
+    {
+     "s": "This is my grandma.",
+     "k": "this-is-my-grandma-257b9",
+     "p": "sister",
+     "a": false
+    },
+    {
+     "s": "The dog is next to the bed.",
+     "k": "the-dog-is-next-to-the-bed-082e9",
+     "p": "dog@next:bed",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Поймали!",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Stop! Who is behind the door?",
+     "k": "stop-who-is-behind-the-door-f082e",
+     "cast": [
+      "lumi_stop",
+      "door_w"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Don’t be scared. It’s the cat!",
+     "k": "dont-be-scared-its-the-cat-f7908",
+     "cast": [
+      "cat"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "The cat and three little mice!",
+     "k": "the-cat-and-three-little-mice-90351",
+     "cast": [
+      "cat",
+      "3*mouse"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "They would like some cake!",
+     "k": "they-would-like-some-cake-df5e9",
+     "cast": [
+      "cake"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "OK! A party in the kitchen!",
+     "k": "ok-a-party-in-the-kitchen-36cc6",
+     "cast": [
+      "kitchen",
+      "music"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "How many mice?",
+     "k": "how-many-mice-9731c",
+     "t": [
+      "3*mouse"
+     ],
+     "o": [
+      "2*mouse",
+      "5*mouse"
+     ]
+    },
+    {
+     "s": "Where is the party?",
+     "k": "where-is-the-party-33c17",
+     "t": [
+      "kitchen"
+     ],
+     "o": [
+      "garden",
+      "bathroom"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "Put the big box behind the door.",
+   "k": "put-the-big-box-behind-the-door-e343e",
+   "t": [
+    "big.box",
+    "door_w"
+   ],
+   "o": [
+    "small.box",
+    "window"
+   ]
+  },
+  {
+   "s": "My sister hides under the bed. My brother hides behind the box.",
+   "k": "my-sister-hides-under-the-bed-my-brother-8277b",
+   "t": [
+    "sister",
+    "brother"
+   ],
+   "o": [
+    "baby",
+    "grandma"
+   ]
+  },
+  {
+   "s": "Put three balls on the stairs.",
+   "k": "put-three-balls-on-the-stairs-607a7",
+   "t": [
+    "3*red:ball",
+    "stairs"
+   ],
+   "o": [
+    "2*red:ball",
+    "bridge"
+   ]
+  },
+  {
+   "s": "The key is under the chair.",
+   "k": "the-key-is-under-the-chair-88d5d",
+   "t": [
+    "key@under:chair"
+   ],
+   "o": [
+    "key@on:chair",
+    "key@under:table"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Защити дом",
+  "say": [
+   "Put the box behind the door!",
+   "Under the table!",
+   "Good job!"
+  ],
+  "do": "Расставьте мягкие ловушки по командам. Потом командует дочка."
+ }
+}
