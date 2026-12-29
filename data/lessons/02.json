@@ -1,0 +1,618 @@
+{
+ "n": 2,
+ "title": "Радуга для единорога",
+ "bg": "glade",
+ "adv": false,
+ "world": 0,
+ "words": [
+  "red",
+  "blue",
+  "green",
+  "yellow",
+  "white",
+  "black",
+  "pink",
+  "orange",
+  "purple",
+  "brown"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Oh no! The unicorn has no colors!",
+     "k": "oh-no-the-unicorn-has-no-colors-890d4",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Help me, please!",
+     "k": "help-me-please-66256",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "red",
+    "blue",
+    "green",
+    "yellow",
+    "white"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Show me red.",
+     "k": "show-me-red-6ad16",
+     "w": "red",
+     "t": [
+      "red:yarn"
+     ],
+     "o": [
+      "pink:yarn",
+      "white:yarn",
+      "orange:yarn"
+     ]
+    },
+    {
+     "s": "Show me white.",
+     "k": "show-me-white-0f2b4",
+     "w": "white",
+     "t": [
+      "white:yarn"
+     ],
+     "o": [
+      "red:yarn",
+      "blue:yarn",
+      "yellow:yarn"
+     ]
+    },
+    {
+     "s": "Show me yellow.",
+     "k": "show-me-yellow-fff88",
+     "w": "yellow",
+     "t": [
+      "yellow:yarn"
+     ],
+     "o": [
+      "pink:yarn",
+      "purple:yarn",
+      "blue:yarn"
+     ]
+    },
+    {
+     "s": "Show me blue.",
+     "k": "show-me-blue-61bea",
+     "w": "blue",
+     "t": [
+      "blue:yarn"
+     ],
+     "o": [
+      "white:yarn",
+      "purple:yarn",
+      "red:yarn"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "black",
+    "pink",
+    "orange",
+    "purple",
+    "brown"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Show me orange.",
+     "k": "show-me-orange-8250e",
+     "w": "orange",
+     "t": [
+      "orange:yarn"
+     ],
+     "o": [
+      "red:yarn",
+      "yellow:yarn",
+      "blue:yarn"
+     ]
+    },
+    {
+     "s": "Show me pink.",
+     "k": "show-me-pink-58d05",
+     "w": "pink",
+     "t": [
+      "pink:yarn"
+     ],
+     "o": [
+      "red:yarn",
+      "brown:yarn",
+      "white:yarn"
+     ]
+    },
+    {
+     "s": "Show me black.",
+     "k": "show-me-black-535a0",
+     "w": "black",
+     "t": [
+      "black:yarn"
+     ],
+     "o": [
+      "red:yarn",
+      "blue:yarn",
+      "white:yarn"
+     ]
+    },
+    {
+     "s": "Show me purple.",
+     "k": "show-me-purple-d3daa",
+     "w": "purple",
+     "t": [
+      "purple:yarn"
+     ],
+     "o": [
+      "red:yarn",
+      "brown:yarn",
+      "white:yarn"
+     ]
+    },
+    {
+     "s": "Show me brown.",
+     "k": "show-me-brown-f7fa7",
+     "w": "brown",
+     "t": [
+      "brown:yarn"
+     ],
+     "o": [
+      "red:yarn",
+      "purple:yarn",
+      "orange:yarn"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "red",
+      "p": "red:yarn"
+     },
+     {
+      "w": "blue",
+      "p": "blue:yarn"
+     },
+     {
+      "w": "green",
+      "p": "green:yarn"
+     },
+     {
+      "w": "pink",
+      "p": "pink:yarn"
+     }
+    ],
+    [
+     {
+      "w": "unicorn",
+      "p": "unicorn"
+     },
+     {
+      "w": "cat",
+      "p": "cat"
+     },
+     {
+      "w": "bird",
+      "p": "bird"
+     },
+     {
+      "w": "fish",
+      "p": "fish"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "The red unicorn, please.",
+     "k": "the-red-unicorn-please-00244",
+     "p": "red:unicorn"
+    },
+    "0-1": {
+     "s": "The red cat, please.",
+     "k": "the-red-cat-please-57e3e",
+     "p": "red:cat"
+    },
+    "0-2": {
+     "s": "The red bird, please.",
+     "k": "the-red-bird-please-a636a",
+     "p": "red:bird"
+    },
+    "0-3": {
+     "s": "The red fish, please.",
+     "k": "the-red-fish-please-ac45a",
+     "p": "red:fish"
+    },
+    "1-0": {
+     "s": "The blue unicorn, please.",
+     "k": "the-blue-unicorn-please-713b3",
+     "p": "blue:unicorn"
+    },
+    "1-1": {
+     "s": "The blue cat, please.",
+     "k": "the-blue-cat-please-46860",
+     "p": "blue:cat"
+    },
+    "1-2": {
+     "s": "The blue bird, please.",
+     "k": "the-blue-bird-please-57df2",
+     "p": "blue:bird"
+    },
+    "1-3": {
+     "s": "The blue fish, please.",
+     "k": "the-blue-fish-please-ea068",
+     "p": "blue:fish"
+    },
+    "2-0": {
+     "s": "The green unicorn, please.",
+     "k": "the-green-unicorn-please-94688",
+     "p": "green:unicorn"
+    },
+    "2-1": {
+     "s": "The green cat, please.",
+     "k": "the-green-cat-please-c3032",
+     "p": "green:cat"
+    },
+    "2-2": {
+     "s": "The green bird, please.",
+     "k": "the-green-bird-please-ed89e",
+     "p": "green:bird"
+    },
+    "2-3": {
+     "s": "The green fish, please.",
+     "k": "the-green-fish-please-7023e",
+     "p": "green:fish"
+    },
+    "3-0": {
+     "s": "The pink unicorn, please.",
+     "k": "the-pink-unicorn-please-46779",
+     "p": "pink:unicorn"
+    },
+    "3-1": {
+     "s": "The pink cat, please.",
+     "k": "the-pink-cat-please-caf65",
+     "p": "pink:cat"
+    },
+    "3-2": {
+     "s": "The pink bird, please.",
+     "k": "the-pink-bird-please-d1efe",
+     "p": "pink:bird"
+    },
+    "3-3": {
+     "s": "The pink fish, please.",
+     "k": "the-pink-fish-please-16b5a",
+     "p": "pink:fish"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "The black cat, please.",
+     "k": "the-black-cat-please-28700",
+     "t": [
+      "black:cat"
+     ],
+     "o": [
+      "white:cat",
+      "black:dog",
+      "brown:cat"
+     ]
+    },
+    {
+     "s": "The blue bird, please.",
+     "k": "the-blue-bird-please-57df2",
+     "t": [
+      "blue:bird"
+     ],
+     "o": [
+      "red:bird",
+      "blue:fish",
+      "green:bird"
+     ]
+    },
+    {
+     "s": "I like the pink unicorn.",
+     "k": "i-like-the-pink-unicorn-51e72",
+     "t": [
+      "pink:unicorn"
+     ],
+     "o": [
+      "purple:unicorn",
+      "pink:rabbit",
+      "blue:unicorn"
+     ]
+    },
+    {
+     "s": "The yellow fish and the green frog, please.",
+     "k": "the-yellow-fish-and-the-green-frog-pleas-3fb0e",
+     "t": [
+      "yellow:fish",
+      "green:frog"
+     ],
+     "o": [
+      "green:fish",
+      "brown:frog"
+     ]
+    },
+    {
+     "s": "The white horse, not the brown horse.",
+     "k": "the-white-horse-not-the-brown-horse-d8d88",
+     "t": [
+      "white:horse"
+     ],
+     "o": [
+      "brown:horse",
+      "black:horse",
+      "white:dog"
+     ]
+    },
+    {
+     "s": "The red balloon and the blue balloon, please.",
+     "k": "the-red-balloon-and-the-blue-balloon-ple-b2c7b",
+     "t": [
+      "red:balloon",
+      "blue:balloon"
+     ],
+     "o": [
+      "green:balloon",
+      "orange:balloon"
+     ]
+    },
+    {
+     "s": "An orange cat and a purple mouse!",
+     "k": "an-orange-cat-and-a-purple-mouse-3b58c",
+     "t": [
+      "orange:cat",
+      "purple:mouse"
+     ],
+     "o": [
+      "purple:cat",
+      "orange:mouse"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "The cat is black.",
+     "k": "the-cat-is-black-0395d",
+     "p": "black:cat",
+     "a": true
+    },
+    {
+     "s": "The horse is white.",
+     "k": "the-horse-is-white-c2eb8",
+     "p": "brown:horse",
+     "a": false
+    },
+    {
+     "s": "It’s a red fish.",
+     "k": "its-a-red-fish-5ba1a",
+     "p": "red:fish",
+     "a": true
+    },
+    {
+     "s": "It’s a blue bird.",
+     "k": "its-a-blue-bird-f81ea",
+     "p": "yellow:bird",
+     "a": false
+    },
+    {
+     "s": "The unicorn is pink.",
+     "k": "the-unicorn-is-pink-19203",
+     "p": "pink:unicorn",
+     "a": true
+    },
+    {
+     "s": "The mouse is orange.",
+     "k": "the-mouse-is-orange-d602a",
+     "p": "purple:mouse",
+     "a": false
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "blue",
+    "orange"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Единорог без цвета",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "This unicorn is white. All white!",
+     "k": "this-unicorn-is-white-all-white-bf6f5",
+     "cast": [
+      "white:unicorn"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Red and blue make purple!",
+     "k": "red-and-blue-make-purple-78a00",
+     "cast": [
+      "red:yarn",
+      "blue:yarn",
+      "purple:yarn"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Look! A purple unicorn!",
+     "k": "look-a-purple-unicorn-432da",
+     "cast": [
+      "purple:unicorn"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Red and yellow make orange!",
+     "k": "red-and-yellow-make-orange-fe02f",
+     "cast": [
+      "red:yarn",
+      "yellow:yarn",
+      "orange:yarn"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Wow! An orange cat!",
+     "k": "wow-an-orange-cat-0cad3",
+     "cast": [
+      "orange:cat"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Blue and yellow make green.",
+     "k": "blue-and-yellow-make-green-5c2bf",
+     "cast": [
+      "blue:yarn",
+      "yellow:yarn",
+      "green:yarn"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I’m green, too!",
+     "k": "im-green-too-70ae0",
+     "cast": [
+      "lumi"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Red and blue make...",
+     "k": "red-and-blue-make-88f69",
+     "t": [
+      "purple:yarn"
+     ],
+     "o": [
+      "orange:yarn",
+      "green:yarn",
+      "pink:yarn"
+     ]
+    },
+    {
+     "s": "Blue and yellow make...",
+     "k": "blue-and-yellow-make-ac673",
+     "t": [
+      "green:yarn"
+     ],
+     "o": [
+      "purple:yarn",
+      "orange:yarn",
+      "brown:yarn"
+     ]
+    },
+    {
+     "s": "Who is orange?",
+     "k": "who-is-orange-31bd7",
+     "t": [
+      "orange:cat"
+     ],
+     "o": [
+      "purple:unicorn",
+      "white:unicorn"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "The black cat, please.",
+   "k": "the-black-cat-please-28700",
+   "t": [
+    "black:cat"
+   ],
+   "o": [
+    "white:cat",
+    "black:dog",
+    "brown:cat"
+   ]
+  },
+  {
+   "s": "The blue bird, please.",
+   "k": "the-blue-bird-please-57df2",
+   "t": [
+    "blue:bird"
+   ],
+   "o": [
+    "red:bird",
+    "blue:fish",
+    "green:bird"
+   ]
+  },
+  {
+   "s": "I like the pink unicorn.",
+   "k": "i-like-the-pink-unicorn-51e72",
+   "t": [
+    "pink:unicorn"
+   ],
+   "o": [
+    "purple:unicorn",
+    "pink:rabbit",
+    "blue:unicorn"
+   ]
+  },
+  {
+   "s": "The yellow fish and the green frog, please.",
+   "k": "the-yellow-fish-and-the-green-frog-pleas-3fb0e",
+   "t": [
+    "yellow:fish",
+    "green:frog"
+   ],
+   "o": [
+    "green:fish",
+    "brown:frog"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Цветная охота",
+  "say": [
+   "Touch something blue!",
+   "Now something red!",
+   "Your turn!"
+  ],
+  "do": "Называйте цвет, дочка касается вещи такого цвета. Потом командует она."
+ }
+}
