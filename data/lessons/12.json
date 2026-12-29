@@ -1,0 +1,430 @@
+{
+ "n": 12,
+ "title": "Приключение: сокровище на горе",
+ "bg": "road",
+ "adv": true,
+ "world": 2,
+ "words": [],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Look! A treasure map!",
+     "k": "look-a-treasure-map-95b86",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "The treasure is on the mountain!",
+     "k": "the-treasure-is-on-the-mountain-c5bfa",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 16
+  },
+  {
+   "type": "story",
+   "title": "Карта сокровищ",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Go over the bridge, then go right.",
+     "k": "go-over-the-bridge-then-go-right-db077",
+     "cast": [
+      "bridge",
+      "arrow_right"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "I need some water and two apples.",
+     "k": "i-need-some-water-and-two-apples-65a98",
+     "cast": [
+      "water",
+      "2*apple"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I can see the forest. Walk, don’t run!",
+     "k": "i-can-see-the-forest-walk-dont-run-1436e",
+     "cast": [
+      "forest",
+      "lumi_walk"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Look! Three red flowers. Go up!",
+     "k": "look-three-red-flowers-go-up-53151",
+     "cast": [
+      "3*red:flower",
+      "arrow_up"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "What does Owl need?",
+     "k": "what-does-owl-need-de5e7",
+     "t": [
+      "water",
+      "2*apple"
+     ],
+     "o": [
+      "milk",
+      "3*apple"
+     ]
+    },
+    {
+     "s": "First the bridge, then right.",
+     "k": "first-the-bridge-then-right-2b0a8",
+     "t": [
+      "bridge",
+      "arrow_right"
+     ],
+     "o": [
+      "arrow_left",
+      "river"
+     ],
+     "order": true
+    }
+   ]
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "I can see a white horse next to the tree.",
+     "k": "i-can-see-a-white-horse-next-to-the-tree-6723a",
+     "t": [
+      "white:horse@next:tree"
+     ],
+     "o": [
+      "brown:horse@next:tree",
+      "white:horse@under:tree"
+     ]
+    },
+    {
+     "s": "I’d like some bread, some cheese and three bananas.",
+     "k": "id-like-some-bread-some-cheese-and-three-5b36e",
+     "t": [
+      "bread",
+      "cheese",
+      "3*banana"
+     ],
+     "o": [
+      "soup",
+      "2*banana"
+     ]
+    },
+    {
+     "s": "The black cloud is big. Look at the rain!",
+     "k": "the-black-cloud-is-big-look-at-the-rain-dcee0",
+     "t": [
+      "rain"
+     ],
+     "o": [
+      "sun",
+      "moon",
+      "cloud_s"
+     ]
+    },
+    {
+     "s": "Five yellow stars and one moon.",
+     "k": "five-yellow-stars-and-one-moon-d1a6f",
+     "t": [
+      "5*star_s",
+      "moon"
+     ],
+     "o": [
+      "3*star_s",
+      "sun"
+     ]
+    },
+    {
+     "s": "The slow snail would like an apple.",
+     "k": "the-slow-snail-would-like-an-apple-58632",
+     "t": [
+      "slow",
+      "apple"
+     ],
+     "o": [
+      "fast",
+      "banana"
+     ]
+    },
+    {
+     "s": "The owl is on the tree.",
+     "k": "the-owl-is-on-the-tree-f715a",
+     "t": [
+      "owl@on:tree"
+     ],
+     "o": [
+      "owl@under:tree",
+      "bird@on:tree"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "river",
+      "p": "river"
+     },
+     {
+      "w": "forest",
+      "p": "forest"
+     },
+     {
+      "w": "bridge",
+      "p": "bridge"
+     }
+    ],
+    [
+     {
+      "w": "left",
+      "p": "arrow_left"
+     },
+     {
+      "w": "right",
+      "p": "arrow_right"
+     },
+     {
+      "w": "up",
+      "p": "arrow_up"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "Go to the river, then go left!",
+     "k": "go-to-the-river-then-go-left-1fe6b",
+     "p": "river+arrow_left"
+    },
+    "0-1": {
+     "s": "Go to the river, then go right!",
+     "k": "go-to-the-river-then-go-right-16259",
+     "p": "river+arrow_right"
+    },
+    "0-2": {
+     "s": "Go to the river, then go up!",
+     "k": "go-to-the-river-then-go-up-21e6c",
+     "p": "river+arrow_up"
+    },
+    "1-0": {
+     "s": "Go to the forest, then go left!",
+     "k": "go-to-the-forest-then-go-left-9ea5a",
+     "p": "forest+arrow_left"
+    },
+    "1-1": {
+     "s": "Go to the forest, then go right!",
+     "k": "go-to-the-forest-then-go-right-7dbc7",
+     "p": "forest+arrow_right"
+    },
+    "1-2": {
+     "s": "Go to the forest, then go up!",
+     "k": "go-to-the-forest-then-go-up-46412",
+     "p": "forest+arrow_up"
+    },
+    "2-0": {
+     "s": "Go to the bridge, then go left!",
+     "k": "go-to-the-bridge-then-go-left-7b442",
+     "p": "bridge+arrow_left"
+    },
+    "2-1": {
+     "s": "Go to the bridge, then go right!",
+     "k": "go-to-the-bridge-then-go-right-acda9",
+     "p": "bridge+arrow_right"
+    },
+    "2-2": {
+     "s": "Go to the bridge, then go up!",
+     "k": "go-to-the-bridge-then-go-up-8e125",
+     "p": "bridge+arrow_up"
+    }
+   }
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "Go left, go up and stop.",
+     "k": "go-left-go-up-and-stop-dd0b6",
+     "t": [
+      "arrow_left",
+      "arrow_up",
+      "lumi_stop"
+     ],
+     "o": [
+      "arrow_right",
+      "arrow_down"
+     ]
+    },
+    {
+     "s": "First the river, then the forest, then the mountain.",
+     "k": "first-the-river-then-the-forest-then-the-dc748",
+     "t": [
+      "river",
+      "forest",
+      "mountain"
+     ],
+     "o": [
+      "sun",
+      "bridge"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "I can see a mountain.",
+     "k": "i-can-see-a-mountain-733d7",
+     "p": "mountain",
+     "a": true
+    },
+    {
+     "s": "I have six bananas.",
+     "k": "i-have-six-bananas-e4df9",
+     "p": "4*banana",
+     "a": false
+    },
+    {
+     "s": "The rabbit is fast.",
+     "k": "the-rabbit-is-fast-6dd5d",
+     "p": "fast",
+     "a": true
+    },
+    {
+     "s": "It’s a blue flower.",
+     "k": "its-a-blue-flower-548c6",
+     "p": "blue:flower",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Что в сундуке",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "We are on the mountain!",
+     "k": "we-are-on-the-mountain-b9ab7",
+     "cast": [
+      "mountain"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Look! A big box. Open it!",
+     "k": "look-a-big-box-open-it-a0a06",
+     "cast": [
+      "big.box"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "One, two, three... Wow!",
+     "k": "one-two-three-wow-8bc3d",
+     "cast": [
+      "star_s@in:box"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "A star! It’s for you, my friend.",
+     "k": "a-star-its-for-you-my-friend-99bd4",
+     "cast": [
+      "star_s",
+      "lumi_thanks"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "What is in the box?",
+     "k": "what-is-in-the-box-1be4f",
+     "t": [
+      "star_s@in:box"
+     ],
+     "o": [
+      "apple@in:box",
+      "cat@in:box"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "I can see a white horse next to the tree.",
+   "k": "i-can-see-a-white-horse-next-to-the-tree-6723a",
+   "t": [
+    "white:horse@next:tree"
+   ],
+   "o": [
+    "brown:horse@next:tree",
+    "white:horse@under:tree"
+   ]
+  },
+  {
+   "s": "I’d like some bread, some cheese and three bananas.",
+   "k": "id-like-some-bread-some-cheese-and-three-5b36e",
+   "t": [
+    "bread",
+    "cheese",
+    "3*banana"
+   ],
+   "o": [
+    "soup",
+    "2*banana"
+   ]
+  },
+  {
+   "s": "The black cloud is big. Look at the rain!",
+   "k": "the-black-cloud-is-big-look-at-the-rain-dcee0",
+   "t": [
+    "rain"
+   ],
+   "o": [
+    "sun",
+    "moon",
+    "cloud_s"
+   ]
+  },
+  {
+   "s": "Five yellow stars and one moon.",
+   "k": "five-yellow-stars-and-one-moon-d1a6f",
+   "t": [
+    "5*star_s",
+    "moon"
+   ],
+   "o": [
+    "3*star_s",
+    "sun"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Поход по карте",
+  "say": [
+   "Go over the bridge!",
+   "I’d like an apple, please.",
+   "Look! A star!"
+  ],
+  "do": "Нарисуйте карту квартиры и спрячьте в конце перекус."
+ }
+}
