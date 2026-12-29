@@ -1,0 +1,665 @@
+{
+ "n": 9,
+ "title": "Карта путешественника",
+ "bg": "road",
+ "adv": false,
+ "world": 2,
+ "words": [
+  "tree",
+  "river",
+  "mountain",
+  "forest",
+  "sun",
+  "moon",
+  "star",
+  "flower",
+  "cloud",
+  "rain"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "We are going on a long trip!",
+     "k": "we-are-going-on-a-long-trip-33cc8",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "What can you see?",
+     "k": "what-can-you-see-6637e",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "tree",
+    "river",
+    "mountain",
+    "forest",
+    "sun"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I can see a forest.",
+     "k": "i-can-see-a-forest-722de",
+     "w": "forest",
+     "t": [
+      "forest"
+     ],
+     "o": [
+      "flower_w",
+      "star_s",
+      "river"
+     ]
+    },
+    {
+     "s": "I can see a mountain.",
+     "k": "i-can-see-a-mountain-733d7",
+     "w": "mountain",
+     "t": [
+      "mountain"
+     ],
+     "o": [
+      "moon",
+      "cloud_s",
+      "tree"
+     ]
+    },
+    {
+     "s": "I can see a river.",
+     "k": "i-can-see-a-river-c2b23",
+     "w": "river",
+     "t": [
+      "river"
+     ],
+     "o": [
+      "sun",
+      "flower_w",
+      "forest"
+     ]
+    },
+    {
+     "s": "I can see a tree.",
+     "k": "i-can-see-a-tree-847a6",
+     "w": "tree",
+     "t": [
+      "tree"
+     ],
+     "o": [
+      "forest",
+      "cloud_s",
+      "river"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "moon",
+    "star",
+    "flower",
+    "cloud",
+    "rain"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "I can see a star.",
+     "k": "i-can-see-a-star-a810f",
+     "w": "star",
+     "t": [
+      "star_s"
+     ],
+     "o": [
+      "river",
+      "mountain",
+      "moon"
+     ]
+    },
+    {
+     "s": "I can see a cloud.",
+     "k": "i-can-see-a-cloud-b0859",
+     "w": "cloud",
+     "t": [
+      "cloud_s"
+     ],
+     "o": [
+      "river",
+      "mountain",
+      "rain"
+     ]
+    },
+    {
+     "s": "I can see the rain.",
+     "k": "i-can-see-the-rain-5aa97",
+     "w": "rain",
+     "t": [
+      "rain"
+     ],
+     "o": [
+      "sun",
+      "cloud_s",
+      "mountain"
+     ]
+    },
+    {
+     "s": "I can see a flower.",
+     "k": "i-can-see-a-flower-cf29e",
+     "w": "flower",
+     "t": [
+      "flower_w"
+     ],
+     "o": [
+      "sun",
+      "moon",
+      "mountain"
+     ]
+    },
+    {
+     "s": "I can see the moon.",
+     "k": "i-can-see-the-moon-e3b95",
+     "w": "moon",
+     "t": [
+      "moon"
+     ],
+     "o": [
+      "cloud_s",
+      "forest",
+      "river"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "one",
+      "p": "#1"
+     },
+     {
+      "w": "two",
+      "p": "#2"
+     },
+     {
+      "w": "three",
+      "p": "#3"
+     },
+     {
+      "w": "four",
+      "p": "#4"
+     }
+    ],
+    [
+     {
+      "w": "trees",
+      "p": "tree"
+     },
+     {
+      "w": "flowers",
+      "p": "flower_w"
+     },
+     {
+      "w": "stars",
+      "p": "star_s"
+     },
+     {
+      "w": "clouds",
+      "p": "cloud_s"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "I can see one tree.",
+     "k": "i-can-see-one-tree-be1e4",
+     "p": "1*tree"
+    },
+    "0-1": {
+     "s": "I can see one flower.",
+     "k": "i-can-see-one-flower-0e55c",
+     "p": "1*flower_w"
+    },
+    "0-2": {
+     "s": "I can see one star.",
+     "k": "i-can-see-one-star-ab579",
+     "p": "1*star_s"
+    },
+    "0-3": {
+     "s": "I can see one cloud.",
+     "k": "i-can-see-one-cloud-5e0ab",
+     "p": "1*cloud_s"
+    },
+    "1-0": {
+     "s": "I can see two trees.",
+     "k": "i-can-see-two-trees-cf877",
+     "p": "2*tree"
+    },
+    "1-1": {
+     "s": "I can see two flowers.",
+     "k": "i-can-see-two-flowers-48592",
+     "p": "2*flower_w"
+    },
+    "1-2": {
+     "s": "I can see two stars.",
+     "k": "i-can-see-two-stars-50fc0",
+     "p": "2*star_s"
+    },
+    "1-3": {
+     "s": "I can see two clouds.",
+     "k": "i-can-see-two-clouds-e7cd1",
+     "p": "2*cloud_s"
+    },
+    "2-0": {
+     "s": "I can see three trees.",
+     "k": "i-can-see-three-trees-cf378",
+     "p": "3*tree"
+    },
+    "2-1": {
+     "s": "I can see three flowers.",
+     "k": "i-can-see-three-flowers-4834c",
+     "p": "3*flower_w"
+    },
+    "2-2": {
+     "s": "I can see three stars.",
+     "k": "i-can-see-three-stars-81afa",
+     "p": "3*star_s"
+    },
+    "2-3": {
+     "s": "I can see three clouds.",
+     "k": "i-can-see-three-clouds-cfe53",
+     "p": "3*cloud_s"
+    },
+    "3-0": {
+     "s": "I can see four trees.",
+     "k": "i-can-see-four-trees-29dd5",
+     "p": "4*tree"
+    },
+    "3-1": {
+     "s": "I can see four flowers.",
+     "k": "i-can-see-four-flowers-2f575",
+     "p": "4*flower_w"
+    },
+    "3-2": {
+     "s": "I can see four stars.",
+     "k": "i-can-see-four-stars-375db",
+     "p": "4*star_s"
+    },
+    "3-3": {
+     "s": "I can see four clouds.",
+     "k": "i-can-see-four-clouds-c9597",
+     "p": "4*cloud_s"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "I can see a river and a mountain.",
+     "k": "i-can-see-a-river-and-a-mountain-ced30",
+     "t": [
+      "river",
+      "mountain"
+     ],
+     "o": [
+      "forest",
+      "tree"
+     ]
+    },
+    {
+     "s": "I can see two trees and a big sun.",
+     "k": "i-can-see-two-trees-and-a-big-sun-f057f",
+     "t": [
+      "2*tree",
+      "sun"
+     ],
+     "o": [
+      "3*tree",
+      "moon"
+     ]
+    },
+    {
+     "s": "It’s night. I can see the moon and five stars.",
+     "k": "its-night-i-can-see-the-moon-and-five-st-4dc18",
+     "t": [
+      "moon",
+      "5*star_s"
+     ],
+     "o": [
+      "sun",
+      "3*star_s"
+     ]
+    },
+    {
+     "s": "There are three red flowers.",
+     "k": "there-are-three-red-flowers-79b1b",
+     "t": [
+      "3*red:flower"
+     ],
+     "o": [
+      "2*red:flower",
+      "3*yellow:flower",
+      "4*red:flower"
+     ]
+    },
+    {
+     "s": "No sun today. Look at the rain!",
+     "k": "no-sun-today-look-at-the-rain-a776f",
+     "t": [
+      "rain"
+     ],
+     "o": [
+      "sun",
+      "cloud_s",
+      "river"
+     ]
+    },
+    {
+     "s": "Can you see the bird on the tree?",
+     "k": "can-you-see-the-bird-on-the-tree-fca10",
+     "t": [
+      "bird@on:tree"
+     ],
+     "o": [
+      "bird@next:tree",
+      "owl@on:tree",
+      "cat@on:tree"
+     ]
+    },
+    {
+     "s": "One white cloud and one blue flower.",
+     "k": "one-white-cloud-and-one-blue-flower-2123a",
+     "t": [
+      "cloud_s",
+      "blue:flower"
+     ],
+     "o": [
+      "rain",
+      "pink:flower"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "I can see a forest.",
+     "k": "i-can-see-a-forest-722de",
+     "p": "forest",
+     "a": true
+    },
+    {
+     "s": "I can see the moon.",
+     "k": "i-can-see-the-moon-e3b95",
+     "p": "sun",
+     "a": false
+    },
+    {
+     "s": "The flower is purple.",
+     "k": "the-flower-is-purple-2a89d",
+     "p": "purple:flower",
+     "a": true
+    },
+    {
+     "s": "I can see four trees.",
+     "k": "i-can-see-four-trees-29dd5",
+     "p": "2*tree",
+     "a": false
+    },
+    {
+     "s": "I can see a river.",
+     "k": "i-can-see-a-river-c2b23",
+     "p": "river",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "sun",
+     "k": null,
+     "w": "sun",
+     "t": [
+      "sun"
+     ],
+     "o": [
+      "cloud_s",
+      "rain",
+      "mountain"
+     ]
+    },
+    {
+     "s": "tree",
+     "k": null,
+     "w": "tree",
+     "t": [
+      "tree"
+     ],
+     "o": [
+      "sun",
+      "moon",
+      "cloud_s"
+     ]
+    },
+    {
+     "s": "river",
+     "k": null,
+     "w": "river",
+     "t": [
+      "river"
+     ],
+     "o": [
+      "rain",
+      "mountain",
+      "forest"
+     ]
+    },
+    {
+     "s": "star",
+     "k": null,
+     "w": "star",
+     "t": [
+      "star_s"
+     ],
+     "o": [
+      "cloud_s",
+      "mountain",
+      "sun"
+     ]
+    },
+    {
+     "s": "moon",
+     "k": null,
+     "w": "moon",
+     "t": [
+      "moon"
+     ],
+     "o": [
+      "flower_w",
+      "rain",
+      "forest"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "moon",
+    "star"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Первая ночь в пути",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Look at the big mountain!",
+     "k": "look-at-the-big-mountain-91e37",
+     "cast": [
+      "mountain"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "First we go to the river.",
+     "k": "first-we-go-to-the-river-6c947",
+     "cast": [
+      "river"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Then we go to the forest.",
+     "k": "then-we-go-to-the-forest-117d7",
+     "cast": [
+      "forest"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Oh no! Look at the black cloud!",
+     "k": "oh-no-look-at-the-black-cloud-7d4b9",
+     "cast": [
+      "rain"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Sit under the tree, Owl!",
+     "k": "sit-under-the-tree-owl-2a4ca",
+     "cast": [
+      "owl@under:tree"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "The rain stops. I can see the moon.",
+     "k": "the-rain-stops-i-can-see-the-moon-77001",
+     "cast": [
+      "moon"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "And stars! One, two, three... Good night!",
+     "k": "and-stars-one-two-three-good-night-565c1",
+     "cast": [
+      "3*star_s"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Where is Owl?",
+     "k": "where-is-owl-6ad40",
+     "t": [
+      "owl@under:tree"
+     ],
+     "o": [
+      "owl@on:tree",
+      "owl@on:box"
+     ]
+    },
+    {
+     "s": "First the river, then the forest.",
+     "k": "first-the-river-then-the-forest-c05da",
+     "t": [
+      "river",
+      "forest"
+     ],
+     "o": [
+      "mountain",
+      "sun"
+     ],
+     "order": true
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "I can see a river and a mountain.",
+   "k": "i-can-see-a-river-and-a-mountain-ced30",
+   "t": [
+    "river",
+    "mountain"
+   ],
+   "o": [
+    "forest",
+    "tree"
+   ]
+  },
+  {
+   "s": "I can see two trees and a big sun.",
+   "k": "i-can-see-two-trees-and-a-big-sun-f057f",
+   "t": [
+    "2*tree",
+    "sun"
+   ],
+   "o": [
+    "3*tree",
+    "moon"
+   ]
+  },
+  {
+   "s": "It’s night. I can see the moon and five stars.",
+   "k": "its-night-i-can-see-the-moon-and-five-st-4dc18",
+   "t": [
+    "moon",
+    "5*star_s"
+   ],
+   "o": [
+    "sun",
+    "3*star_s"
+   ]
+  },
+  {
+   "s": "There are three red flowers.",
+   "k": "there-are-three-red-flowers-79b1b",
+   "t": [
+    "3*red:flower"
+   ],
+   "o": [
+    "2*red:flower",
+    "3*yellow:flower",
+    "4*red:flower"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Горы из подушек",
+  "say": [
+   "I can see a mountain!",
+   "Look at the river!",
+   "What can you see?"
+  ],
+  "do": "Из подушек и одеял постройте гору, реку и лес. Идите и называйте, что видите."
+ }
+}
