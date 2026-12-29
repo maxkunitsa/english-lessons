@@ -1,0 +1,725 @@
+{
+ "n": 6,
+ "title": "Звёзды по счёту",
+ "bg": "school",
+ "adv": false,
+ "world": 1,
+ "words": [
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine",
+  "ten"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "How many stars can you see?",
+     "k": "how-many-stars-can-you-see-597e3",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Let’s count!",
+     "k": "lets-count-6bf1d",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "one",
+    "two",
+    "three",
+    "four",
+    "five"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Show me five.",
+     "k": "show-me-five-53f9a",
+     "w": "five",
+     "t": [
+      "#5"
+     ],
+     "o": [
+      "#9",
+      "#8",
+      "#3"
+     ]
+    },
+    {
+     "s": "Show me one.",
+     "k": "show-me-one-4bebb",
+     "w": "one",
+     "t": [
+      "#1"
+     ],
+     "o": [
+      "#6",
+      "#9",
+      "#8"
+     ]
+    },
+    {
+     "s": "Show me two.",
+     "k": "show-me-two-c0cc5",
+     "w": "two",
+     "t": [
+      "#2"
+     ],
+     "o": [
+      "#4",
+      "#8",
+      "#3"
+     ]
+    },
+    {
+     "s": "Show me three.",
+     "k": "show-me-three-db623",
+     "w": "three",
+     "t": [
+      "#3"
+     ],
+     "o": [
+      "#10",
+      "#2",
+      "#6"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Show me six.",
+     "k": "show-me-six-c8824",
+     "w": "six",
+     "t": [
+      "#6"
+     ],
+     "o": [
+      "#10",
+      "#2",
+      "#3"
+     ]
+    },
+    {
+     "s": "Show me ten.",
+     "k": "show-me-ten-ae62f",
+     "w": "ten",
+     "t": [
+      "#10"
+     ],
+     "o": [
+      "#2",
+      "#6",
+      "#9"
+     ]
+    },
+    {
+     "s": "Show me eight.",
+     "k": "show-me-eight-b3fbe",
+     "w": "eight",
+     "t": [
+      "#8"
+     ],
+     "o": [
+      "#7",
+      "#1",
+      "#9"
+     ]
+    },
+    {
+     "s": "Show me nine.",
+     "k": "show-me-nine-ce3de",
+     "w": "nine",
+     "t": [
+      "#9"
+     ],
+     "o": [
+      "#2",
+      "#10",
+      "#8"
+     ]
+    },
+    {
+     "s": "Show me seven.",
+     "k": "show-me-seven-9bee3",
+     "w": "seven",
+     "t": [
+      "#7"
+     ],
+     "o": [
+      "#10",
+      "#4",
+      "#2"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "Two",
+      "p": "#2"
+     },
+     {
+      "w": "Three",
+      "p": "#3"
+     },
+     {
+      "w": "Four",
+      "p": "#4"
+     },
+     {
+      "w": "Five",
+      "p": "#5"
+     }
+    ],
+    [
+     {
+      "w": "cats",
+      "p": "cat"
+     },
+     {
+      "w": "owls",
+      "p": "owl"
+     },
+     {
+      "w": "stars",
+      "p": "star_s"
+     },
+     {
+      "w": "apples",
+      "p": "apple"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "Two cats, please.",
+     "k": "two-cats-please-e0bb4",
+     "p": "2*cat"
+    },
+    "0-1": {
+     "s": "Two owls, please.",
+     "k": "two-owls-please-e8678",
+     "p": "2*owl"
+    },
+    "0-2": {
+     "s": "Two stars, please.",
+     "k": "two-stars-please-a078c",
+     "p": "2*star_s"
+    },
+    "0-3": {
+     "s": "Two apples, please.",
+     "k": "two-apples-please-e3f47",
+     "p": "2*apple"
+    },
+    "1-0": {
+     "s": "Three cats, please.",
+     "k": "three-cats-please-84957",
+     "p": "3*cat"
+    },
+    "1-1": {
+     "s": "Three owls, please.",
+     "k": "three-owls-please-2a413",
+     "p": "3*owl"
+    },
+    "1-2": {
+     "s": "Three stars, please.",
+     "k": "three-stars-please-21772",
+     "p": "3*star_s"
+    },
+    "1-3": {
+     "s": "Three apples, please.",
+     "k": "three-apples-please-1e17c",
+     "p": "3*apple"
+    },
+    "2-0": {
+     "s": "Four cats, please.",
+     "k": "four-cats-please-e5f1b",
+     "p": "4*cat"
+    },
+    "2-1": {
+     "s": "Four owls, please.",
+     "k": "four-owls-please-88110",
+     "p": "4*owl"
+    },
+    "2-2": {
+     "s": "Four stars, please.",
+     "k": "four-stars-please-cf17e",
+     "p": "4*star_s"
+    },
+    "2-3": {
+     "s": "Four apples, please.",
+     "k": "four-apples-please-7cf97",
+     "p": "4*apple"
+    },
+    "3-0": {
+     "s": "Five cats, please.",
+     "k": "five-cats-please-a8950",
+     "p": "5*cat"
+    },
+    "3-1": {
+     "s": "Five owls, please.",
+     "k": "five-owls-please-9c80c",
+     "p": "5*owl"
+    },
+    "3-2": {
+     "s": "Five stars, please.",
+     "k": "five-stars-please-e9d7c",
+     "p": "5*star_s"
+    },
+    "3-3": {
+     "s": "Five apples, please.",
+     "k": "five-apples-please-c11bc",
+     "p": "5*apple"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "Three stars, please.",
+     "k": "three-stars-please-21772",
+     "t": [
+      "3*star_s"
+     ],
+     "o": [
+      "2*star_s",
+      "4*star_s",
+      "3*moon"
+     ]
+    },
+    {
+     "s": "Five red apples.",
+     "k": "five-red-apples-382ae",
+     "t": [
+      "5*apple"
+     ],
+     "o": [
+      "4*apple",
+      "6*apple",
+      "5*banana"
+     ]
+    },
+    {
+     "s": "Two cats and four fish.",
+     "k": "two-cats-and-four-fish-f8b98",
+     "t": [
+      "2*cat",
+      "4*fish"
+     ],
+     "o": [
+      "4*cat",
+      "2*fish"
+     ]
+    },
+    {
+     "s": "How many frogs? Six frogs!",
+     "k": "how-many-frogs-six-frogs-1ba06",
+     "t": [
+      "6*frog"
+     ],
+     "o": [
+      "5*frog",
+      "7*frog",
+      "6*bird"
+     ]
+    },
+    {
+     "s": "Eight blue balloons, please.",
+     "k": "eight-blue-balloons-please-47cc6",
+     "t": [
+      "8*blue:balloon"
+     ],
+     "o": [
+      "6*blue:balloon",
+      "8*red:balloon",
+      "9*blue:balloon"
+     ]
+    },
+    {
+     "s": "One big dog and three little dogs.",
+     "k": "one-big-dog-and-three-little-dogs-661f8",
+     "t": [
+      "1*big.dog",
+      "3*small.dog"
+     ],
+     "o": [
+      "2*big.dog",
+      "4*small.dog"
+     ]
+    },
+    {
+     "s": "Seven, eight, nine! What’s next?",
+     "k": "seven-eight-nine-whats-next-c4033",
+     "t": [
+      "#10"
+     ],
+     "o": [
+      "#6",
+      "#7",
+      "#5"
+     ]
+    },
+    {
+     "s": "Two and three make...",
+     "k": "two-and-three-make-cd09b",
+     "t": [
+      "#5"
+     ],
+     "o": [
+      "#4",
+      "#6",
+      "#1"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "One, two, three!",
+     "k": "one-two-three-655a7",
+     "t": [
+      "#1",
+      "#2",
+      "#3"
+     ],
+     "o": [
+      "#4",
+      "#5"
+     ]
+    },
+    {
+     "s": "Six, eight, ten!",
+     "k": "six-eight-ten-17c5a",
+     "t": [
+      "#6",
+      "#8",
+      "#10"
+     ],
+     "o": [
+      "#7",
+      "#9"
+     ]
+    },
+    {
+     "s": "Five, four, three!",
+     "k": "five-four-three-b5efa",
+     "t": [
+      "#5",
+      "#4",
+      "#3"
+     ],
+     "o": [
+      "#2",
+      "#6"
+     ]
+    },
+    {
+     "s": "Seven, nine, two!",
+     "k": "seven-nine-two-1225f",
+     "t": [
+      "#7",
+      "#9",
+      "#2"
+     ],
+     "o": [
+      "#1",
+      "#8"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "Four horses.",
+     "k": "four-horses-bdb6c",
+     "p": "4*horse",
+     "a": true
+    },
+    {
+     "s": "Six stars.",
+     "k": "six-stars-f6307",
+     "p": "5*star_s",
+     "a": false
+    },
+    {
+     "s": "Two unicorns.",
+     "k": "two-unicorns-96076",
+     "p": "2*unicorn",
+     "a": true
+    },
+    {
+     "s": "Nine apples.",
+     "k": "nine-apples-9c2c3",
+     "p": "7*apple",
+     "a": false
+    },
+    {
+     "s": "Three pink bows.",
+     "k": "three-pink-bows-edfdf",
+     "p": "3*pink:bow",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "nine",
+     "k": null,
+     "w": "nine",
+     "t": [
+      "#9"
+     ],
+     "o": [
+      "#3",
+      "#7",
+      "#10"
+     ]
+    },
+    {
+     "s": "seven",
+     "k": null,
+     "w": "seven",
+     "t": [
+      "#7"
+     ],
+     "o": [
+      "#3",
+      "#1",
+      "#9"
+     ]
+    },
+    {
+     "s": "five",
+     "k": null,
+     "w": "five",
+     "t": [
+      "#5"
+     ],
+     "o": [
+      "#7",
+      "#2",
+      "#6"
+     ]
+    },
+    {
+     "s": "two",
+     "k": null,
+     "w": "two",
+     "t": [
+      "#2"
+     ],
+     "o": [
+      "#8",
+      "#5",
+      "#4"
+     ]
+    },
+    {
+     "s": "six",
+     "k": null,
+     "w": "six",
+     "t": [
+      "#6"
+     ],
+     "o": [
+      "#1",
+      "#9",
+      "#8"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "three",
+    "six"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Десять фонариков",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "I need ten lanterns.",
+     "k": "i-need-ten-lanterns-bb2dc",
+     "cast": [
+      "lantern_on"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Here are four lanterns.",
+     "k": "here-are-four-lanterns-74c02",
+     "cast": [
+      "4*lantern_on"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Thank you! And three more.",
+     "k": "thank-you-and-three-more-12210",
+     "cast": [
+      "3*lantern_on"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Four and three make seven.",
+     "k": "four-and-three-make-seven-3c4e3",
+     "cast": [
+      "7*lantern_on"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I need three more, please!",
+     "k": "i-need-three-more-please-43fba",
+     "cast": [
+      "lumi_please"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "One, two, three. Now you have ten!",
+     "k": "one-two-three-now-you-have-ten-23752",
+     "cast": [
+      "10*lantern_on"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "How many lanterns now?",
+     "k": "how-many-lanterns-now-7fdef",
+     "t": [
+      "10*lantern_on"
+     ],
+     "o": [
+      "7*lantern_on",
+      "4*lantern_on"
+     ]
+    },
+    {
+     "s": "Four and three make...",
+     "k": "four-and-three-make-55dbf",
+     "t": [
+      "#7"
+     ],
+     "o": [
+      "#8",
+      "#6",
+      "#10"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "Three stars, please.",
+   "k": "three-stars-please-21772",
+   "t": [
+    "3*star_s"
+   ],
+   "o": [
+    "2*star_s",
+    "4*star_s",
+    "3*moon"
+   ]
+  },
+  {
+   "s": "Five red apples.",
+   "k": "five-red-apples-382ae",
+   "t": [
+    "5*apple"
+   ],
+   "o": [
+    "4*apple",
+    "6*apple",
+    "5*banana"
+   ]
+  },
+  {
+   "s": "Two cats and four fish.",
+   "k": "two-cats-and-four-fish-f8b98",
+   "t": [
+    "2*cat",
+    "4*fish"
+   ],
+   "o": [
+    "4*cat",
+    "2*fish"
+   ]
+  },
+  {
+   "s": "How many frogs? Six frogs!",
+   "k": "how-many-frogs-six-frogs-1ba06",
+   "t": [
+    "6*frog"
+   ],
+   "o": [
+    "5*frog",
+    "7*frog",
+    "6*bird"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Сколько прыжков",
+  "say": [
+   "How many?",
+   "Three!",
+   "Jump four times!"
+  ],
+  "do": "Называйте число, дочка прыгает или нажимает столько клавиш пианино. Потом наоборот."
+ }
+}
