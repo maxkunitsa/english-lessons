@@ -1,0 +1,499 @@
+{
+ "n": 8,
+ "title": "Приключение: экзамен волшебника",
+ "bg": "school",
+ "adv": true,
+ "world": 1,
+ "words": [],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Today is the big magic test!",
+     "k": "today-is-the-big-magic-test-5f28d",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Are you ready? I’m ready!",
+     "k": "are-you-ready-im-ready-6f8a3",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 16
+  },
+  {
+   "type": "story",
+   "title": "Три задания",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "Hello, Lumi! Sit down, please.",
+     "k": "hello-lumi-sit-down-please-67425",
+     "cast": [
+      "owl",
+      "lumi_sit"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "I have a book, a pen and a ruler.",
+     "k": "i-have-a-book-a-pen-and-a-ruler-90777",
+     "cast": [
+      "blue:book",
+      "purple:pen",
+      "ruler"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Good! Show me five stars.",
+     "k": "good-show-me-five-stars-30621",
+     "cast": [
+      "5*star_s"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "One, two, three, four, five!",
+     "k": "one-two-three-four-five-93785",
+     "cast": [
+      "5*star_s"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Now jump and turn around!",
+     "k": "now-jump-and-turn-around-29998",
+     "cast": [
+      "lumi_jump",
+      "lumi_turn"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "How many stars?",
+     "k": "how-many-stars-89467",
+     "t": [
+      "5*star_s"
+     ],
+     "o": [
+      "4*star_s",
+      "6*star_s"
+     ]
+    },
+    {
+     "s": "What does Lumi have?",
+     "k": "what-does-lumi-have-7dc2d",
+     "t": [
+      "blue:book",
+      "ruler",
+      "purple:pen"
+     ],
+     "o": [
+      "scissors",
+      "paper"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "Can I have two red books and one pencil?",
+     "k": "can-i-have-two-red-books-and-one-pencil-4e5ea",
+     "t": [
+      "2*red:book",
+      "1*yellow:pencil"
+     ],
+     "o": [
+      "1*red:book",
+      "2*yellow:pencil"
+     ]
+    },
+    {
+     "s": "My teacher has a big yellow bag.",
+     "k": "my-teacher-has-a-big-yellow-bag-05c80",
+     "t": [
+      "big.yellow:bag"
+     ],
+     "o": [
+      "small.yellow:bag",
+      "big.green:bag"
+     ]
+    },
+    {
+     "s": "Don’t clap. Listen!",
+     "k": "dont-clap-listen-2dc11",
+     "t": [
+      "lumi_listen"
+     ],
+     "o": [
+      "lumi_clap",
+      "lumi_look",
+      "lumi_stop"
+     ]
+    },
+    {
+     "s": "Eight blue pens, please.",
+     "k": "eight-blue-pens-please-87c5d",
+     "t": [
+      "8*blue:pen"
+     ],
+     "o": [
+      "7*blue:pen",
+      "8*red:pen"
+     ]
+    },
+    {
+     "s": "The little pink book is for my friend.",
+     "k": "the-little-pink-book-is-for-my-friend-39f53",
+     "t": [
+      "small.pink:book"
+     ],
+     "o": [
+      "big.pink:book",
+      "small.purple:book"
+     ]
+    },
+    {
+     "s": "Seven, eight, nine... What’s next?",
+     "k": "seven-eight-nine-whats-next-9abd3",
+     "t": [
+      "#10"
+     ],
+     "o": [
+      "#7",
+      "#6",
+      "#1"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "Two",
+      "p": "#2"
+     },
+     {
+      "w": "Three",
+      "p": "#3"
+     },
+     {
+      "w": "Five",
+      "p": "#5"
+     }
+    ],
+    [
+     {
+      "w": "red",
+      "p": "red:yarn"
+     },
+     {
+      "w": "green",
+      "p": "green:yarn"
+     }
+    ],
+    [
+     {
+      "w": "books",
+      "p": "book_w"
+     },
+     {
+      "w": "bags",
+      "p": "bag_w"
+     },
+     {
+      "w": "pencils",
+      "p": "pencil_w"
+     }
+    ]
+   ],
+   "out": {
+    "0-0-0": {
+     "s": "Two red books, please.",
+     "k": "two-red-books-please-52688",
+     "p": "2*red:book"
+    },
+    "0-0-1": {
+     "s": "Two red bags, please.",
+     "k": "two-red-bags-please-7d06e",
+     "p": "2*red:bag"
+    },
+    "0-0-2": {
+     "s": "Two red pencils, please.",
+     "k": "two-red-pencils-please-6f7aa",
+     "p": "2*red:pencil"
+    },
+    "0-1-0": {
+     "s": "Two green books, please.",
+     "k": "two-green-books-please-5fd74",
+     "p": "2*green:book"
+    },
+    "0-1-1": {
+     "s": "Two green bags, please.",
+     "k": "two-green-bags-please-018a4",
+     "p": "2*green:bag"
+    },
+    "0-1-2": {
+     "s": "Two green pencils, please.",
+     "k": "two-green-pencils-please-0fc51",
+     "p": "2*green:pencil"
+    },
+    "1-0-0": {
+     "s": "Three red books, please.",
+     "k": "three-red-books-please-df2e2",
+     "p": "3*red:book"
+    },
+    "1-0-1": {
+     "s": "Three red bags, please.",
+     "k": "three-red-bags-please-7a312",
+     "p": "3*red:bag"
+    },
+    "1-0-2": {
+     "s": "Three red pencils, please.",
+     "k": "three-red-pencils-please-1e9e7",
+     "p": "3*red:pencil"
+    },
+    "1-1-0": {
+     "s": "Three green books, please.",
+     "k": "three-green-books-please-7273c",
+     "p": "3*green:book"
+    },
+    "1-1-1": {
+     "s": "Three green bags, please.",
+     "k": "three-green-bags-please-930ea",
+     "p": "3*green:bag"
+    },
+    "1-1-2": {
+     "s": "Three green pencils, please.",
+     "k": "three-green-pencils-please-39065",
+     "p": "3*green:pencil"
+    },
+    "2-0-0": {
+     "s": "Five red books, please.",
+     "k": "five-red-books-please-903cf",
+     "p": "5*red:book"
+    },
+    "2-0-1": {
+     "s": "Five red bags, please.",
+     "k": "five-red-bags-please-a6e4a",
+     "p": "5*red:bag"
+    },
+    "2-0-2": {
+     "s": "Five red pencils, please.",
+     "k": "five-red-pencils-please-59025",
+     "p": "5*red:pencil"
+    },
+    "2-1-0": {
+     "s": "Five green books, please.",
+     "k": "five-green-books-please-d1b97",
+     "p": "5*green:book"
+    },
+    "2-1-1": {
+     "s": "Five green bags, please.",
+     "k": "five-green-bags-please-7125c",
+     "p": "5*green:bag"
+    },
+    "2-1-2": {
+     "s": "Five green pencils, please.",
+     "k": "five-green-pencils-please-eaa0a",
+     "p": "5*green:pencil"
+    }
+   }
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "Stand up, clap and sit down.",
+     "k": "stand-up-clap-and-sit-down-4c319",
+     "t": [
+      "lumi_stand",
+      "lumi_clap",
+      "lumi_sit"
+     ],
+     "o": [
+      "lumi_jump",
+      "lumi_look"
+     ]
+    },
+    {
+     "s": "First touch the star, then wave.",
+     "k": "first-touch-the-star-then-wave-f8275",
+     "t": [
+      "lumi_touch",
+      "lumi_hello"
+     ],
+     "o": [
+      "lumi_turn",
+      "lumi_stop"
+     ]
+    },
+    {
+     "s": "Ten, nine, eight!",
+     "k": "ten-nine-eight-2efb7",
+     "t": [
+      "#10",
+      "#9",
+      "#8"
+     ],
+     "o": [
+      "#7",
+      "#6"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "Lumi has four books.",
+     "k": "lumi-has-four-books-30ca1",
+     "p": "4*blue:book",
+     "a": true
+    },
+    {
+     "s": "Stop!",
+     "k": "stop-fda88",
+     "p": "lumi_stop",
+     "a": true
+    },
+    {
+     "s": "Two green pencils.",
+     "k": "two-green-pencils-3201b",
+     "p": "2*orange:pencil",
+     "a": false
+    },
+    {
+     "s": "Lumi is turning around.",
+     "k": "lumi-is-turning-around-f04ef",
+     "p": "lumi_turn",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Звезда волшебника",
+   "frames": [
+    {
+     "who": "owl",
+     "s": "Very good, Lumi!",
+     "k": "very-good-lumi-85db5",
+     "cast": [
+      "owl"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Is my test OK?",
+     "k": "is-my-test-ok-c7bb2",
+     "cast": [
+      "lumi_please"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Yes! Ten stars for you!",
+     "k": "yes-ten-stars-for-you-9e39d",
+     "cast": [
+      "10*star_s"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Thank you, teacher! Thank you, friend!",
+     "k": "thank-you-teacher-thank-you-friend-148ab",
+     "cast": [
+      "lumi_thanks"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "How many stars for Lumi?",
+     "k": "how-many-stars-for-lumi-b9943",
+     "t": [
+      "10*star_s"
+     ],
+     "o": [
+      "8*star_s",
+      "6*star_s"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "Can I have two red books and one pencil?",
+   "k": "can-i-have-two-red-books-and-one-pencil-4e5ea",
+   "t": [
+    "2*red:book",
+    "1*yellow:pencil"
+   ],
+   "o": [
+    "1*red:book",
+    "2*yellow:pencil"
+   ]
+  },
+  {
+   "s": "My teacher has a big yellow bag.",
+   "k": "my-teacher-has-a-big-yellow-bag-05c80",
+   "t": [
+    "big.yellow:bag"
+   ],
+   "o": [
+    "small.yellow:bag",
+    "big.green:bag"
+   ]
+  },
+  {
+   "s": "Don’t clap. Listen!",
+   "k": "dont-clap-listen-2dc11",
+   "t": [
+    "lumi_listen"
+   ],
+   "o": [
+    "lumi_clap",
+    "lumi_look",
+    "lumi_stop"
+   ]
+  },
+  {
+   "s": "Eight blue pens, please.",
+   "k": "eight-blue-pens-please-87c5d",
+   "t": [
+    "8*blue:pen"
+   ],
+   "o": [
+    "7*blue:pen",
+    "8*red:pen"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Полоса волшебника",
+  "say": [
+   "Jump three times!",
+   "Touch the book!",
+   "Well done!"
+  ],
+  "do": "Придумайте цепочку из двух-трёх команд. Потом экзамен сдаёте вы."
+ }
+}
