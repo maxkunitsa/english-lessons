@@ -1,0 +1,688 @@
+{
+ "n": 5,
+ "title": "Волшебные команды",
+ "bg": "school",
+ "adv": false,
+ "world": 1,
+ "words": [
+  "stand_up",
+  "sit_down",
+  "jump",
+  "turn_around",
+  "stop",
+  "clap",
+  "look",
+  "listen",
+  "wave",
+  "touch"
+ ],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Welcome to magic school!",
+     "k": "welcome-to-magic-school-85b1d",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "I do what you say!",
+     "k": "i-do-what-you-say-9fa6d",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 12
+  },
+  {
+   "type": "meet",
+   "words": [
+    "stand_up",
+    "sit_down",
+    "jump",
+    "turn_around",
+    "stop"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Stop, please!",
+     "k": "stop-please-576c8",
+     "w": "stop",
+     "t": [
+      "lumi_stop"
+     ],
+     "o": [
+      "lumi_clap",
+      "lumi_jump",
+      "lumi_look"
+     ]
+    },
+    {
+     "s": "Jump, Lumi!",
+     "k": "jump-lumi-b6996",
+     "w": "jump",
+     "t": [
+      "lumi_jump"
+     ],
+     "o": [
+      "lumi_touch",
+      "lumi_clap",
+      "lumi_turn"
+     ]
+    },
+    {
+     "s": "Turn around, Lumi!",
+     "k": "turn-around-lumi-c667b",
+     "w": "turn_around",
+     "t": [
+      "lumi_turn"
+     ],
+     "o": [
+      "lumi_clap",
+      "lumi_look",
+      "lumi_touch"
+     ]
+    },
+    {
+     "s": "Sit down, please!",
+     "k": "sit-down-please-03170",
+     "w": "sit_down",
+     "t": [
+      "lumi_sit"
+     ],
+     "o": [
+      "lumi_look",
+      "lumi_touch",
+      "lumi_stop"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "meet",
+   "words": [
+    "clap",
+    "look",
+    "listen",
+    "wave",
+    "touch"
+   ]
+  },
+  {
+   "type": "pick",
+   "word": true,
+   "rounds": [
+    {
+     "s": "Look at that!",
+     "k": "look-at-that-4a17d",
+     "w": "look",
+     "t": [
+      "lumi_look"
+     ],
+     "o": [
+      "lumi_jump",
+      "lumi_stand",
+      "lumi_stop"
+     ]
+    },
+    {
+     "s": "Touch the star!",
+     "k": "touch-the-star-68880",
+     "w": "touch",
+     "t": [
+      "lumi_touch"
+     ],
+     "o": [
+      "lumi_turn",
+      "lumi_stop",
+      "lumi_hello"
+     ]
+    },
+    {
+     "s": "Wave to your friend!",
+     "k": "wave-to-your-friend-f7e3a",
+     "w": "wave",
+     "t": [
+      "lumi_hello"
+     ],
+     "o": [
+      "lumi_look",
+      "lumi_turn",
+      "lumi_sit"
+     ]
+    },
+    {
+     "s": "Listen, Lumi!",
+     "k": "listen-lumi-3012f",
+     "w": "listen",
+     "t": [
+      "lumi_listen"
+     ],
+     "o": [
+      "lumi_touch",
+      "lumi_look",
+      "lumi_stop"
+     ]
+    },
+    {
+     "s": "Clap your hands!",
+     "k": "clap-your-hands-a95f7",
+     "w": "clap",
+     "t": [
+      "lumi_clap"
+     ],
+     "o": [
+      "lumi_touch",
+      "lumi_hello",
+      "lumi_sit"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "Jump",
+      "p": "lumi_jump"
+     },
+     {
+      "w": "Clap",
+      "p": "lumi_clap"
+     },
+     {
+      "w": "Sit down",
+      "p": "lumi_sit"
+     },
+     {
+      "w": "Stand up",
+      "p": "lumi_stand"
+     }
+    ],
+    [
+     {
+      "w": "turn around",
+      "p": "lumi_turn"
+     },
+     {
+      "w": "wave",
+      "p": "lumi_hello"
+     },
+     {
+      "w": "listen",
+      "p": "lumi_listen"
+     },
+     {
+      "w": "stop",
+      "p": "lumi_stop"
+     }
+    ]
+   ],
+   "out": {
+    "0-0": {
+     "s": "Jump and turn around, Lumi!",
+     "k": "jump-and-turn-around-lumi-1f0a2",
+     "p": "lumi_jump+lumi_turn"
+    },
+    "0-1": {
+     "s": "Jump and wave, Lumi!",
+     "k": "jump-and-wave-lumi-9d67f",
+     "p": "lumi_jump+lumi_hello"
+    },
+    "0-2": {
+     "s": "Jump and listen, Lumi!",
+     "k": "jump-and-listen-lumi-b6826",
+     "p": "lumi_jump+lumi_listen"
+    },
+    "0-3": {
+     "s": "Jump and stop, Lumi!",
+     "k": "jump-and-stop-lumi-85569",
+     "p": "lumi_jump+lumi_stop"
+    },
+    "1-0": {
+     "s": "Clap and turn around, Lumi!",
+     "k": "clap-and-turn-around-lumi-640a0",
+     "p": "lumi_clap+lumi_turn"
+    },
+    "1-1": {
+     "s": "Clap and wave, Lumi!",
+     "k": "clap-and-wave-lumi-39f60",
+     "p": "lumi_clap+lumi_hello"
+    },
+    "1-2": {
+     "s": "Clap and listen, Lumi!",
+     "k": "clap-and-listen-lumi-73076",
+     "p": "lumi_clap+lumi_listen"
+    },
+    "1-3": {
+     "s": "Clap and stop, Lumi!",
+     "k": "clap-and-stop-lumi-f40ce",
+     "p": "lumi_clap+lumi_stop"
+    },
+    "2-0": {
+     "s": "Sit down and turn around, Lumi!",
+     "k": "sit-down-and-turn-around-lumi-02499",
+     "p": "lumi_sit+lumi_turn"
+    },
+    "2-1": {
+     "s": "Sit down and wave, Lumi!",
+     "k": "sit-down-and-wave-lumi-28935",
+     "p": "lumi_sit+lumi_hello"
+    },
+    "2-2": {
+     "s": "Sit down and listen, Lumi!",
+     "k": "sit-down-and-listen-lumi-947b5",
+     "p": "lumi_sit+lumi_listen"
+    },
+    "2-3": {
+     "s": "Sit down and stop, Lumi!",
+     "k": "sit-down-and-stop-lumi-94ce8",
+     "p": "lumi_sit+lumi_stop"
+    },
+    "3-0": {
+     "s": "Stand up and turn around, Lumi!",
+     "k": "stand-up-and-turn-around-lumi-e8f64",
+     "p": "lumi_stand+lumi_turn"
+    },
+    "3-1": {
+     "s": "Stand up and wave, Lumi!",
+     "k": "stand-up-and-wave-lumi-ade99",
+     "p": "lumi_stand+lumi_hello"
+    },
+    "3-2": {
+     "s": "Stand up and listen, Lumi!",
+     "k": "stand-up-and-listen-lumi-39678",
+     "p": "lumi_stand+lumi_listen"
+    },
+    "3-3": {
+     "s": "Stand up and stop, Lumi!",
+     "k": "stand-up-and-stop-lumi-6dcea",
+     "p": "lumi_stand+lumi_stop"
+    }
+   }
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "Please don’t jump. Sit down!",
+     "k": "please-dont-jump-sit-down-cd609",
+     "t": [
+      "lumi_sit"
+     ],
+     "o": [
+      "lumi_jump",
+      "lumi_clap",
+      "lumi_stand"
+     ]
+    },
+    {
+     "s": "Stop! Listen to the bird.",
+     "k": "stop-listen-to-the-bird-b7362",
+     "t": [
+      "lumi_listen"
+     ],
+     "o": [
+      "lumi_look",
+      "lumi_touch",
+      "lumi_hello"
+     ]
+    },
+    {
+     "s": "Clap your hands for the unicorn!",
+     "k": "clap-your-hands-for-the-unicorn-758f9",
+     "t": [
+      "lumi_clap"
+     ],
+     "o": [
+      "lumi_hello",
+      "lumi_jump",
+      "lumi_turn"
+     ]
+    },
+    {
+     "s": "Wave to the little mouse!",
+     "k": "wave-to-the-little-mouse-7e16b",
+     "t": [
+      "lumi_hello"
+     ],
+     "o": [
+      "lumi_touch",
+      "lumi_stop",
+      "lumi_clap"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "rounds": [
+    {
+     "s": "First jump, then clap.",
+     "k": "first-jump-then-clap-9c2f8",
+     "t": [
+      "lumi_jump",
+      "lumi_clap"
+     ],
+     "o": [
+      "lumi_sit",
+      "lumi_stop"
+     ]
+    },
+    {
+     "s": "First sit down, then listen.",
+     "k": "first-sit-down-then-listen-4b1bf",
+     "t": [
+      "lumi_sit",
+      "lumi_listen"
+     ],
+     "o": [
+      "lumi_stand",
+      "lumi_look"
+     ]
+    },
+    {
+     "s": "Stand up, turn around and wave.",
+     "k": "stand-up-turn-around-and-wave-c8641",
+     "t": [
+      "lumi_stand",
+      "lumi_turn",
+      "lumi_hello"
+     ],
+     "o": [
+      "lumi_sit",
+      "lumi_jump"
+     ]
+    },
+    {
+     "s": "Look, touch the star and stop!",
+     "k": "look-touch-the-star-and-stop-52018",
+     "t": [
+      "lumi_look",
+      "lumi_touch",
+      "lumi_stop"
+     ],
+     "o": [
+      "lumi_clap",
+      "lumi_listen"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "Lumi is jumping.",
+     "k": "lumi-is-jumping-945ab",
+     "p": "lumi_jump",
+     "a": true
+    },
+    {
+     "s": "Lumi is sitting.",
+     "k": "lumi-is-sitting-15a53",
+     "p": "lumi_stand",
+     "a": false
+    },
+    {
+     "s": "Lumi is listening.",
+     "k": "lumi-is-listening-9d0b3",
+     "p": "lumi_listen",
+     "a": true
+    },
+    {
+     "s": "Lumi is clapping.",
+     "k": "lumi-is-clapping-cf947",
+     "p": "lumi_look",
+     "a": false
+    },
+    {
+     "s": "Lumi touches the star.",
+     "k": "lumi-touches-the-star-5eaaf",
+     "p": "lumi_touch",
+     "a": true
+    }
+   ]
+  },
+  {
+   "type": "read",
+   "rounds": [
+    {
+     "s": "listen",
+     "k": null,
+     "w": "listen",
+     "t": [
+      "lumi_listen"
+     ],
+     "o": [
+      "lumi_stand",
+      "lumi_touch",
+      "lumi_clap"
+     ]
+    },
+    {
+     "s": "stand up",
+     "k": null,
+     "w": "stand_up",
+     "t": [
+      "lumi_stand"
+     ],
+     "o": [
+      "lumi_stop",
+      "lumi_touch",
+      "lumi_sit"
+     ]
+    },
+    {
+     "s": "jump",
+     "k": null,
+     "w": "jump",
+     "t": [
+      "lumi_jump"
+     ],
+     "o": [
+      "lumi_hello",
+      "lumi_touch",
+      "lumi_stand"
+     ]
+    },
+    {
+     "s": "stop",
+     "k": null,
+     "w": "stop",
+     "t": [
+      "lumi_stop"
+     ],
+     "o": [
+      "lumi_hello",
+      "lumi_turn",
+      "lumi_stand"
+     ]
+    },
+    {
+     "s": "sit down",
+     "k": null,
+     "w": "sit_down",
+     "t": [
+      "lumi_sit"
+     ],
+     "o": [
+      "lumi_listen",
+      "lumi_look",
+      "lumi_touch"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "detect",
+   "words": [
+    "stop",
+    "jump"
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Палочка перепутала",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "This is my magic pencil!",
+     "k": "this-is-my-magic-pencil-fc5f5",
+     "cast": [
+      "lumi",
+      "yellow:pencil"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Frog, sit down, please.",
+     "k": "frog-sit-down-please-d6156",
+     "cast": [
+      "owl",
+      "frog"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Oh no! The frog is jumping!",
+     "k": "oh-no-the-frog-is-jumping-07d40",
+     "cast": [
+      "frog@on:box"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Stop, frog! Stop!",
+     "k": "stop-frog-stop-03919",
+     "cast": [
+      "lumi_stop"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Listen! First clap, then say please.",
+     "k": "listen-first-clap-then-say-please-c27fd",
+     "cast": [
+      "lumi_clap",
+      "lumi_please"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Sit down, please!",
+     "k": "sit-down-please-03170",
+     "cast": [
+      "owl",
+      "lumi_please"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Look! The frog sits down. Magic!",
+     "k": "look-the-frog-sits-down-magic-da025",
+     "cast": [
+      "frog"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Who is jumping?",
+     "k": "who-is-jumping-90b65",
+     "t": [
+      "frog@on:box"
+     ],
+     "o": [
+      "cat",
+      "owl"
+     ]
+    },
+    {
+     "s": "First clap, then say please.",
+     "k": "first-clap-then-say-please-b711a",
+     "t": [
+      "lumi_clap",
+      "lumi_please"
+     ],
+     "o": [
+      "lumi_jump",
+      "lumi_no"
+     ],
+     "order": true
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "Please don’t jump. Sit down!",
+   "k": "please-dont-jump-sit-down-cd609",
+   "t": [
+    "lumi_sit"
+   ],
+   "o": [
+    "lumi_jump",
+    "lumi_clap",
+    "lumi_stand"
+   ]
+  },
+  {
+   "s": "Stop! Listen to the bird.",
+   "k": "stop-listen-to-the-bird-b7362",
+   "t": [
+    "lumi_listen"
+   ],
+   "o": [
+    "lumi_look",
+    "lumi_touch",
+    "lumi_hello"
+   ]
+  },
+  {
+   "s": "Clap your hands for the unicorn!",
+   "k": "clap-your-hands-for-the-unicorn-758f9",
+   "t": [
+    "lumi_clap"
+   ],
+   "o": [
+    "lumi_hello",
+    "lumi_jump",
+    "lumi_turn"
+   ]
+  },
+  {
+   "s": "Wave to the little mouse!",
+   "k": "wave-to-the-little-mouse-7e16b",
+   "t": [
+    "lumi_hello"
+   ],
+   "o": [
+    "lumi_touch",
+    "lumi_stop",
+    "lumi_clap"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Чья палочка",
+  "say": [
+   "Jump! Stop!",
+   "Turn around!",
+   "My turn!"
+  ],
+  "do": "У кого палочка, тот командует. Взрослый тоже слушается."
+ }
+}
