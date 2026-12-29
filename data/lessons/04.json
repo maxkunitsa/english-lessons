@@ -1,0 +1,462 @@
+{
+ "n": 4,
+ "title": "Приключение: пропал единорог",
+ "bg": "glade",
+ "adv": true,
+ "world": 0,
+ "words": [],
+ "steps": [
+  {
+   "type": "hello",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Oh no! Where’s my unicorn?",
+     "k": "oh-no-wheres-my-unicorn-ff2a6",
+     "cast": []
+    },
+    {
+     "who": "lumi",
+     "s": "Let’s look for the unicorn!",
+     "k": "lets-look-for-the-unicorn-7403a",
+     "cast": []
+    }
+   ]
+  },
+  {
+   "type": "review",
+   "n": 16
+  },
+  {
+   "type": "story",
+   "title": "Следы на лугу",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "I see a big pink bow!",
+     "k": "i-see-a-big-pink-bow-f28f4",
+     "cast": [
+      "big.pink:bow"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Hello! I saw a white unicorn.",
+     "k": "hello-i-saw-a-white-unicorn-2be5a",
+     "cast": [
+      "owl"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Thank you, Owl! Where?",
+     "k": "thank-you-owl-where-80c52",
+     "cast": [
+      "lumi_please"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Look behind the big box.",
+     "k": "look-behind-the-big-box-ed2f9",
+     "cast": [
+      "box"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "What color is the bow?",
+     "k": "what-color-is-the-bow-deaaf",
+     "t": [
+      "pink:bow"
+     ],
+     "o": [
+      "blue:bow",
+      "yellow:bow",
+      "green:bow"
+     ]
+    },
+    {
+     "s": "Who says hello?",
+     "k": "who-says-hello-76d82",
+     "t": [
+      "owl"
+     ],
+     "o": [
+      "frog",
+      "dog"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pick",
+   "rounds": [
+    {
+     "s": "I see a little brown rabbit.",
+     "k": "i-see-a-little-brown-rabbit-17181",
+     "t": [
+      "small.brown:rabbit"
+     ],
+     "o": [
+      "big.brown:rabbit",
+      "small.white:rabbit",
+      "small.brown:dog"
+     ]
+    },
+    {
+     "s": "A blue bird and a yellow bird!",
+     "k": "a-blue-bird-and-a-yellow-bird-66ade",
+     "t": [
+      "blue:bird",
+      "yellow:bird"
+     ],
+     "o": [
+      "red:bird",
+      "green:bird"
+     ]
+    },
+    {
+     "s": "Not the white horse. The black horse!",
+     "k": "not-the-white-horse-the-black-horse-a0e44",
+     "t": [
+      "black:horse"
+     ],
+     "o": [
+      "white:horse",
+      "brown:horse",
+      "black:cat"
+     ]
+    },
+    {
+     "s": "The big green frog says hello.",
+     "k": "the-big-green-frog-says-hello-f0bb6",
+     "t": [
+      "big.green:frog"
+     ],
+     "o": [
+      "small.green:frog",
+      "big.orange:frog"
+     ]
+    },
+    {
+     "s": "A long pencil and a red balloon, please.",
+     "k": "a-long-pencil-and-a-red-balloon-please-182ca",
+     "t": [
+      "pencil_long",
+      "red:balloon"
+     ],
+     "o": [
+      "pencil_short",
+      "blue:balloon"
+     ]
+    },
+    {
+     "s": "Hello, purple fish! Hello, orange fish!",
+     "k": "hello-purple-fish-hello-orange-fish-9c1b1",
+     "t": [
+      "purple:fish",
+      "orange:fish"
+     ],
+     "o": [
+      "pink:fish",
+      "blue:fish"
+     ]
+    },
+    {
+     "s": "The cat, the dog and the owl help Lumi.",
+     "k": "the-cat-the-dog-and-the-owl-help-lumi-817d8",
+     "t": [
+      "cat",
+      "dog",
+      "owl"
+     ],
+     "o": [
+      "horse",
+      "frog"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boss",
+   "slots": [
+    [
+     {
+      "w": "big",
+      "p": "big.dog"
+     },
+     {
+      "w": "little",
+      "p": "small.dog"
+     }
+    ],
+    [
+     {
+      "w": "white",
+      "p": "white:yarn"
+     },
+     {
+      "w": "pink",
+      "p": "pink:yarn"
+     },
+     {
+      "w": "purple",
+      "p": "purple:yarn"
+     }
+    ],
+    [
+     {
+      "w": "unicorn",
+      "p": "unicorn"
+     },
+     {
+      "w": "horse",
+      "p": "horse"
+     },
+     {
+      "w": "rabbit",
+      "p": "rabbit"
+     }
+    ]
+   ],
+   "out": {
+    "0-0-0": {
+     "s": "Hello, big white unicorn!",
+     "k": "hello-big-white-unicorn-2a1a7",
+     "p": "big.white:unicorn"
+    },
+    "0-0-1": {
+     "s": "Hello, big white horse!",
+     "k": "hello-big-white-horse-dcbdb",
+     "p": "big.white:horse"
+    },
+    "0-0-2": {
+     "s": "Hello, big white rabbit!",
+     "k": "hello-big-white-rabbit-c3219",
+     "p": "big.white:rabbit"
+    },
+    "0-1-0": {
+     "s": "Hello, big pink unicorn!",
+     "k": "hello-big-pink-unicorn-a3a1c",
+     "p": "big.pink:unicorn"
+    },
+    "0-1-1": {
+     "s": "Hello, big pink horse!",
+     "k": "hello-big-pink-horse-b553c",
+     "p": "big.pink:horse"
+    },
+    "0-1-2": {
+     "s": "Hello, big pink rabbit!",
+     "k": "hello-big-pink-rabbit-76d87",
+     "p": "big.pink:rabbit"
+    },
+    "0-2-0": {
+     "s": "Hello, big purple unicorn!",
+     "k": "hello-big-purple-unicorn-33bcb",
+     "p": "big.purple:unicorn"
+    },
+    "0-2-1": {
+     "s": "Hello, big purple horse!",
+     "k": "hello-big-purple-horse-01a4b",
+     "p": "big.purple:horse"
+    },
+    "0-2-2": {
+     "s": "Hello, big purple rabbit!",
+     "k": "hello-big-purple-rabbit-a01af",
+     "p": "big.purple:rabbit"
+    },
+    "1-0-0": {
+     "s": "Hello, little white unicorn!",
+     "k": "hello-little-white-unicorn-4ddbe",
+     "p": "small.white:unicorn"
+    },
+    "1-0-1": {
+     "s": "Hello, little white horse!",
+     "k": "hello-little-white-horse-f9cc3",
+     "p": "small.white:horse"
+    },
+    "1-0-2": {
+     "s": "Hello, little white rabbit!",
+     "k": "hello-little-white-rabbit-63408",
+     "p": "small.white:rabbit"
+    },
+    "1-1-0": {
+     "s": "Hello, little pink unicorn!",
+     "k": "hello-little-pink-unicorn-fa038",
+     "p": "small.pink:unicorn"
+    },
+    "1-1-1": {
+     "s": "Hello, little pink horse!",
+     "k": "hello-little-pink-horse-12417",
+     "p": "small.pink:horse"
+    },
+    "1-1-2": {
+     "s": "Hello, little pink rabbit!",
+     "k": "hello-little-pink-rabbit-12e79",
+     "p": "small.pink:rabbit"
+    },
+    "1-2-0": {
+     "s": "Hello, little purple unicorn!",
+     "k": "hello-little-purple-unicorn-3a411",
+     "p": "small.purple:unicorn"
+    },
+    "1-2-1": {
+     "s": "Hello, little purple horse!",
+     "k": "hello-little-purple-horse-629a2",
+     "p": "small.purple:horse"
+    },
+    "1-2-2": {
+     "s": "Hello, little purple rabbit!",
+     "k": "hello-little-purple-rabbit-44b42",
+     "p": "small.purple:rabbit"
+    }
+   }
+  },
+  {
+   "type": "truth",
+   "rounds": [
+    {
+     "s": "The unicorn is behind the box.",
+     "k": "the-unicorn-is-behind-the-box-858b8",
+     "p": "white:unicorn@behind:box",
+     "a": true
+    },
+    {
+     "s": "It’s a little red bird.",
+     "k": "its-a-little-red-bird-915fd",
+     "p": "small.red:bird",
+     "a": true
+    },
+    {
+     "s": "The rabbit is purple.",
+     "k": "the-rabbit-is-purple-3f584",
+     "p": "pink:rabbit",
+     "a": false
+    },
+    {
+     "s": "Lumi says goodbye.",
+     "k": "lumi-says-goodbye-c45ab",
+     "p": "lumi_please",
+     "a": false
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "Нашёлся!",
+   "frames": [
+    {
+     "who": "lumi",
+     "s": "Look! The unicorn is behind the box!",
+     "k": "look-the-unicorn-is-behind-the-box-f5bdd",
+     "cast": [
+      "white:unicorn@behind:box"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Hello, unicorn! Are you OK?",
+     "k": "hello-unicorn-are-you-ok-c07b4",
+     "cast": [
+      "owl",
+      "white:unicorn"
+     ]
+    },
+    {
+     "who": "lumi",
+     "s": "Yes! Here is your pink bow.",
+     "k": "yes-here-is-your-pink-bow-11aa8",
+     "cast": [
+      "pink:bow@on:white:unicorn"
+     ]
+    },
+    {
+     "who": "owl",
+     "s": "Thank you, Lumi! Thank you, friends!",
+     "k": "thank-you-lumi-thank-you-friends-aeb69",
+     "cast": [
+      "cat",
+      "dog",
+      "owl"
+     ]
+    }
+   ],
+   "ask": [
+    {
+     "s": "Where’s the unicorn?",
+     "k": "wheres-the-unicorn-76a95",
+     "t": [
+      "white:unicorn@behind:box"
+     ],
+     "o": [
+      "white:unicorn@on:box",
+      "white:unicorn@next:box"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "finish"
+  }
+ ],
+ "mission": [
+  {
+   "s": "I see a little brown rabbit.",
+   "k": "i-see-a-little-brown-rabbit-17181",
+   "t": [
+    "small.brown:rabbit"
+   ],
+   "o": [
+    "big.brown:rabbit",
+    "small.white:rabbit",
+    "small.brown:dog"
+   ]
+  },
+  {
+   "s": "A blue bird and a yellow bird!",
+   "k": "a-blue-bird-and-a-yellow-bird-66ade",
+   "t": [
+    "blue:bird",
+    "yellow:bird"
+   ],
+   "o": [
+    "red:bird",
+    "green:bird"
+   ]
+  },
+  {
+   "s": "Not the white horse. The black horse!",
+   "k": "not-the-white-horse-the-black-horse-a0e44",
+   "t": [
+    "black:horse"
+   ],
+   "o": [
+    "white:horse",
+    "brown:horse",
+    "black:cat"
+   ]
+  },
+  {
+   "s": "The big green frog says hello.",
+   "k": "the-big-green-frog-says-hello-f0bb6",
+   "t": [
+    "big.green:frog"
+   ],
+   "o": [
+    "small.green:frog",
+    "big.orange:frog"
+   ]
+  }
+ ],
+ "dad": {
+  "title": "Следы по комнатам",
+  "say": [
+   "Look! A blue star!",
+   "Where’s the unicorn?",
+   "Thank you!"
+  ],
+  "do": "Разложите цветные листочки по квартире и спрячьте игрушку у последнего."
+ }
+}
